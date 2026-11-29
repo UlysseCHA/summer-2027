@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-29T06:57:27.476Z",
+ "generatedAt": "2026-11-29T20:19:30.233Z",
  "target": {
   "year": 2027,
   "season": "summer",
@@ -7,17 +7,17 @@
   "windowEnd": "2027-07-31"
  },
  "counts": {
-  "total": 1114,
+  "total": 1118,
   "byYear": {
    "2026": 19,
-   "2027": 558,
+   "2027": 562,
    "2028": 26,
    "2029": 1,
    "non precisee": 510
   },
   "byCycle": {
    "2026": 19,
-   "2027": 894,
+   "2027": 898,
    "2028": 26,
    "2029": 1,
    "non precisee": 174
@@ -25,10 +25,10 @@
   "byIndustry": {
    "tech": 722,
    "consulting": 73,
-   "finance": 319
+   "finance": 323
   },
   "byKind": {
-   "internship": 824,
+   "internship": 828,
    "early-career": 48,
    "graduate": 242
   }
@@ -483,6 +483,12 @@
    "ok": true
   },
   {
+   "company": "Arrowstreet Capital",
+   "ats": "workday",
+   "found": 4,
+   "ok": true
+  },
+  {
    "company": "Man Group",
    "token": "manGroup",
    "ats": "greenhouse",
@@ -539,15 +545,15 @@
    "ok": true
   },
   {
-   "company": "Quantbot Technologies",
-   "token": "quantbot-technologies",
+   "company": "Raisin",
+   "token": "raisin",
    "ats": "greenhouse",
    "found": 3,
    "ok": true
   },
   {
-   "company": "Raisin",
-   "token": "raisin",
+   "company": "Quantbot Technologies",
+   "token": "quantbot-technologies",
    "ats": "greenhouse",
    "found": 3,
    "ok": true
@@ -623,16 +629,16 @@
    "ok": true
   },
   {
-   "company": "Belvedere Trading",
-   "token": "belvederetrading",
-   "ats": "lever",
+   "company": "Bracebridge Capital",
+   "token": "bracebridgecapital",
+   "ats": "greenhouse",
    "found": 2,
    "ok": true
   },
   {
-   "company": "Bracebridge Capital",
-   "token": "bracebridgecapital",
-   "ats": "greenhouse",
+   "company": "Belvedere Trading",
+   "token": "belvederetrading",
+   "ats": "lever",
    "found": 2,
    "ok": true
   },
@@ -756,16 +762,16 @@
    "ok": true
   },
   {
-   "company": "Roku",
-   "token": "roku",
-   "ats": "greenhouse",
+   "company": "Runna",
+   "token": "runna",
+   "ats": "ashby",
    "found": 2,
    "ok": true
   },
   {
-   "company": "Runna",
-   "token": "runna",
-   "ats": "ashby",
+   "company": "Roku",
+   "token": "roku",
+   "ats": "greenhouse",
    "found": 2,
    "ok": true
   },
@@ -798,13 +804,6 @@
    "ok": true
   },
   {
-   "company": "Amber Group",
-   "token": "ambergroup",
-   "ats": "lever",
-   "found": 1,
-   "ok": true
-  },
-  {
    "company": "AgWest Farm Credit",
    "token": "agwestfarmcredit",
    "ats": "greenhouse",
@@ -815,6 +814,13 @@
    "company": "AQR Capital",
    "token": "aqr",
    "ats": "greenhouse",
+   "found": 1,
+   "ok": true
+  },
+  {
+   "company": "Amber Group",
+   "token": "ambergroup",
+   "ats": "lever",
    "found": 1,
    "ok": true
   },
@@ -889,16 +895,16 @@
    "ok": true
   },
   {
-   "company": "Winton",
-   "token": "winton",
-   "ats": "greenhouse",
+   "company": "Wincent",
+   "token": "wincent",
+   "ats": "ashby",
    "found": 1,
    "ok": true
   },
   {
-   "company": "Wincent",
-   "token": "wincent",
-   "ats": "ashby",
+   "company": "Winton",
+   "token": "winton",
+   "ats": "greenhouse",
    "found": 1,
    "ok": true
   },
@@ -1022,13 +1028,6 @@
    "ok": true
   },
   {
-   "company": "Anchorage Digital",
-   "token": "anchorage",
-   "ats": "lever",
-   "found": 0,
-   "ok": true
-  },
-  {
    "company": "3Red Partners",
    "token": "3redpartners",
    "ats": "greenhouse",
@@ -1050,28 +1049,14 @@
    "ok": true
   },
   {
+   "company": "Anchorage Digital",
+   "token": "anchorage",
+   "ats": "lever",
+   "found": 0,
+   "ok": true
+  },
+  {
    "company": "Apollo Global",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
-   "company": "Bank of America",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
-   "company": "Arrowstreet Capital",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
-   "company": "Barings",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -1085,11 +1070,11 @@
    "ok": true
   },
   {
-   "company": "BlackEdge Capital",
-   "token": "blackedgecapital",
-   "ats": "greenhouse",
+   "company": "Barings",
+   "ats": "workday",
    "found": 0,
-   "ok": true
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
    "company": "Betterment",
@@ -1099,11 +1084,18 @@
    "ok": true
   },
   {
-   "company": "Blockchain com",
-   "token": "blockchain",
+   "company": "BlackEdge Capital",
+   "token": "blackedgecapital",
    "ats": "greenhouse",
    "found": 0,
    "ok": true
+  },
+  {
+   "company": "Alantra",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
    "company": "abrdn",
@@ -1113,7 +1105,14 @@
    "error": "HTTP 429"
   },
   {
-   "company": "Alantra",
+   "company": "Blockchain com",
+   "token": "blockchain",
+   "ats": "greenhouse",
+   "found": 0,
+   "ok": true
+  },
+  {
+   "company": "Ardian",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -1127,6 +1126,13 @@
    "error": "HTTP 429"
   },
   {
+   "company": "BlackRock",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
    "company": "Chicago Trading Company",
    "token": "chicagotrading",
    "ats": "greenhouse",
@@ -1134,14 +1140,14 @@
    "ok": true
   },
   {
-   "company": "Cambridge Associates",
+   "company": "Blackstone",
    "ats": "workday",
    "found": 0,
    "ok": false,
    "error": "HTTP 429"
   },
   {
-   "company": "Capital One",
+   "company": "Blue Owl Capital",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -1153,13 +1159,6 @@
    "ats": "ashby",
    "found": 0,
    "ok": true
-  },
-  {
-   "company": "Cascadia Capital",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
   },
   {
    "company": "Compound Equity Group",
@@ -1176,6 +1175,20 @@
    "ok": true
   },
   {
+   "company": "Bank of America",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
+   "company": "Capital One",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
    "company": "Dimensional Fund Advisors",
    "token": "dimensional",
    "ats": "ashby",
@@ -1183,7 +1196,7 @@
    "ok": true
   },
   {
-   "company": "Ardian",
+   "company": "Cascadia Capital",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -1218,32 +1231,11 @@
    "ok": true
   },
   {
-   "company": "Citi",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
    "company": "Insight Investment",
    "token": "insight",
    "ats": "greenhouse",
    "found": 0,
    "ok": true
-  },
-  {
-   "company": "CIBC",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
-   "company": "BlackRock",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
   },
   {
    "company": "Jane Street",
@@ -1253,7 +1245,7 @@
    "ok": true
   },
   {
-   "company": "Blackstone",
+   "company": "Citi",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -1274,7 +1266,14 @@
    "ok": true
   },
   {
-   "company": "Blue Owl Capital",
+   "company": "Cambridge Associates",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
+   "company": "CIBC",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -1330,14 +1329,14 @@
    "ok": true
   },
   {
-   "company": "KeyBank",
+   "company": "Deutsche Bank",
    "ats": "workday",
    "found": 0,
    "ok": false,
    "error": "HTTP 429"
   },
   {
-   "company": "Deutsche Bank",
+   "company": "KeyBank",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -1400,13 +1399,6 @@
    "ok": true
   },
   {
-   "company": "Nationwide",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
    "company": "Lloyds Banking Group",
    "ats": "workday",
    "found": 0,
@@ -1419,6 +1411,20 @@
    "ats": "greenhouse",
    "found": 0,
    "ok": true
+  },
+  {
+   "company": "Nationwide",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
+   "company": "Northwestern Mutual",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
    "company": "Lombard Odier IM",
@@ -1448,13 +1454,6 @@
    "ats": "greenhouse",
    "found": 0,
    "ok": true
-  },
-  {
-   "company": "Northwestern Mutual",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
   },
   {
    "company": "PJT Partners",
@@ -1499,11 +1498,11 @@
    "ok": true
   },
   {
-   "company": "Sands Capital",
-   "ats": "workday",
+   "company": "Valkyrie Trading",
+   "token": "valkyrietrading",
+   "ats": "lever",
    "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
+   "ok": true
   },
   {
    "company": "Vatic Labs",
@@ -1513,6 +1512,20 @@
    "ok": true
   },
   {
+   "company": "Sands Capital",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
+   "company": "Sculptor Capital Management",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
    "company": "SouthState Bank",
    "ats": "workday",
    "found": 0,
@@ -1520,22 +1533,8 @@
    "error": "HTTP 429"
   },
   {
-   "company": "Valkyrie Trading",
-   "token": "valkyrietrading",
-   "ats": "lever",
-   "found": 0,
-   "ok": true
-  },
-  {
    "company": "Waterfall Asset Management",
    "token": "waterfall",
-   "ats": "lever",
-   "found": 0,
-   "ok": true
-  },
-  {
-   "company": "Wealthfront",
-   "token": "wealthfront",
    "ats": "lever",
    "found": 0,
    "ok": true
@@ -1560,6 +1559,13 @@
    "found": 0,
    "ok": false,
    "error": "HTTP 429"
+  },
+  {
+   "company": "Wealthfront",
+   "token": "wealthfront",
+   "ats": "lever",
+   "found": 0,
+   "ok": true
   },
   {
    "company": "BCG",
@@ -1597,18 +1603,18 @@
    "error": "HTTP 429"
   },
   {
-   "company": "U.S. Bank",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
    "company": "Interpath Advisory",
    "token": "interpath",
    "ats": "greenhouse",
    "found": 0,
    "ok": true
+  },
+  {
+   "company": "U.S. Bank",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
    "company": "Oliver Wyman",
@@ -1618,11 +1624,11 @@
    "ok": true
   },
   {
-   "company": "Visa",
-   "ats": "workday",
+   "company": "Point B",
+   "token": "pointb",
+   "ats": "lever",
    "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
+   "ok": true
   },
   {
    "company": "Putnam Associates",
@@ -1632,7 +1638,7 @@
    "ok": true
   },
   {
-   "company": "Sculptor Capital Management",
+   "company": "Visa",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -1646,7 +1652,7 @@
    "ok": true
   },
   {
-   "company": "Baker Tilly",
+   "company": "Triton Partners",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -1660,29 +1666,22 @@
    "ok": true
   },
   {
-   "company": "Triton Partners",
+   "company": "Baker Tilly",
    "ats": "workday",
    "found": 0,
    "ok": false,
    "error": "HTTP 429"
   },
   {
-   "company": "Adyen",
-   "token": "adyen",
+   "company": "Adams Street Partners",
+   "token": "adamsstreetpartners",
    "ats": "greenhouse",
    "found": 0,
    "ok": true
   },
   {
-   "company": "Agicap",
-   "token": "agicap",
-   "ats": "lever",
-   "found": 0,
-   "ok": true
-  },
-  {
-   "company": "Adams Street Partners",
-   "token": "adamsstreetpartners",
+   "company": "Adyen",
+   "token": "adyen",
    "ats": "greenhouse",
    "found": 0,
    "ok": true
@@ -1709,7 +1708,21 @@
    "ok": true
   },
   {
+   "company": "Ankorstore",
+   "token": "ankorstore",
+   "ats": "ashby",
+   "found": 0,
+   "ok": true
+  },
+  {
    "company": "Gartner",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
+   "company": "Guidehouse",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -1730,22 +1743,8 @@
    "ok": true
   },
   {
-   "company": "Ankorstore",
-   "token": "ankorstore",
-   "ats": "ashby",
-   "found": 0,
-   "ok": true
-  },
-  {
    "company": "Asana",
    "token": "asana",
-   "ats": "greenhouse",
-   "found": 0,
-   "ok": true
-  },
-  {
-   "company": "ATKG",
-   "token": "atkgcareers",
    "ats": "greenhouse",
    "found": 0,
    "ok": true
@@ -1765,23 +1764,16 @@
    "ok": true
   },
   {
-   "company": "Guidehouse",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
-   "company": "Point B",
-   "token": "pointb",
-   "ats": "lever",
+   "company": "ATKG",
+   "token": "atkgcareers",
+   "ats": "greenhouse",
    "found": 0,
    "ok": true
   },
   {
-   "company": "Baringa",
-   "token": "baringa",
-   "ats": "greenhouse",
+   "company": "Agicap",
+   "token": "agicap",
+   "ats": "lever",
    "found": 0,
    "ok": true
   },
@@ -1793,16 +1785,16 @@
    "error": "HTTP 429"
   },
   {
-   "company": "Baseten",
-   "token": "baseten",
-   "ats": "ashby",
+   "company": "Baringa",
+   "token": "baringa",
+   "ats": "greenhouse",
    "found": 0,
    "ok": true
   },
   {
-   "company": "Bessemer Venture Partners",
-   "token": "bessemerventurepartners",
-   "ats": "greenhouse",
+   "company": "Baseten",
+   "token": "baseten",
+   "ats": "ashby",
    "found": 0,
    "ok": true
   },
@@ -1814,11 +1806,25 @@
    "error": "HTTP 429"
   },
   {
+   "company": "Bessemer Venture Partners",
+   "token": "bessemerventurepartners",
+   "ats": "greenhouse",
+   "found": 0,
+   "ok": true
+  },
+  {
    "company": "BlaBlaCar",
    "token": "blablacar",
    "ats": "lever",
    "found": 0,
    "ok": true
+  },
+  {
+   "company": "Ankura",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
    "company": "Autodesk",
@@ -1842,14 +1848,14 @@
    "error": "HTTP 429"
   },
   {
-   "company": "Brown Edwards",
+   "company": "Baillie Gifford",
    "ats": "workday",
    "found": 0,
    "ok": false,
    "error": "HTTP 429"
   },
   {
-   "company": "Brown Gibbons Lang & Company",
+   "company": "AVEVA",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -1863,14 +1869,7 @@
    "ok": true
   },
   {
-   "company": "AVEVA",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
-   "company": "Baillie Gifford",
+   "company": "BBVA",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -1884,6 +1883,13 @@
    "ok": true
   },
   {
+   "company": "Brown Edwards",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
    "company": "Confluent",
    "token": "confluent",
    "ats": "ashby",
@@ -1891,18 +1897,18 @@
    "ok": true
   },
   {
+   "company": "Brown Gibbons Lang & Company",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
    "company": "Copper.co",
    "token": "copperco",
    "ats": "greenhouse",
    "found": 0,
    "ok": true
-  },
-  {
-   "company": "Cadence",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
   },
   {
    "company": "Coursera",
@@ -1917,6 +1923,13 @@
    "ats": "ashby",
    "found": 0,
    "ok": true
+  },
+  {
+   "company": "Cadence",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
    "company": "Cboe Global Markets",
@@ -1975,13 +1988,6 @@
    "ok": true
   },
   {
-   "company": "BBVA",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
    "company": "Elastic",
    "token": "elastic",
    "ats": "greenhouse",
@@ -2017,18 +2023,18 @@
    "ok": true
   },
   {
-   "company": "Dow Jones",
+   "company": "Ciena",
    "ats": "workday",
    "found": 0,
    "ok": false,
    "error": "HTTP 429"
   },
   {
-   "company": "Ankura",
-   "ats": "workday",
+   "company": "Gearset",
+   "token": "gearset",
+   "ats": "ashby",
    "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
+   "ok": true
   },
   {
    "company": "General Atlantic",
@@ -2052,9 +2058,9 @@
    "ok": true
   },
   {
-   "company": "Gearset",
-   "token": "gearset",
-   "ats": "ashby",
+   "company": "GitLab",
+   "token": "gitlab",
+   "ats": "greenhouse",
    "found": 0,
    "ok": true
   },
@@ -2066,21 +2072,7 @@
    "error": "HTTP 429"
   },
   {
-   "company": "GitLab",
-   "token": "gitlab",
-   "ats": "greenhouse",
-   "found": 0,
-   "ok": true
-  },
-  {
    "company": "Crowdstrike",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
-   "company": "eBay",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -2101,14 +2093,14 @@
    "ok": true
   },
   {
-   "company": "Ciena",
+   "company": "Dow Jones",
    "ats": "workday",
    "found": 0,
    "ok": false,
    "error": "HTTP 429"
   },
   {
-   "company": "Colliers",
+   "company": "eBay",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -2122,14 +2114,14 @@
    "error": "HTTP 429"
   },
   {
-   "company": "Global Gate",
+   "company": "Frontier Economics",
    "ats": "workday",
    "found": 0,
    "ok": false,
    "error": "HTTP 429"
   },
   {
-   "company": "Global Infrastructure Advisors",
+   "company": "Global Gate",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -2143,14 +2135,14 @@
    "ok": true
   },
   {
-   "company": "Greystar",
-   "ats": "workday",
+   "company": "Harvey",
+   "token": "harvey",
+   "ats": "ashby",
    "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
+   "ok": true
   },
   {
-   "company": "Guggenheim Partners",
+   "company": "Global Infrastructure Advisors",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -2171,9 +2163,9 @@
    "ok": true
   },
   {
-   "company": "Harvey",
-   "token": "harvey",
-   "ats": "ashby",
+   "company": "Intercom",
+   "token": "intercom",
+   "ats": "greenhouse",
    "found": 0,
    "ok": true
   },
@@ -2185,11 +2177,18 @@
    "ok": true
   },
   {
-   "company": "Intercom",
-   "token": "intercom",
-   "ats": "greenhouse",
+   "company": "Greystar",
+   "ats": "workday",
    "found": 0,
-   "ok": true
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
+   "company": "Guggenheim Partners",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
    "company": "Justworks",
@@ -2206,7 +2205,7 @@
    "ok": true
   },
   {
-   "company": "Frontier Economics",
+   "company": "Colliers",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -2214,13 +2213,6 @@
   },
   {
    "company": "Grosvenor",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
-   "company": "Gunvor",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -2262,6 +2254,13 @@
    "ok": true
   },
   {
+   "company": "Gunvor",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
    "company": "Marqeta",
    "token": "marqeta",
    "ats": "greenhouse",
@@ -2297,7 +2296,7 @@
    "error": "HTTP 429"
   },
   {
-   "company": "Hiscox",
+   "company": "Julius Baer",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -2332,18 +2331,18 @@
    "error": "HTTP 429"
   },
   {
-   "company": "Julius Baer",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
    "company": "National Gas",
    "token": "national",
    "ats": "greenhouse",
    "found": 0,
    "ok": true
+  },
+  {
+   "company": "Knight Frank",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
    "company": "Netcraft",
@@ -2374,7 +2373,7 @@
    "ok": true
   },
   {
-   "company": "Knight Frank",
+   "company": "Liberty Global",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -2395,7 +2394,35 @@
    "ok": true
   },
   {
-   "company": "Liberty Global",
+   "company": "Hiscox",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
+   "company": "Mizuho",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
+   "company": "Oyster",
+   "token": "oyster",
+   "ats": "ashby",
+   "found": 0,
+   "ok": true
+  },
+  {
+   "company": "PagerDuty",
+   "token": "pagerduty",
+   "ats": "greenhouse",
+   "found": 0,
+   "ok": true
+  },
+  {
+   "company": "MBDA",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -2410,34 +2437,6 @@
   },
   {
    "company": "NASDAQ",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
-   "company": "PagerDuty",
-   "token": "pagerduty",
-   "ats": "greenhouse",
-   "found": 0,
-   "ok": true
-  },
-  {
-   "company": "NCR Atleos",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
-   "company": "Oyster",
-   "token": "oyster",
-   "ats": "ashby",
-   "found": 0,
-   "ok": true
-  },
-  {
-   "company": "MBDA",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -2465,8 +2464,22 @@
    "ok": true
   },
   {
+   "company": "NCR Atleos",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
    "company": "Quilter",
    "token": "quilter",
+   "ats": "ashby",
+   "found": 0,
+   "ok": true
+  },
+  {
+   "company": "Quizlet",
+   "token": "quizlet-inc",
    "ats": "ashby",
    "found": 0,
    "ok": true
@@ -2486,13 +2499,6 @@
    "ok": true
   },
   {
-   "company": "Quizlet",
-   "token": "quizlet-inc",
-   "ats": "ashby",
-   "found": 0,
-   "ok": true
-  },
-  {
    "company": "Reddit",
    "token": "reddit",
    "ats": "greenhouse",
@@ -2507,13 +2513,6 @@
    "ok": true
   },
   {
-   "company": "Replit",
-   "token": "replit",
-   "ats": "ashby",
-   "found": 0,
-   "ok": true
-  },
-  {
    "company": "Render",
    "token": "render",
    "ats": "ashby",
@@ -2521,8 +2520,8 @@
    "ok": true
   },
   {
-   "company": "Runway",
-   "token": "runway",
+   "company": "Replit",
+   "token": "replit",
    "ats": "ashby",
    "found": 0,
    "ok": true
@@ -2535,25 +2534,18 @@
    "error": "HTTP 429"
   },
   {
-   "company": "Sardine",
-   "token": "sardine",
+   "company": "Runway",
+   "token": "runway",
    "ats": "ashby",
    "found": 0,
    "ok": true
   },
   {
-   "company": "Mizuho",
-   "ats": "workday",
+   "company": "Sardine",
+   "token": "sardine",
+   "ats": "ashby",
    "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
-   "company": "Oxford Nanopore Technologies",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
+   "ok": true
   },
   {
    "company": "Shea & Company",
@@ -2568,13 +2560,6 @@
    "ats": "ashby",
    "found": 0,
    "ok": true
-  },
-  {
-   "company": "Oxford Properties Group",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
   },
   {
    "company": "Sixth Street",
@@ -2612,6 +2597,13 @@
    "ok": true
   },
   {
+   "company": "Qualcomm",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
    "company": "Sumo Logic",
    "token": "sumologic",
    "ats": "greenhouse",
@@ -2633,16 +2625,23 @@
    "ok": true
   },
   {
-   "company": "Swile",
-   "token": "swile",
-   "ats": "lever",
+   "company": "Oxford Nanopore Technologies",
+   "ats": "workday",
    "found": 0,
-   "ok": true
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
    "company": "Synthesia",
    "token": "synthesia",
    "ats": "ashby",
+   "found": 0,
+   "ok": true
+  },
+  {
+   "company": "Swile",
+   "token": "swile",
+   "ats": "lever",
    "found": 0,
    "ok": true
   },
@@ -2654,7 +2653,7 @@
    "ok": true
   },
   {
-   "company": "Qualcomm",
+   "company": "Oxford Properties Group",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -2682,13 +2681,6 @@
    "error": "HTTP 429"
   },
   {
-   "company": "Ryan Specialty",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
    "company": "Treefera",
    "token": "treefera",
    "ats": "ashby",
@@ -2710,13 +2702,6 @@
    "ok": true
   },
   {
-   "company": "UnlikelyAI",
-   "token": "unlikelyai",
-   "ats": "ashby",
-   "found": 0,
-   "ok": true
-  },
-  {
    "company": "UiPath",
    "token": "uipath",
    "ats": "ashby",
@@ -2724,18 +2709,25 @@
    "ok": true
   },
   {
-   "company": "Vanta",
-   "token": "vanta",
+   "company": "UnlikelyAI",
+   "token": "unlikelyai",
    "ats": "ashby",
    "found": 0,
    "ok": true
   },
   {
-   "company": "State Street",
+   "company": "Santander",
    "ats": "workday",
    "found": 0,
    "ok": false,
    "error": "HTTP 429"
+  },
+  {
+   "company": "Vanta",
+   "token": "vanta",
+   "ats": "ashby",
+   "found": 0,
+   "ok": true
   },
   {
    "company": "Standard Chartered",
@@ -2759,15 +2751,15 @@
    "ok": true
   },
   {
-   "company": "Wiz",
-   "token": "wizinc",
+   "company": "Wise",
+   "token": "wise",
    "ats": "greenhouse",
    "found": 0,
    "ok": true
   },
   {
-   "company": "Wise",
-   "token": "wise",
+   "company": "Wiz",
+   "token": "wizinc",
    "ats": "greenhouse",
    "found": 0,
    "ok": true
@@ -2794,6 +2786,13 @@
    "ok": true
   },
   {
+   "company": "T. Rowe Price",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
    "company": "Zopa",
    "token": "zopa",
    "ats": "lever",
@@ -2808,14 +2807,14 @@
    "error": "HTTP 429"
   },
   {
-   "company": "T. Rowe Price",
+   "company": "Ryan Specialty",
    "ats": "workday",
    "found": 0,
    "ok": false,
    "error": "HTTP 429"
   },
   {
-   "company": "Santander",
+   "company": "State Street",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -5570,6 +5569,30 @@
    "cycle": 2027,
    "cycleSource": "posting-date",
    "excerpt": "<div class= content-intro ><p><span style= font-family: helvetica, arial, sans-serif; font-size: 12pt; >Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "wd-arrowstreetcapital-R1506",
+   "company": "Arrowstreet Capital",
+   "ats": "workday",
+   "title": "Quantitative Developer Intern, Summer 2027",
+   "location": "Boston",
+   "regions": [
+    "us"
+   ],
+   "url": "https://arrowstreetcapital.wd5.myworkdayjobs.com/Campus_Careers/job/Boston/Quantitative-Developer-Intern--Summer-2027_R1506",
+   "postedAt": "2026-11-11",
+   "department": "",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "quant",
+   "industry": "finance",
+   "tags": [],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "Job Overview We are looking for Quantitative Developer Interns to join our Research team. We are a collaborative, data-driven, intellectually rigorous group responsible for proposing investment ideas, codifying these ideas into signals, and back-testing these signals to produce return, risk and trading cost forecasts t",
    "hasDeadlineHint": false
   },
   {
@@ -26201,6 +26224,78 @@
    "hasDeadlineHint": false
   },
   {
+   "id": "wd-arrowstreetcapital-R1505",
+   "company": "Arrowstreet Capital",
+   "ats": "workday",
+   "title": "Quantitative Researcher Intern, Summer 2027",
+   "location": "Boston",
+   "regions": [
+    "us"
+   ],
+   "url": "https://arrowstreetcapital.wd5.myworkdayjobs.com/Campus_Careers/job/Boston/Quantitative-Researcher-Intern--Summer-2027_R1505",
+   "postedAt": null,
+   "department": "",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "quant",
+   "industry": "finance",
+   "tags": [],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "wd-arrowstreetcapital-R1557",
+   "company": "Arrowstreet Capital",
+   "ats": "workday",
+   "title": "Investment Processes Intern, Summer 2027",
+   "location": "Boston",
+   "regions": [
+    "us"
+   ],
+   "url": "https://arrowstreetcapital.wd5.myworkdayjobs.com/Campus_Careers/job/Boston/Investment-Processes-Intern--Summer-2027_R1557",
+   "postedAt": null,
+   "department": "",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "banking",
+   "industry": "finance",
+   "tags": [],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "wd-arrowstreetcapital-R1561",
+   "company": "Arrowstreet Capital",
+   "ats": "workday",
+   "title": "Software Engineer Intern, Summer 2027",
+   "location": "Boston",
+   "regions": [
+    "us"
+   ],
+   "url": "https://arrowstreetcapital.wd5.myworkdayjobs.com/Campus_Careers/job/Boston/Software-Engineer-Intern--Summer-2027_R1561",
+   "postedAt": null,
+   "department": "",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "engineering",
+   "industry": "finance",
+   "tags": [],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "",
+   "hasDeadlineHint": false
+  },
+  {
    "id": "manual-0-ch-jobs/jobs/businessanalystintern-15275",
    "company": "McKinsey & Company",
    "ats": "manual",
@@ -27251,15 +27346,15 @@
    "hasDeadlineHint": false
   },
   {
-   "id": "gh-epicgames-6138134004",
+   "id": "gh-epicgames-5708589004",
    "company": "Epic Games",
    "ats": "greenhouse",
    "title": "Machine Learning Intern",
-   "location": "BLANK,BLANK,Multiple Locations",
+   "location": "London,England,United Kingdom",
    "regions": [
-    "other"
+    "uk"
    ],
-   "url": "https://epicgames.com/careers/jobs/6138134004?gh_jid=6138134004",
+   "url": "https://epicgames.com/careers/jobs/5708589004?gh_jid=5708589004",
    "postedAt": "2026-08-07T12:12:54-04:00",
    "department": "Engineering Specialist",
    "kind": "internship",
@@ -27275,15 +27370,15 @@
    "hasDeadlineHint": false
   },
   {
-   "id": "gh-epicgames-5708589004",
+   "id": "gh-epicgames-6138134004",
    "company": "Epic Games",
    "ats": "greenhouse",
    "title": "Machine Learning Intern",
-   "location": "London,England,United Kingdom",
+   "location": "BLANK,BLANK,Multiple Locations",
    "regions": [
-    "uk"
+    "other"
    ],
-   "url": "https://epicgames.com/careers/jobs/5708589004?gh_jid=5708589004",
+   "url": "https://epicgames.com/careers/jobs/6138134004?gh_jid=6138134004",
    "postedAt": "2026-08-07T12:12:54-04:00",
    "department": "Engineering Specialist",
    "kind": "internship",
