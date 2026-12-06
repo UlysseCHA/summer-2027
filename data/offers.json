@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T20:16:22.169Z",
+ "generatedAt": "2026-12-06T07:01:34.593Z",
  "target": {
   "year": 2027,
   "season": "summer",
@@ -7,26 +7,26 @@
   "windowEnd": "2027-07-31"
  },
  "counts": {
-  "total": 1078,
+  "total": 1079,
   "byYear": {
-   "2026": 18,
+   "2026": 19,
    "2027": 537,
    "2028": 39,
    "non precisee": 484
   },
   "byCycle": {
-   "2026": 18,
+   "2026": 19,
    "2027": 851,
    "2028": 39,
    "non precisee": 170
   },
   "byIndustry": {
    "tech": 684,
-   "finance": 325,
+   "finance": 326,
    "consulting": 69
   },
   "byKind": {
-   "internship": 809,
+   "internship": 810,
    "graduate": 226,
    "early-career": 43
   }
@@ -333,6 +333,13 @@
    "ok": true
   },
   {
+   "company": "Keyrock",
+   "token": "keyrock",
+   "ats": "ashby",
+   "found": 7,
+   "ok": true
+  },
+  {
    "company": "Lincoln International",
    "token": "lincolninternational",
    "ats": "greenhouse",
@@ -378,13 +385,6 @@
    "company": "Bybit",
    "token": "bybit",
    "ats": "greenhouse",
-   "found": 6,
-   "ok": true
-  },
-  {
-   "company": "Keyrock",
-   "token": "keyrock",
-   "ats": "ashby",
    "found": 6,
    "ok": true
   },
@@ -508,15 +508,15 @@
    "ok": true
   },
   {
-   "company": "Texas Capital Bank",
-   "ats": "workday",
+   "company": "Moore Colson",
+   "token": "moorecolson",
+   "ats": "lever",
    "found": 4,
    "ok": true
   },
   {
-   "company": "Moore Colson",
-   "token": "moorecolson",
-   "ats": "lever",
+   "company": "Texas Capital Bank",
+   "ats": "workday",
    "found": 4,
    "ok": true
   },
@@ -535,12 +535,6 @@
    "ok": true
   },
   {
-   "company": "Cascadia Capital",
-   "ats": "workday",
-   "found": 3,
-   "ok": true
-  },
-  {
    "company": "Eclipse Trading",
    "token": "eclipsetrading",
    "ats": "greenhouse",
@@ -551,6 +545,12 @@
    "company": "ExodusPoint",
    "token": "exoduspoint",
    "ats": "greenhouse",
+   "found": 3,
+   "ok": true
+  },
+  {
+   "company": "Cascadia Capital",
+   "ats": "workday",
    "found": 3,
    "ok": true
   },
@@ -618,15 +618,15 @@
    "ok": true
   },
   {
-   "company": "Akuna Capital",
-   "token": "akunacapital",
+   "company": "Aquatic Capital Management",
+   "token": "aquaticcapitalmanagement",
    "ats": "greenhouse",
    "found": 2,
    "ok": true
   },
   {
-   "company": "Aquatic Capital Management",
-   "token": "aquaticcapitalmanagement",
+   "company": "Akuna Capital",
+   "token": "akunacapital",
    "ats": "greenhouse",
    "found": 2,
    "ok": true
@@ -855,13 +855,6 @@
    "ok": true
   },
   {
-   "company": "The Raine Group",
-   "token": "raine",
-   "ats": "lever",
-   "found": 1,
-   "ok": true
-  },
-  {
    "company": "The Riverside Company",
    "token": "theriversidecompany",
    "ats": "greenhouse",
@@ -921,6 +914,13 @@
    "company": "Decagon",
    "token": "decagon",
    "ats": "ashby",
+   "found": 1,
+   "ok": true
+  },
+  {
+   "company": "The Raine Group",
+   "token": "raine",
+   "ats": "lever",
    "found": 1,
    "ok": true
   },
@@ -1044,7 +1044,7 @@
    "ok": true
   },
   {
-   "company": "Alantra",
+   "company": "Apollo Global",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -1056,6 +1056,20 @@
    "ats": "ashby",
    "found": 0,
    "ok": true
+  },
+  {
+   "company": "Arrowstreet Capital",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
+   "company": "Bank of America",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
    "company": "Belvedere Trading",
@@ -1079,20 +1093,6 @@
    "ok": true
   },
   {
-   "company": "abrdn",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
-   "company": "Ardian",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
    "company": "Blockchain com",
    "token": "blockchain",
    "ats": "greenhouse",
@@ -1100,7 +1100,7 @@
    "ok": true
   },
   {
-   "company": "Arrowstreet Capital",
+   "company": "Barings",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -1114,21 +1114,21 @@
    "ok": true
   },
   {
-   "company": "Bank of America",
+   "company": "abrdn",
    "ats": "workday",
    "found": 0,
    "ok": false,
    "error": "HTTP 429"
   },
   {
-   "company": "Apollo Global",
+   "company": "Alantra",
    "ats": "workday",
    "found": 0,
    "ok": false,
    "error": "HTTP 429"
   },
   {
-   "company": "Barings",
+   "company": "Barclays",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -1142,14 +1142,14 @@
    "ok": true
   },
   {
-   "company": "BlackRock",
+   "company": "Ardian",
    "ats": "workday",
    "found": 0,
    "ok": false,
    "error": "HTTP 429"
   },
   {
-   "company": "Blackstone",
+   "company": "BlackRock",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -1177,11 +1177,11 @@
    "error": "HTTP 429"
   },
   {
-   "company": "Crypto com",
-   "token": "crypto",
-   "ats": "lever",
+   "company": "Blackstone",
+   "ats": "workday",
    "found": 0,
-   "ok": true
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
    "company": "Dimensional Fund Advisors",
@@ -1189,13 +1189,6 @@
    "ats": "ashby",
    "found": 0,
    "ok": true
-  },
-  {
-   "company": "Barclays",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
   },
   {
    "company": "FalconX",
@@ -1233,6 +1226,13 @@
    "ok": true
   },
   {
+   "company": "CIBC",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
    "company": "Jane Street",
    "token": "janestreet",
    "ats": "greenhouse",
@@ -1240,11 +1240,11 @@
    "ok": true
   },
   {
-   "company": "Citi",
-   "ats": "workday",
+   "company": "Crypto com",
+   "token": "crypto",
+   "ats": "lever",
    "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
+   "ok": true
   },
   {
    "company": "Level Equity",
@@ -1261,14 +1261,7 @@
    "ok": true
   },
   {
-   "company": "CIBC",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
-   "company": "Fifth Third Bank",
+   "company": "Deutsche Bank",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -1282,7 +1275,7 @@
    "error": "HTTP 429"
   },
   {
-   "company": "Houlihan Lokey",
+   "company": "Fifth Third Bank",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -1294,6 +1287,13 @@
    "ats": "greenhouse",
    "found": 0,
    "ok": true
+  },
+  {
+   "company": "Citi",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
    "company": "Mercury",
@@ -1310,14 +1310,7 @@
    "ok": true
   },
   {
-   "company": "Invesco",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
-   "company": "Deutsche Bank",
+   "company": "KeyBank",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -1331,7 +1324,14 @@
    "ok": true
   },
   {
-   "company": "KeyBank",
+   "company": "Houlihan Lokey",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
+   "company": "Invesco",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -1359,18 +1359,18 @@
    "ok": true
   },
   {
-   "company": "Pharo Management",
-   "token": "pharomanagement",
-   "ats": "greenhouse",
-   "found": 0,
-   "ok": true
-  },
-  {
    "company": "Mastercard",
    "ats": "workday",
    "found": 0,
    "ok": false,
    "error": "HTTP 429"
+  },
+  {
+   "company": "Pharo Management",
+   "token": "pharomanagement",
+   "ats": "greenhouse",
+   "found": 0,
+   "ok": true
   },
   {
    "company": "Plaid",
@@ -1381,20 +1381,6 @@
   },
   {
    "company": "Moelis & Company",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
-   "company": "Nationwide",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
-   "company": "Northwestern Mutual",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -1422,6 +1408,20 @@
    "ok": true
   },
   {
+   "company": "Lombard Odier IM",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
+   "company": "LSEG",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
    "company": "Rothschild & Co",
    "token": "https://www.rothschildandco.com/sitemap.xml",
    "ats": "sitemap",
@@ -1430,7 +1430,7 @@
    "error": "HTTP 403"
   },
   {
-   "company": "LSEG",
+   "company": "Nationwide",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -1444,28 +1444,7 @@
    "ok": true
   },
   {
-   "company": "Lombard Odier IM",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
-   "company": "PJT Partners",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
-   "company": "Trade Republic",
-   "token": "traderepublic",
-   "ats": "greenhouse",
-   "found": 0,
-   "ok": true
-  },
-  {
-   "company": "PSG Equity",
+   "company": "Northwestern Mutual",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -1479,16 +1458,37 @@
    "error": "HTTP 429"
   },
   {
-   "company": "Unit",
-   "token": "unit",
-   "ats": "ashby",
+   "company": "Sands Capital",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
+   "company": "Trade Republic",
+   "token": "traderepublic",
+   "ats": "greenhouse",
    "found": 0,
    "ok": true
   },
   {
-   "company": "Valkyrie Trading",
-   "token": "valkyrietrading",
-   "ats": "lever",
+   "company": "SouthState Bank",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
+   "company": "Robeco",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
+   "company": "Unit",
+   "token": "unit",
+   "ats": "ashby",
    "found": 0,
    "ok": true
   },
@@ -1500,22 +1500,22 @@
    "ok": true
   },
   {
-   "company": "Sands Capital",
-   "ats": "workday",
+   "company": "Valkyrie Trading",
+   "token": "valkyrietrading",
+   "ats": "lever",
    "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
-   "company": "SouthState Bank",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
+   "ok": true
   },
   {
    "company": "Waterfall Asset Management",
    "token": "waterfall",
+   "ats": "lever",
+   "found": 0,
+   "ok": true
+  },
+  {
+   "company": "Wealthfront",
+   "token": "wealthfront",
    "ats": "lever",
    "found": 0,
    "ok": true
@@ -1528,7 +1528,21 @@
    "ok": true
   },
   {
-   "company": "Robeco",
+   "company": "U.S. Bank",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
+   "company": "PSG Equity",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
+   "company": "PJT Partners",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -1561,13 +1575,6 @@
    "ats": "greenhouse",
    "found": 0,
    "ok": true
-  },
-  {
-   "company": "U.S. Bank",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
   },
   {
    "company": "Visa",
@@ -1605,13 +1612,6 @@
    "ok": true
   },
   {
-   "company": "Baker Tilly",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
    "company": "Putnam Associates",
    "token": "putnamassociatesllc",
    "ats": "greenhouse",
@@ -1631,13 +1631,6 @@
    "ats": "greenhouse",
    "found": 0,
    "ok": true
-  },
-  {
-   "company": "Gartner",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
   },
   {
    "company": "Thoughtworks",
@@ -1661,25 +1654,11 @@
    "ok": true
   },
   {
-   "company": "Accenture",
+   "company": "Baker Tilly",
    "ats": "workday",
    "found": 0,
    "ok": false,
    "error": "HTTP 429"
-  },
-  {
-   "company": "Guidehouse",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
-   "company": "Wealthfront",
-   "token": "wealthfront",
-   "ats": "lever",
-   "found": 0,
-   "ok": true
   },
   {
    "company": "Airtable",
@@ -1689,9 +1668,23 @@
    "ok": true
   },
   {
+   "company": "Agicap",
+   "token": "agicap",
+   "ats": "lever",
+   "found": 0,
+   "ok": true
+  },
+  {
    "company": "Algolia",
    "token": "algolia",
    "ats": "greenhouse",
+   "found": 0,
+   "ok": true
+  },
+  {
+   "company": "Ankorstore",
+   "token": "ankorstore",
+   "ats": "ashby",
    "found": 0,
    "ok": true
   },
@@ -1717,8 +1710,8 @@
    "ok": true
   },
   {
-   "company": "Ankorstore",
-   "token": "ankorstore",
+   "company": "Ardea Partners",
+   "token": "ardea-partners",
    "ats": "ashby",
    "found": 0,
    "ok": true
@@ -1738,11 +1731,11 @@
    "ok": true
   },
   {
-   "company": "Ardea Partners",
-   "token": "ardea-partners",
-   "ats": "ashby",
+   "company": "Gartner",
+   "ats": "workday",
    "found": 0,
-   "ok": true
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
    "company": "Audax Group",
@@ -1752,7 +1745,14 @@
    "ok": true
   },
   {
-   "company": "Stout",
+   "company": "Guidehouse",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
+   "company": "Accenture",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -1773,11 +1773,11 @@
    "ok": true
   },
   {
-   "company": "Agicap",
-   "token": "agicap",
-   "ats": "lever",
+   "company": "Stout",
+   "ats": "workday",
    "found": 0,
-   "ok": true
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
    "company": "Bessemer Venture Partners",
@@ -1794,18 +1794,18 @@
    "ok": true
   },
   {
-   "company": "Ankura",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
    "company": "Box",
    "token": "boxinc",
    "ats": "greenhouse",
    "found": 0,
    "ok": true
+  },
+  {
+   "company": "Ankura",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
    "company": "Autodesk",
@@ -1823,6 +1823,13 @@
   },
   {
    "company": "Baker Hughes",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
+   "company": "Brown Edwards",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -1857,14 +1864,7 @@
    "ok": true
   },
   {
-   "company": "Brown Edwards",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
-   "company": "Brown Gibbons Lang & Company",
+   "company": "BBVA",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -1892,6 +1892,13 @@
    "ok": true
   },
   {
+   "company": "Brown Gibbons Lang & Company",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
    "company": "Cursor (Anysphere)",
    "token": "cursor",
    "ats": "ashby",
@@ -1913,13 +1920,6 @@
    "error": "HTTP 429"
   },
   {
-   "company": "BBVA",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
    "company": "Deliveroo",
    "token": "deliveroo",
    "ats": "ashby",
@@ -1929,13 +1929,6 @@
   {
    "company": "Discord",
    "token": "discord",
-   "ats": "greenhouse",
-   "found": 0,
-   "ok": true
-  },
-  {
-   "company": "Doctolib",
-   "token": "doctolib",
    "ats": "greenhouse",
    "found": 0,
    "ok": true
@@ -1964,6 +1957,13 @@
   {
    "company": "Ducera Partners",
    "token": "ducerapartners",
+   "ats": "greenhouse",
+   "found": 0,
+   "ok": true
+  },
+  {
+   "company": "Doctolib",
+   "token": "doctolib",
    "ats": "greenhouse",
    "found": 0,
    "ok": true
@@ -2025,13 +2025,6 @@
    "ok": true
   },
   {
-   "company": "Ciena",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
    "company": "GetYourGuide",
    "token": "getyourguide",
    "ats": "greenhouse",
@@ -2046,7 +2039,7 @@
    "ok": true
   },
   {
-   "company": "Centrica",
+   "company": "Ciena",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -2054,6 +2047,13 @@
   },
   {
    "company": "Crowdstrike",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
+   "company": "Centrica",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -2074,6 +2074,13 @@
    "ok": true
   },
   {
+   "company": "Colliers",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
    "company": "Dow Jones",
    "ats": "workday",
    "found": 0,
@@ -2088,21 +2095,14 @@
    "error": "HTTP 429"
   },
   {
-   "company": "Colliers",
+   "company": "Global Infrastructure Advisors",
    "ats": "workday",
    "found": 0,
    "ok": false,
    "error": "HTTP 429"
   },
   {
-   "company": "Global Gate",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
-   "company": "Global Atlantic",
+   "company": "Frontier Economics",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -2123,7 +2123,14 @@
    "ok": true
   },
   {
-   "company": "Global Infrastructure Advisors",
+   "company": "Global Gate",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
+   "company": "Greystar",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -2158,14 +2165,7 @@
    "ok": true
   },
   {
-   "company": "Frontier Economics",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
-   "company": "Greystar",
+   "company": "Global Atlantic",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -2193,14 +2193,14 @@
    "error": "HTTP 429"
   },
   {
-   "company": "HarbourVest",
+   "company": "Grosvenor",
    "ats": "workday",
    "found": 0,
    "ok": false,
    "error": "HTTP 429"
   },
   {
-   "company": "Grosvenor",
+   "company": "Gunvor",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -2235,7 +2235,7 @@
    "ok": true
   },
   {
-   "company": "Gunvor",
+   "company": "HarbourVest",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -2291,18 +2291,18 @@
    "ok": true
   },
   {
-   "company": "Julius Baer",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
    "company": "N26",
    "token": "n26",
    "ats": "greenhouse",
    "found": 0,
    "ok": true
+  },
+  {
+   "company": "Julius Baer",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
    "company": "National Gas",
@@ -2382,14 +2382,7 @@
    "error": "HTTP 429"
   },
   {
-   "company": "Motorola Solutions",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
-   "company": "NASDAQ",
+   "company": "Liberty Global",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -2410,28 +2403,7 @@
    "ok": true
   },
   {
-   "company": "NCR Atleos",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
    "company": "MBDA",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
-   "company": "project44",
-   "token": "project44",
-   "ats": "greenhouse",
-   "found": 0,
-   "ok": true
-  },
-  {
-   "company": "Nordic Semiconductor",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -2452,11 +2424,25 @@
    "ok": true
   },
   {
+   "company": "project44",
+   "token": "project44",
+   "ats": "greenhouse",
+   "found": 0,
+   "ok": true
+  },
+  {
    "company": "Quilter",
    "token": "quilter",
    "ats": "ashby",
    "found": 0,
    "ok": true
+  },
+  {
+   "company": "Motorola Solutions",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
    "company": "Railway",
@@ -2466,16 +2452,16 @@
    "ok": true
   },
   {
+   "company": "NASDAQ",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
    "company": "Quizlet",
    "token": "quizlet-inc",
    "ats": "ashby",
-   "found": 0,
-   "ok": true
-  },
-  {
-   "company": "Readystate",
-   "token": "readystate",
-   "ats": "greenhouse",
    "found": 0,
    "ok": true
   },
@@ -2494,6 +2480,13 @@
    "ok": true
   },
   {
+   "company": "Render",
+   "token": "render",
+   "ats": "ashby",
+   "found": 0,
+   "ok": true
+  },
+  {
    "company": "Replit",
    "token": "replit",
    "ats": "ashby",
@@ -2501,8 +2494,22 @@
    "ok": true
   },
   {
-   "company": "Render",
-   "token": "render",
+   "company": "Readystate",
+   "token": "readystate",
+   "ats": "greenhouse",
+   "found": 0,
+   "ok": true
+  },
+  {
+   "company": "NCR Atleos",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
+   "company": "Runna",
+   "token": "runna",
    "ats": "ashby",
    "found": 0,
    "ok": true
@@ -2522,14 +2529,7 @@
    "ok": true
   },
   {
-   "company": "Runna",
-   "token": "runna",
-   "ats": "ashby",
-   "found": 0,
-   "ok": true
-  },
-  {
-   "company": "Oxford Nanopore Technologies",
+   "company": "Nordic Semiconductor",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -2592,14 +2592,14 @@
    "ok": true
   },
   {
-   "company": "Oxford Properties Group",
+   "company": "Oxford Nanopore Technologies",
    "ats": "workday",
    "found": 0,
    "ok": false,
    "error": "HTTP 429"
   },
   {
-   "company": "Liberty Global",
+   "company": "Oxford Properties Group",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -2662,13 +2662,6 @@
    "ok": true
   },
   {
-   "company": "Thought Machine",
-   "token": "thought-machine",
-   "ats": "ashby",
-   "found": 0,
-   "ok": true
-  },
-  {
    "company": "Ryan Specialty",
    "ats": "workday",
    "found": 0,
@@ -2676,15 +2669,9 @@
    "error": "HTTP 429"
   },
   {
-   "company": "Qualcomm",
-   "ats": "workday",
-   "found": 0,
-   "ok": true
-  },
-  {
-   "company": "Twilio",
-   "token": "twilio",
-   "ats": "greenhouse",
+   "company": "Thought Machine",
+   "token": "thought-machine",
+   "ats": "ashby",
    "found": 0,
    "ok": true
   },
@@ -2692,6 +2679,13 @@
    "company": "Treefera",
    "token": "treefera",
    "ats": "ashby",
+   "found": 0,
+   "ok": true
+  },
+  {
+   "company": "Twilio",
+   "token": "twilio",
+   "ats": "greenhouse",
    "found": 0,
    "ok": true
   },
@@ -2717,6 +2711,19 @@
    "ok": true
   },
   {
+   "company": "Standard Chartered",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
+   "company": "Qualcomm",
+   "ats": "workday",
+   "found": 0,
+   "ok": true
+  },
+  {
    "company": "Vanta",
    "token": "vanta",
    "ats": "ashby",
@@ -2724,18 +2731,18 @@
    "ok": true
   },
   {
+   "company": "State Street",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
    "company": "Vercel",
    "token": "vercel",
    "ats": "greenhouse",
    "found": 0,
    "ok": true
-  },
-  {
-   "company": "Santander",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
   },
   {
    "company": "Weaviate",
@@ -2759,13 +2766,6 @@
    "ok": true
   },
   {
-   "company": "State Street",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
    "company": "Writer",
    "token": "writer",
    "ats": "ashby",
@@ -2778,6 +2778,20 @@
    "ats": "lever",
    "found": 0,
    "ok": true
+  },
+  {
+   "company": "Santander",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
+   "company": "Tencent",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
    "company": "Zscaler",
@@ -2794,25 +2808,11 @@
    "error": "HTTP 429"
   },
   {
-   "company": "Tencent",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
    "company": "Zopa",
    "token": "zopa",
    "ats": "lever",
    "found": 0,
    "ok": true
-  },
-  {
-   "company": "Standard Chartered",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
   },
   {
    "company": "UserTesting",
@@ -25102,6 +25102,195 @@
    "manual": true
   },
   {
+   "id": "ab-keyrock-2665c2ed-9131-46d9-9a05-564e7a719d33",
+   "company": "Keyrock",
+   "ats": "ashby",
+   "title": "Quantitative Analyst Intern (Digital Assets Market Making - HFT) - Brussels",
+   "location": "Brussels; London; London; London OR Brussels",
+   "regions": [
+    "uk",
+    "europe"
+   ],
+   "url": "https://jobs.ashbyhq.com/Keyrock/2665c2ed-9131-46d9-9a05-564e7a719d33",
+   "postedAt": "2026-12-06T00:44:17.107+00:00",
+   "department": "Trading & Research",
+   "kind": "internship",
+   "year": 2026,
+   "yearSource": "description",
+   "season": "summer",
+   "track": "quant",
+   "industry": "finance",
+   "tags": [
+    "crypto"
+   ],
+   "cycle": 2026,
+   "cycleSource": "description",
+   "excerpt": "Quantitative Analyst Intern - Digital Assets Market Making (HFT) - Brussels Since 2017, Keyrock has been a change-maker in digital assets. We're a global, remote-first team of 200+ people across 40+ nationalities, with hubs in Brussels, London and Paris and New York. We provide liquidity across 80+ centralized and dece",
+   "hasDeadlineHint": true
+  },
+  {
+   "id": "ab-keyrock-959a9226-816b-4894-80e6-feaa79018d03",
+   "company": "Keyrock",
+   "ats": "ashby",
+   "title": "DeFi Quant Trader Intern (Credit) - London",
+   "location": "London; Brussels; London; London OR Brussels",
+   "regions": [
+    "uk",
+    "europe"
+   ],
+   "url": "https://jobs.ashbyhq.com/Keyrock/959a9226-816b-4894-80e6-feaa79018d03",
+   "postedAt": "2026-12-06T00:44:06.908+00:00",
+   "department": "Trading & Research",
+   "kind": "internship",
+   "year": 2026,
+   "yearSource": "description",
+   "season": "summer",
+   "track": "quant",
+   "industry": "finance",
+   "tags": [
+    "crypto"
+   ],
+   "cycle": 2026,
+   "cycleSource": "description",
+   "excerpt": "DeFi Quant Trader Intern (Credit) Since 2017, Keyrock has been a change-maker in digital assets. We're a global, remote-first team of 200+ people across 40+ nationalities, with hubs in Brussels, London, Paris and New York. We provide liquidity across 80+ centralized and decentralized exchanges - a position cemented by ",
+   "hasDeadlineHint": true
+  },
+  {
+   "id": "ab-keyrock-6b46ce15-7e6b-4213-9eb4-41cc64577e24",
+   "company": "Keyrock",
+   "ats": "ashby",
+   "title": "DeFi Quant Trader Intern (Credit) - Brussels",
+   "location": "Brussels; London; London; London OR Brussels",
+   "regions": [
+    "uk",
+    "europe"
+   ],
+   "url": "https://jobs.ashbyhq.com/Keyrock/6b46ce15-7e6b-4213-9eb4-41cc64577e24",
+   "postedAt": "2026-12-06T00:44:02.493+00:00",
+   "department": "Trading & Research",
+   "kind": "internship",
+   "year": 2026,
+   "yearSource": "description",
+   "season": "summer",
+   "track": "quant",
+   "industry": "finance",
+   "tags": [
+    "crypto"
+   ],
+   "cycle": 2026,
+   "cycleSource": "description",
+   "excerpt": "DeFi Quant Trader Intern (Credit) Since 2017, Keyrock has been a change-maker in digital assets. We're a global, remote-first team of 200+ people across 40+ nationalities, with hubs in Brussels, London, Paris and New York. We provide liquidity across 80+ centralized and decentralized exchanges - a position cemented by ",
+   "hasDeadlineHint": true
+  },
+  {
+   "id": "ab-keyrock-4cae20e0-f315-4ccb-aa8e-df0e87969313",
+   "company": "Keyrock",
+   "ats": "ashby",
+   "title": "DeFi Quant Research Intern (Digital Assets Market Making) - Brussels",
+   "location": "Brussels; London; London; London OR Brussels",
+   "regions": [
+    "uk",
+    "europe"
+   ],
+   "url": "https://jobs.ashbyhq.com/Keyrock/4cae20e0-f315-4ccb-aa8e-df0e87969313",
+   "postedAt": "2026-12-06T00:43:51.225+00:00",
+   "department": "Trading & Research",
+   "kind": "internship",
+   "year": 2026,
+   "yearSource": "description",
+   "season": "summer",
+   "track": "quant",
+   "industry": "finance",
+   "tags": [
+    "crypto"
+   ],
+   "cycle": 2026,
+   "cycleSource": "description",
+   "excerpt": "DeFi Quant Research Intern - Digital Assets Market Making Since 2017, Keyrock has been a change-maker in digital assets. We're a global, remote-first team of 200+ people across 40+ nationalities, with hubs in Brussels, London, Paris and New York. We provide liquidity across 80+ centralized and decentralized exchanges -",
+   "hasDeadlineHint": true
+  },
+  {
+   "id": "ab-keyrock-c29f8615-0846-4a81-83eb-56dc46522dd1",
+   "company": "Keyrock",
+   "ats": "ashby",
+   "title": "DeFi Quant Research Intern (Digital Assets Market Making) - Brussels",
+   "location": "London; London; London OR Brussels",
+   "regions": [
+    "uk",
+    "europe"
+   ],
+   "url": "https://jobs.ashbyhq.com/Keyrock/c29f8615-0846-4a81-83eb-56dc46522dd1",
+   "postedAt": "2026-12-06T00:43:41.689+00:00",
+   "department": "Trading & Research",
+   "kind": "internship",
+   "year": 2026,
+   "yearSource": "description",
+   "season": "summer",
+   "track": "quant",
+   "industry": "finance",
+   "tags": [
+    "crypto"
+   ],
+   "cycle": 2026,
+   "cycleSource": "description",
+   "excerpt": "DeFi Quant Research Intern - Digital Assets Market Making Since 2017, Keyrock has been a change-maker in digital assets. We're a global, remote-first team of 200+ people across 40+ nationalities, with hubs in Brussels, London, Paris and New York. We provide liquidity across 80+ centralized and decentralized exchanges -",
+   "hasDeadlineHint": true
+  },
+  {
+   "id": "ab-keyrock-99a38fdd-4250-42b9-a92b-5c0f48d563fd",
+   "company": "Keyrock",
+   "ats": "ashby",
+   "title": "Innovation Quant Developer Intern (DeFi/Corporate Development) - London",
+   "location": "London; London; London OR Brussels",
+   "regions": [
+    "uk",
+    "europe"
+   ],
+   "url": "https://jobs.ashbyhq.com/Keyrock/99a38fdd-4250-42b9-a92b-5c0f48d563fd",
+   "postedAt": "2026-12-06T00:42:34.229+00:00",
+   "department": "Trading & Research",
+   "kind": "internship",
+   "year": 2026,
+   "yearSource": "description",
+   "season": "summer",
+   "track": "quant",
+   "industry": "finance",
+   "tags": [
+    "crypto"
+   ],
+   "cycle": 2026,
+   "cycleSource": "description",
+   "excerpt": "Innovation Quant Developer: Intern - DeFi/Corporate Development Since 2017, Keyrock has been a change-maker in digital assets. We're a global, remote-first team of 200+ people across 40+ nationalities, with hubs in Brussels, London, Paris and New York. We provide liquidity across 80+ centralized and decentralized excha",
+   "hasDeadlineHint": true
+  },
+  {
+   "id": "ab-keyrock-d2d0a311-b102-4fda-b537-1a8e926b55c7",
+   "company": "Keyrock",
+   "ats": "ashby",
+   "title": "Innovation Quant Developer Intern (DeFi/Corporate Development) - Brussels",
+   "location": "Brussels; London; London; London OR Brussels",
+   "regions": [
+    "uk",
+    "europe"
+   ],
+   "url": "https://jobs.ashbyhq.com/Keyrock/d2d0a311-b102-4fda-b537-1a8e926b55c7",
+   "postedAt": "2026-12-06T00:42:30.444+00:00",
+   "department": "Trading & Research",
+   "kind": "internship",
+   "year": 2026,
+   "yearSource": "description",
+   "season": "summer",
+   "track": "quant",
+   "industry": "finance",
+   "tags": [
+    "crypto"
+   ],
+   "cycle": 2026,
+   "cycleSource": "description",
+   "excerpt": "Innovation Quant Developer: Intern - DeFi/Corporate Development Since 2017, Keyrock has been a change-maker in digital assets. We're a global, remote-first team of 200+ people across 40+ nationalities, with hubs in Brussels, London, Paris and New York. We provide liquidity across 80+ centralized and decentralized excha",
+   "hasDeadlineHint": true
+  },
+  {
    "id": "wd-texascapitalbank-JR106367",
    "company": "Texas Capital Bank",
    "ats": "workday",
@@ -25480,60 +25669,6 @@
    "hasDeadlineHint": false
   },
   {
-   "id": "ab-keyrock-99a38fdd-4250-42b9-a92b-5c0f48d563fd",
-   "company": "Keyrock",
-   "ats": "ashby",
-   "title": "Innovation Quant Developer Intern (DeFi/Corporate Development) - London",
-   "location": "London; London; London OR Brussels",
-   "regions": [
-    "uk",
-    "europe"
-   ],
-   "url": "https://jobs.ashbyhq.com/Keyrock/99a38fdd-4250-42b9-a92b-5c0f48d563fd",
-   "postedAt": "2026-11-16T21:34:10.506+00:00",
-   "department": "Trading & Research",
-   "kind": "internship",
-   "year": 2026,
-   "yearSource": "description",
-   "season": "summer",
-   "track": "quant",
-   "industry": "finance",
-   "tags": [
-    "crypto"
-   ],
-   "cycle": 2026,
-   "cycleSource": "description",
-   "excerpt": "Innovation Quant Developer: Intern - DeFi/Corporate Development Since 2017, Keyrock has been a change-maker in digital assets. We're a global, remote-first team of 200+ people across 40+ nationalities, with hubs in Brussels, London, Paris and New York. We provide liquidity across 80+ centralized and decentralized excha",
-   "hasDeadlineHint": true
-  },
-  {
-   "id": "ab-keyrock-959a9226-816b-4894-80e6-feaa79018d03",
-   "company": "Keyrock",
-   "ats": "ashby",
-   "title": "DeFi Quant Trader Intern (Credit) - London",
-   "location": "London; Brussels; London; London OR Brussels",
-   "regions": [
-    "uk",
-    "europe"
-   ],
-   "url": "https://jobs.ashbyhq.com/Keyrock/959a9226-816b-4894-80e6-feaa79018d03",
-   "postedAt": "2026-11-16T13:02:21.716+00:00",
-   "department": "Trading & Research",
-   "kind": "internship",
-   "year": 2026,
-   "yearSource": "description",
-   "season": "summer",
-   "track": "quant",
-   "industry": "finance",
-   "tags": [
-    "crypto"
-   ],
-   "cycle": 2026,
-   "cycleSource": "description",
-   "excerpt": "DeFi Quant Trader Intern (Credit) Since 2017, Keyrock has been a change-maker in digital assets. We're a global, remote-first team of 200+ people across 40+ nationalities, with hubs in Brussels, London, Paris and New York. We provide liquidity across 80+ centralized and decentralized exchanges - a position cemented by ",
-   "hasDeadlineHint": true
-  },
-  {
    "id": "gh-roarkcapitalgroup-5442468008",
    "company": "Roark Capital Group",
    "ats": "greenhouse",
@@ -25764,114 +25899,6 @@
    "cycleSource": "title",
    "excerpt": "<p><span data-contrast= auto >Schneider Downs provides a caring culture that supports what matters most to emerging professionals, like yourself, including work-life flexibility, career growth, the chance to receive one-on-one mentoring, and learning opportunities meant to inspire your professional development. Experie",
    "hasDeadlineHint": false
-  },
-  {
-   "id": "ab-keyrock-2665c2ed-9131-46d9-9a05-564e7a719d33",
-   "company": "Keyrock",
-   "ats": "ashby",
-   "title": "Quantitative Analyst Intern (Digital Assets Market Making - HFT) - Brussels",
-   "location": "Brussels; London; London; London OR Brussels",
-   "regions": [
-    "uk",
-    "europe"
-   ],
-   "url": "https://jobs.ashbyhq.com/Keyrock/2665c2ed-9131-46d9-9a05-564e7a719d33",
-   "postedAt": "2026-11-03T14:29:33.304+00:00",
-   "department": "Trading & Research",
-   "kind": "internship",
-   "year": 2026,
-   "yearSource": "description",
-   "season": "summer",
-   "track": "quant",
-   "industry": "finance",
-   "tags": [
-    "crypto"
-   ],
-   "cycle": 2026,
-   "cycleSource": "description",
-   "excerpt": "Quantitative Analyst Intern - Digital Assets Market Making (HFT) - Brussels Since 2017, Keyrock has been a change-maker in digital assets. We're a global, remote-first team of 200+ people across 40+ nationalities, with hubs in Brussels, London and Paris and New York. We provide liquidity across 80+ centralized and dece",
-   "hasDeadlineHint": true
-  },
-  {
-   "id": "ab-keyrock-d2d0a311-b102-4fda-b537-1a8e926b55c7",
-   "company": "Keyrock",
-   "ats": "ashby",
-   "title": "Innovation Quant Developer Intern (DeFi/Corporate Development) - Brussels",
-   "location": "Brussels; London; London; London OR Brussels",
-   "regions": [
-    "uk",
-    "europe"
-   ],
-   "url": "https://jobs.ashbyhq.com/Keyrock/d2d0a311-b102-4fda-b537-1a8e926b55c7",
-   "postedAt": "2026-11-03T14:25:52.226+00:00",
-   "department": "Trading & Research",
-   "kind": "internship",
-   "year": 2026,
-   "yearSource": "description",
-   "season": "summer",
-   "track": "quant",
-   "industry": "finance",
-   "tags": [
-    "crypto"
-   ],
-   "cycle": 2026,
-   "cycleSource": "description",
-   "excerpt": "Innovation Quant Developer: Intern - DeFi/Corporate Development Since 2017, Keyrock has been a change-maker in digital assets. We're a global, remote-first team of 200+ people across 40+ nationalities, with hubs in Brussels, London, Paris and New York. We provide liquidity across 80+ centralized and decentralized excha",
-   "hasDeadlineHint": true
-  },
-  {
-   "id": "ab-keyrock-6b46ce15-7e6b-4213-9eb4-41cc64577e24",
-   "company": "Keyrock",
-   "ats": "ashby",
-   "title": "DeFi Quant Trader Intern (Credit) - Brussels",
-   "location": "Brussels; London; London; London OR Brussels",
-   "regions": [
-    "uk",
-    "europe"
-   ],
-   "url": "https://jobs.ashbyhq.com/Keyrock/6b46ce15-7e6b-4213-9eb4-41cc64577e24",
-   "postedAt": "2026-11-03T14:24:32.021+00:00",
-   "department": "Trading & Research",
-   "kind": "internship",
-   "year": 2026,
-   "yearSource": "description",
-   "season": "summer",
-   "track": "quant",
-   "industry": "finance",
-   "tags": [
-    "crypto"
-   ],
-   "cycle": 2026,
-   "cycleSource": "description",
-   "excerpt": "DeFi Quant Trader Intern (Credit) Since 2017, Keyrock has been a change-maker in digital assets. We're a global, remote-first team of 200+ people across 40+ nationalities, with hubs in Brussels, London, Paris and New York. We provide liquidity across 80+ centralized and decentralized exchanges - a position cemented by ",
-   "hasDeadlineHint": true
-  },
-  {
-   "id": "ab-keyrock-4cae20e0-f315-4ccb-aa8e-df0e87969313",
-   "company": "Keyrock",
-   "ats": "ashby",
-   "title": "DeFi Quant Research Intern (Digital Assets Market Making) - Brussels",
-   "location": "Brussels; London; London; London OR Brussels",
-   "regions": [
-    "uk",
-    "europe"
-   ],
-   "url": "https://jobs.ashbyhq.com/Keyrock/4cae20e0-f315-4ccb-aa8e-df0e87969313",
-   "postedAt": "2026-11-03T14:24:00.276+00:00",
-   "department": "Trading & Research",
-   "kind": "internship",
-   "year": 2026,
-   "yearSource": "description",
-   "season": "summer",
-   "track": "quant",
-   "industry": "finance",
-   "tags": [
-    "crypto"
-   ],
-   "cycle": 2026,
-   "cycleSource": "description",
-   "excerpt": "DeFi Quant Research Intern - Digital Assets Market Making Since 2017, Keyrock has been a change-maker in digital assets. We're a global, remote-first team of 200+ people across 40+ nationalities, with hubs in Brussels, London, Paris and New York. We provide liquidity across 80+ centralized and decentralized exchanges -",
-   "hasDeadlineHint": true
   },
   {
    "id": "gh-lincolninternational-8348513",
