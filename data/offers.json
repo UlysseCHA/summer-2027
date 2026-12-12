@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T09:07:54.448Z",
+ "generatedAt": "2026-12-12T05:42:17.623Z",
  "target": {
   "year": 2027,
   "season": "summer",
@@ -7,28 +7,28 @@
   "windowEnd": "2027-07-31"
  },
  "counts": {
-  "total": 1049,
+  "total": 1032,
   "byYear": {
-   "2026": 21,
-   "2027": 509,
-   "2028": 44,
-   "non precisee": 475
+   "2026": 19,
+   "2027": 498,
+   "2028": 43,
+   "non precisee": 472
   },
   "byCycle": {
-   "2026": 21,
-   "2027": 820,
-   "2028": 44,
-   "non precisee": 164
+   "2026": 19,
+   "2027": 811,
+   "2028": 43,
+   "non precisee": 159
   },
   "byIndustry": {
-   "finance": 305,
-   "tech": 666,
-   "consulting": 78
+   "tech": 663,
+   "consulting": 73,
+   "finance": 296
   },
   "byKind": {
-   "internship": 779,
-   "early-career": 47,
-   "graduate": 223
+   "internship": 773,
+   "graduate": 217,
+   "early-career": 42
   }
  },
  "sources": [
@@ -40,24 +40,24 @@
    "ok": true
   },
   {
-   "company": "Retail Insights",
-   "token": "retailinsights",
+   "company": "SpaceX",
+   "token": "spacex",
    "ats": "greenhouse",
    "found": 56,
    "ok": true
   },
   {
-   "company": "SpaceX",
-   "token": "spacex",
+   "company": "Retail Insights",
+   "token": "retailinsights",
    "ats": "greenhouse",
-   "found": 55,
+   "found": 51,
    "ok": true
   },
   {
    "company": "Waymo",
    "token": "waymo",
    "ats": "greenhouse",
-   "found": 48,
+   "found": 47,
    "ok": true
   },
   {
@@ -75,13 +75,6 @@
    "ok": true
   },
   {
-   "company": "Jump Trading",
-   "token": "jumptrading",
-   "ats": "greenhouse",
-   "found": 26,
-   "ok": true
-  },
-  {
    "company": "Third Bridge",
    "token": "thirdbridge",
    "ats": "greenhouse",
@@ -89,10 +82,17 @@
    "ok": true
   },
   {
+   "company": "Jump Trading",
+   "token": "jumptrading",
+   "ats": "greenhouse",
+   "found": 23,
+   "ok": true
+  },
+  {
    "company": "Robinhood",
    "token": "robinhood",
    "ats": "greenhouse",
-   "found": 22,
+   "found": 23,
    "ok": true
   },
   {
@@ -131,17 +131,17 @@
    "ok": true
   },
   {
-   "company": "IMC Trading",
-   "token": "imc",
+   "company": "Lyft",
+   "token": "lyft",
    "ats": "greenhouse",
    "found": 17,
    "ok": true
   },
   {
-   "company": "Lyft",
-   "token": "lyft",
+   "company": "IMC Trading",
+   "token": "imc",
    "ats": "greenhouse",
-   "found": 17,
+   "found": 16,
    "ok": true
   },
   {
@@ -152,15 +152,15 @@
    "ok": true
   },
   {
-   "company": "AlphaSights",
-   "token": "alphasights",
+   "company": "Pinterest",
+   "token": "pinterest",
    "ats": "greenhouse",
-   "found": 15,
+   "found": 16,
    "ok": true
   },
   {
-   "company": "Pinterest",
-   "token": "pinterest",
+   "company": "AlphaSights",
+   "token": "alphasights",
    "ats": "greenhouse",
    "found": 15,
    "ok": true
@@ -187,16 +187,23 @@
    "ok": true
   },
   {
-   "company": "Capital One",
-   "ats": "workday",
-   "found": 13,
-   "ok": true
-  },
-  {
    "company": "Schonfeld",
    "token": "schonfeld",
    "ats": "greenhouse",
    "found": 13,
+   "ok": true
+  },
+  {
+   "company": "Celonis",
+   "token": "celonis",
+   "ats": "greenhouse",
+   "found": 13,
+   "ok": true
+  },
+  {
+   "company": "Capital One",
+   "ats": "workday",
+   "found": 12,
    "ok": true
   },
   {
@@ -207,8 +214,8 @@
    "ok": true
   },
   {
-   "company": "Celonis",
-   "token": "celonis",
+   "company": "Affirm",
+   "token": "affirm",
    "ats": "greenhouse",
    "found": 11,
    "ok": true
@@ -242,13 +249,6 @@
    "ok": true
   },
   {
-   "company": "StepStone Group",
-   "token": "stepstone",
-   "ats": "greenhouse",
-   "found": 10,
-   "ok": true
-  },
-  {
    "company": "Charles River Associates",
    "token": "charlesriverassociates",
    "ats": "greenhouse",
@@ -256,10 +256,10 @@
    "ok": true
   },
   {
-   "company": "Affirm",
-   "token": "affirm",
+   "company": "StepStone Group",
+   "token": "stepstone",
    "ats": "greenhouse",
-   "found": 10,
+   "found": 9,
    "ok": true
   },
   {
@@ -277,22 +277,8 @@
    "ok": true
   },
   {
-   "company": "Virtu Financial",
-   "token": "virtu",
-   "ats": "greenhouse",
-   "found": 8,
-   "ok": true
-  },
-  {
    "company": "Airbnb",
    "token": "airbnb",
-   "ats": "greenhouse",
-   "found": 8,
-   "ok": true
-  },
-  {
-   "company": "Figma",
-   "token": "figma",
    "ats": "greenhouse",
    "found": 8,
    "ok": true
@@ -312,6 +298,13 @@
    "ok": true
   },
   {
+   "company": "Virtu Financial",
+   "token": "virtu",
+   "ats": "greenhouse",
+   "found": 7,
+   "ok": true
+  },
+  {
    "company": "AlixPartners",
    "token": "alixpartners",
    "ats": "greenhouse",
@@ -319,15 +312,15 @@
    "ok": true
   },
   {
-   "company": "Alan",
-   "token": "alan",
-   "ats": "ashby",
+   "company": "Cloudflare",
+   "token": "cloudflare",
+   "ats": "greenhouse",
    "found": 7,
    "ok": true
   },
   {
-   "company": "Cloudflare",
-   "token": "cloudflare",
+   "company": "Figma",
+   "token": "figma",
    "ats": "greenhouse",
    "found": 7,
    "ok": true
@@ -382,15 +375,9 @@
    "ok": true
   },
   {
-   "company": "Applied Intuition",
-   "token": "applied",
+   "company": "Alan",
+   "token": "alan",
    "ats": "ashby",
-   "found": 6,
-   "ok": true
-  },
-  {
-   "company": "Gartner",
-   "ats": "workday",
    "found": 6,
    "ok": true
   },
@@ -404,20 +391,6 @@
   {
    "company": "Epic Games",
    "token": "epicgames",
-   "ats": "greenhouse",
-   "found": 6,
-   "ok": true
-  },
-  {
-   "company": "MongoDB",
-   "token": "mongodb",
-   "ats": "greenhouse",
-   "found": 6,
-   "ok": true
-  },
-  {
-   "company": "Together AI",
-   "token": "togetherai",
    "ats": "greenhouse",
    "found": 6,
    "ok": true
@@ -437,8 +410,8 @@
    "ok": true
   },
   {
-   "company": "Voleon",
-   "token": "voleon",
+   "company": "Applied Intuition",
+   "token": "applied",
    "ats": "ashby",
    "found": 5,
    "ok": true
@@ -486,9 +459,23 @@
    "ok": true
   },
   {
+   "company": "MongoDB",
+   "token": "mongodb",
+   "ats": "greenhouse",
+   "found": 5,
+   "ok": true
+  },
+  {
    "company": "Perplexity",
    "token": "perplexity",
    "ats": "ashby",
+   "found": 5,
+   "ok": true
+  },
+  {
+   "company": "Together AI",
+   "token": "togetherai",
+   "ats": "greenhouse",
    "found": 5,
    "ok": true
   },
@@ -521,15 +508,22 @@
    "ok": true
   },
   {
+   "company": "Moore Colson",
+   "token": "moorecolson",
+   "ats": "lever",
+   "found": 4,
+   "ok": true
+  },
+  {
    "company": "Texas Capital Bank",
    "ats": "workday",
    "found": 4,
    "ok": true
   },
   {
-   "company": "Moore Colson",
-   "token": "moorecolson",
-   "ats": "lever",
+   "company": "Qonto",
+   "token": "qonto",
+   "ats": "ashby",
    "found": 4,
    "ok": true
   },
@@ -561,8 +555,22 @@
    "ok": true
   },
   {
+   "company": "Voleon",
+   "token": "voleon",
+   "ats": "ashby",
+   "found": 3,
+   "ok": true
+  },
+  {
    "company": "Voloridge Investment Management",
    "token": "voloridgeinvestmentmanagement",
+   "ats": "greenhouse",
+   "found": 3,
+   "ok": true
+  },
+  {
+   "company": "Guidepoint",
+   "token": "guidepoint",
    "ats": "greenhouse",
    "found": 3,
    "ok": true
@@ -582,6 +590,13 @@
    "ok": true
   },
   {
+   "company": "Helsing",
+   "token": "helsing",
+   "ats": "greenhouse",
+   "found": 3,
+   "ok": true
+  },
+  {
    "company": "Mirakl",
    "token": "mirakl",
    "ats": "greenhouse",
@@ -589,15 +604,8 @@
    "ok": true
   },
   {
-   "company": "Qonto",
-   "token": "qonto",
-   "ats": "ashby",
-   "found": 3,
-   "ok": true
-  },
-  {
-   "company": "AQR Capital",
-   "token": "aqr",
+   "company": "Akuna Capital",
+   "token": "akunacapital",
    "ats": "greenhouse",
    "found": 2,
    "ok": true
@@ -617,15 +625,15 @@
    "ok": true
   },
   {
-   "company": "Engineers Gate",
-   "token": "engineersgate",
+   "company": "ExodusPoint",
+   "token": "exoduspoint",
    "ats": "greenhouse",
    "found": 2,
    "ok": true
   },
   {
-   "company": "ExodusPoint",
-   "token": "exoduspoint",
+   "company": "Engineers Gate",
+   "token": "engineersgate",
    "ats": "greenhouse",
    "found": 2,
    "ok": true
@@ -658,13 +666,6 @@
    "ok": true
   },
   {
-   "company": "Guidepoint",
-   "token": "guidepoint",
-   "ats": "greenhouse",
-   "found": 2,
-   "ok": true
-  },
-  {
    "company": "Block",
    "token": "block",
    "ats": "greenhouse",
@@ -674,13 +675,6 @@
   {
    "company": "Brex",
    "token": "brex",
-   "ats": "greenhouse",
-   "found": 2,
-   "ok": true
-  },
-  {
-   "company": "Helsing",
-   "token": "helsing",
    "ats": "greenhouse",
    "found": 2,
    "ok": true
@@ -742,16 +736,16 @@
    "ok": true
   },
   {
-   "company": "Akuna Capital",
-   "token": "akunacapital",
-   "ats": "greenhouse",
+   "company": "Amber Group",
+   "token": "ambergroup",
+   "ats": "lever",
    "found": 1,
    "ok": true
   },
   {
-   "company": "Amber Group",
-   "token": "ambergroup",
-   "ats": "lever",
+   "company": "AQR Capital",
+   "token": "aqr",
+   "ats": "greenhouse",
    "found": 1,
    "ok": true
   },
@@ -889,6 +883,13 @@
    "ok": true
   },
   {
+   "company": "D.A. Davidson",
+   "token": "dadavidson",
+   "ats": "lever",
+   "found": 1,
+   "ok": true
+  },
+  {
    "company": "Dropbox",
    "token": "dropbox",
    "ats": "greenhouse",
@@ -980,13 +981,6 @@
    "ok": true
   },
   {
-   "company": "D.A. Davidson",
-   "token": "dadavidson",
-   "ats": "lever",
-   "found": 1,
-   "ok": true
-  },
-  {
    "company": "Trainline",
    "token": "trainline",
    "ats": "ashby",
@@ -1022,13 +1016,6 @@
    "ok": true
   },
   {
-   "company": "Anchorage Digital",
-   "token": "anchorage",
-   "ats": "lever",
-   "found": 0,
-   "ok": true
-  },
-  {
    "company": "B2C2",
    "token": "b2c2",
    "ats": "greenhouse",
@@ -1036,14 +1023,14 @@
    "ok": true
   },
   {
-   "company": "Apollo Global",
-   "ats": "workday",
+   "company": "Anchorage Digital",
+   "token": "anchorage",
+   "ats": "lever",
    "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
+   "ok": true
   },
   {
-   "company": "Arrowstreet Capital",
+   "company": "Apollo Global",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -1057,7 +1044,7 @@
    "ok": true
   },
   {
-   "company": "Bank of America",
+   "company": "Arrowstreet Capital",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -1071,49 +1058,7 @@
    "ok": true
   },
   {
-   "company": "BlackEdge Capital",
-   "token": "blackedgecapital",
-   "ats": "greenhouse",
-   "found": 0,
-   "ok": true
-  },
-  {
-   "company": "abrdn",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
-   "company": "Alantra",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
-   "company": "Blockchain com",
-   "token": "blockchain",
-   "ats": "greenhouse",
-   "found": 0,
-   "ok": true
-  },
-  {
-   "company": "Bracebridge Capital",
-   "token": "bracebridgecapital",
-   "ats": "greenhouse",
-   "found": 0,
-   "ok": true
-  },
-  {
-   "company": "Ardian",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
-   "company": "Barclays",
+   "company": "Bank of America",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -1127,7 +1072,49 @@
    "ok": true
   },
   {
-   "company": "BlackRock",
+   "company": "BlackEdge Capital",
+   "token": "blackedgecapital",
+   "ats": "greenhouse",
+   "found": 0,
+   "ok": true
+  },
+  {
+   "company": "Blockchain com",
+   "token": "blockchain",
+   "ats": "greenhouse",
+   "found": 0,
+   "ok": true
+  },
+  {
+   "company": "Alantra",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
+   "company": "Bracebridge Capital",
+   "token": "bracebridgecapital",
+   "ats": "greenhouse",
+   "found": 0,
+   "ok": true
+  },
+  {
+   "company": "abrdn",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
+   "company": "Ardian",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
+   "company": "Barclays",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -1148,6 +1135,20 @@
    "error": "HTTP 429"
   },
   {
+   "company": "Blue Owl Capital",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
+   "company": "BlackRock",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
    "company": "Column",
    "token": "column",
    "ats": "ashby",
@@ -1162,7 +1163,7 @@
    "ok": true
   },
   {
-   "company": "Blue Owl Capital",
+   "company": "Cambridge Associates",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -1176,11 +1177,18 @@
    "ok": true
   },
   {
-   "company": "Cambridge Associates",
+   "company": "Barings",
    "ats": "workday",
    "found": 0,
    "ok": false,
    "error": "HTTP 429"
+  },
+  {
+   "company": "Crypto com",
+   "token": "crypto",
+   "ats": "lever",
+   "found": 0,
+   "ok": true
   },
   {
    "company": "FalconX",
@@ -1193,12 +1201,6 @@
    "company": "Fireblocks",
    "token": "fireblocks",
    "ats": "greenhouse",
-   "found": 0,
-   "ok": true
-  },
-  {
-   "company": "Barings",
-   "ats": "workday",
    "found": 0,
    "ok": true
   },
@@ -1217,11 +1219,11 @@
    "ok": true
   },
   {
-   "company": "Citi",
-   "ats": "workday",
+   "company": "Genesis Quant Capital",
+   "token": "genesis",
+   "ats": "lever",
    "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
+   "ok": true
   },
   {
    "company": "Insight Investment",
@@ -1252,7 +1254,7 @@
    "ok": true
   },
   {
-   "company": "Fifth Third Bank",
+   "company": "Citi",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -1266,21 +1268,14 @@
    "ok": true
   },
   {
-   "company": "Genesis Quant Capital",
-   "token": "genesis",
-   "ats": "lever",
-   "found": 0,
-   "ok": true
-  },
-  {
-   "company": "Houlihan Lokey",
+   "company": "Fifth Third Bank",
    "ats": "workday",
    "found": 0,
    "ok": false,
    "error": "HTTP 429"
   },
   {
-   "company": "Invesco",
+   "company": "Houlihan Lokey",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -1301,7 +1296,7 @@
    "ok": true
   },
   {
-   "company": "KeyBank",
+   "company": "Invesco",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -1315,21 +1310,14 @@
    "ok": true
   },
   {
-   "company": "Mastercard",
+   "company": "KeyBank",
    "ats": "workday",
    "found": 0,
    "ok": false,
    "error": "HTTP 429"
   },
   {
-   "company": "Crypto com",
-   "token": "crypto",
-   "ats": "lever",
-   "found": 0,
-   "ok": true
-  },
-  {
-   "company": "Moelis & Company",
+   "company": "Deutsche Bank",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -1364,6 +1352,13 @@
    "ok": true
   },
   {
+   "company": "Mastercard",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
    "company": "Plaid",
    "token": "plaid",
    "ats": "ashby",
@@ -1378,7 +1373,21 @@
    "error": "HTTP 429"
   },
   {
+   "company": "Moelis & Company",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
    "company": "Lombard Odier IM",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
+   "company": "LSEG",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -1393,13 +1402,6 @@
   },
   {
    "company": "Nationwide",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
-   "company": "LSEG",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -1421,7 +1423,7 @@
    "error": "HTTP 403"
   },
   {
-   "company": "Deutsche Bank",
+   "company": "Northwestern Mutual",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -1433,13 +1435,6 @@
    "ats": "greenhouse",
    "found": 0,
    "ok": true
-  },
-  {
-   "company": "Northwestern Mutual",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
   },
   {
    "company": "PJT Partners",
@@ -1456,6 +1451,13 @@
    "error": "HTTP 429"
   },
   {
+   "company": "Raymond James",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
    "company": "Trade Republic",
    "token": "traderepublic",
    "ats": "greenhouse",
@@ -1463,7 +1465,7 @@
    "ok": true
   },
   {
-   "company": "Raymond James",
+   "company": "Sands Capital",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -1477,11 +1479,11 @@
    "ok": true
   },
   {
-   "company": "Sands Capital",
-   "ats": "workday",
+   "company": "Valkyrie Trading",
+   "token": "valkyrietrading",
+   "ats": "lever",
    "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
+   "ok": true
   },
   {
    "company": "Vatic Labs",
@@ -1498,18 +1500,18 @@
    "error": "HTTP 429"
   },
   {
-   "company": "Wealthfront",
-   "token": "wealthfront",
+   "company": "Waterfall Asset Management",
+   "token": "waterfall",
    "ats": "lever",
    "found": 0,
    "ok": true
   },
   {
-   "company": "Robeco",
-   "ats": "workday",
+   "company": "Wealthfront",
+   "token": "wealthfront",
+   "ats": "lever",
    "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
+   "ok": true
   },
   {
    "company": "XTX Markets",
@@ -1519,7 +1521,7 @@
    "ok": true
   },
   {
-   "company": "Visa",
+   "company": "Robeco",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -1561,7 +1563,7 @@
    "error": "HTTP 429"
   },
   {
-   "company": "Triton Partners",
+   "company": "Visa",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -1575,15 +1577,15 @@
    "ok": true
   },
   {
-   "company": "Baker Tilly",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
    "company": "Oliver Wyman",
    "token": "oliverwyman",
+   "ats": "lever",
+   "found": 0,
+   "ok": true
+  },
+  {
+   "company": "Point B",
+   "token": "pointb",
    "ats": "lever",
    "found": 0,
    "ok": true
@@ -1596,25 +1598,11 @@
    "ok": true
   },
   {
-   "company": "Point B",
-   "token": "pointb",
-   "ats": "lever",
-   "found": 0,
-   "ok": true
-  },
-  {
    "company": "Sweeney Conrad",
    "token": "sweeneyconrad",
    "ats": "greenhouse",
    "found": 0,
    "ok": true
-  },
-  {
-   "company": "Guidehouse",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
   },
   {
    "company": "Thoughtworks",
@@ -1624,11 +1612,18 @@
    "ok": true
   },
   {
-   "company": "Accenture",
+   "company": "Baker Tilly",
    "ats": "workday",
    "found": 0,
    "ok": false,
    "error": "HTTP 429"
+  },
+  {
+   "company": "Abridge",
+   "token": "abridge",
+   "ats": "ashby",
+   "found": 0,
+   "ok": true
   },
   {
    "company": "Adams Street Partners",
@@ -1645,18 +1640,18 @@
    "ok": true
   },
   {
-   "company": "Abridge",
-   "token": "abridge",
-   "ats": "ashby",
-   "found": 0,
-   "ok": true
-  },
-  {
    "company": "Agicap",
    "token": "agicap",
    "ats": "lever",
    "found": 0,
    "ok": true
+  },
+  {
+   "company": "Triton Partners",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
    "company": "Airtable",
@@ -1680,16 +1675,23 @@
    "ok": true
   },
   {
-   "company": "Anthropic",
-   "token": "anthropic",
-   "ats": "greenhouse",
+   "company": "Gartner",
+   "ats": "workday",
    "found": 0,
-   "ok": true
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
    "company": "Ankorstore",
    "token": "ankorstore",
    "ats": "ashby",
+   "found": 0,
+   "ok": true
+  },
+  {
+   "company": "Anthropic",
+   "token": "anthropic",
+   "ats": "greenhouse",
    "found": 0,
    "ok": true
   },
@@ -1708,11 +1710,11 @@
    "ok": true
   },
   {
-   "company": "ATKG",
-   "token": "atkgcareers",
-   "ats": "greenhouse",
+   "company": "Guidehouse",
+   "ats": "workday",
    "found": 0,
-   "ok": true
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
    "company": "Audax Group",
@@ -1722,18 +1724,18 @@
    "ok": true
   },
   {
-   "company": "Waterfall Asset Management",
-   "token": "waterfall",
-   "ats": "lever",
+   "company": "ATKG",
+   "token": "atkgcareers",
+   "ats": "greenhouse",
    "found": 0,
    "ok": true
   },
   {
-   "company": "Valkyrie Trading",
-   "token": "valkyrietrading",
-   "ats": "lever",
+   "company": "Accenture",
+   "ats": "workday",
    "found": 0,
-   "ok": true
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
    "company": "Baringa",
@@ -1750,13 +1752,6 @@
    "ok": true
   },
   {
-   "company": "Stout",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
    "company": "Bessemer Venture Partners",
    "token": "bessemerventurepartners",
    "ats": "greenhouse",
@@ -1764,11 +1759,11 @@
    "ok": true
   },
   {
-   "company": "Ankura",
-   "ats": "workday",
+   "company": "BlaBlaCar",
+   "token": "blablacar",
+   "ats": "lever",
    "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
+   "ok": true
   },
   {
    "company": "Box",
@@ -1778,7 +1773,14 @@
    "ok": true
   },
   {
-   "company": "Baker Hughes",
+   "company": "Autodesk",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
+   "company": "Baillie Gifford",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -1799,21 +1801,14 @@
    "ok": true
   },
   {
-   "company": "Baillie Gifford",
+   "company": "BBVA",
    "ats": "workday",
    "found": 0,
    "ok": false,
    "error": "HTTP 429"
   },
   {
-   "company": "Brown Gibbons Lang & Company",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
-   "company": "Cboe Global Markets",
+   "company": "Baker Hughes",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -1827,7 +1822,7 @@
    "ok": true
   },
   {
-   "company": "Cadence",
+   "company": "Brown Gibbons Lang & Company",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -1841,7 +1836,21 @@
    "ok": true
   },
   {
-   "company": "Autodesk",
+   "company": "Cadence",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
+   "company": "Brown Edwards",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
+   "company": "Cboe Global Markets",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -1862,18 +1871,18 @@
    "ok": true
   },
   {
-   "company": "Contentsquare",
-   "token": "contentsquare",
-   "ats": "lever",
-   "found": 0,
-   "ok": true
-  },
-  {
    "company": "Copper.co",
    "token": "copperco",
    "ats": "greenhouse",
    "found": 0,
    "ok": true
+  },
+  {
+   "company": "Stout",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
    "company": "Coursera",
@@ -1890,11 +1899,18 @@
    "ok": true
   },
   {
-   "company": "BlaBlaCar",
-   "token": "blablacar",
+   "company": "Contentsquare",
+   "token": "contentsquare",
    "ats": "lever",
    "found": 0,
    "ok": true
+  },
+  {
+   "company": "Ankura",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
    "company": "Decagon",
@@ -1904,16 +1920,16 @@
    "ok": true
   },
   {
-   "company": "Deliveroo",
-   "token": "deliveroo",
-   "ats": "ashby",
+   "company": "Discord",
+   "token": "discord",
+   "ats": "greenhouse",
    "found": 0,
    "ok": true
   },
   {
-   "company": "Discord",
-   "token": "discord",
-   "ats": "greenhouse",
+   "company": "Deliveroo",
+   "token": "deliveroo",
+   "ats": "ashby",
    "found": 0,
    "ok": true
   },
@@ -1932,13 +1948,6 @@
    "ok": true
   },
   {
-   "company": "Centrica",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
    "company": "Drata",
    "token": "drata",
    "ats": "ashby",
@@ -1953,23 +1962,16 @@
    "ok": true
   },
   {
-   "company": "BBVA",
-   "ats": "workday",
+   "company": "ElevenLabs",
+   "token": "elevenlabs",
+   "ats": "ashby",
    "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
+   "ok": true
   },
   {
    "company": "Elastic",
    "token": "elastic",
    "ats": "greenhouse",
-   "found": 0,
-   "ok": true
-  },
-  {
-   "company": "ElevenLabs",
-   "token": "elevenlabs",
-   "ats": "ashby",
    "found": 0,
    "ok": true
   },
@@ -1981,18 +1983,18 @@
    "ok": true
   },
   {
+   "company": "Ciena",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
    "company": "Fastly",
    "token": "fastly",
    "ats": "greenhouse",
    "found": 0,
    "ok": true
-  },
-  {
-   "company": "Colliers",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
   },
   {
    "company": "Fleek",
@@ -2030,13 +2032,6 @@
    "ok": true
   },
   {
-   "company": "Brown Edwards",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
    "company": "GetYourGuide",
    "token": "getyourguide",
    "ats": "greenhouse",
@@ -2051,14 +2046,14 @@
    "ok": true
   },
   {
-   "company": "Crowdstrike",
+   "company": "Centrica",
    "ats": "workday",
    "found": 0,
    "ok": false,
    "error": "HTTP 429"
   },
   {
-   "company": "Dow Jones",
+   "company": "Crowdstrike",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -2079,7 +2074,21 @@
    "ok": true
   },
   {
+   "company": "Dow Jones",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
    "company": "eBay",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
+   "company": "Colliers",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -2100,20 +2109,6 @@
    "error": "HTTP 429"
   },
   {
-   "company": "Global Infrastructure Advisors",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
-   "company": "Greystar",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
    "company": "Harris Associates",
    "token": "harrisassociates",
    "ats": "greenhouse",
@@ -2128,7 +2123,7 @@
    "ok": true
   },
   {
-   "company": "Ciena",
+   "company": "Frontier Economics",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -2156,13 +2151,6 @@
    "ok": true
   },
   {
-   "company": "Frontier Economics",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
    "company": "JetBrains",
    "token": "jetbrains",
    "ats": "greenhouse",
@@ -2177,18 +2165,18 @@
    "error": "HTTP 429"
   },
   {
-   "company": "Justworks",
-   "token": "justworks",
-   "ats": "greenhouse",
-   "found": 0,
-   "ok": true
-  },
-  {
    "company": "Grosvenor",
    "ats": "workday",
    "found": 0,
    "ok": false,
    "error": "HTTP 429"
+  },
+  {
+   "company": "Justworks",
+   "token": "justworks",
+   "ats": "greenhouse",
+   "found": 0,
+   "ok": true
   },
   {
    "company": "Khan Academy",
@@ -2212,6 +2200,13 @@
    "error": "HTTP 429"
   },
   {
+   "company": "Greystar",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
    "company": "Linear",
    "token": "linear",
    "ats": "ashby",
@@ -2219,14 +2214,7 @@
    "ok": true
   },
   {
-   "company": "Julius Baer",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
-   "company": "Just",
+   "company": "Guggenheim Partners",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -2240,6 +2228,13 @@
    "ok": true
   },
   {
+   "company": "Global Infrastructure Advisors",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
    "company": "Luma AI",
    "token": "lumaai",
    "ats": "ashby",
@@ -2247,16 +2242,23 @@
    "ok": true
   },
   {
-   "company": "Lovable",
-   "token": "lovable",
-   "ats": "ashby",
+   "company": "Julius Baer",
+   "ats": "workday",
    "found": 0,
-   "ok": true
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
    "company": "Marqeta",
    "token": "marqeta",
    "ats": "greenhouse",
+   "found": 0,
+   "ok": true
+  },
+  {
+   "company": "Lovable",
+   "token": "lovable",
+   "ats": "ashby",
    "found": 0,
    "ok": true
   },
@@ -2282,13 +2284,6 @@
    "ok": true
   },
   {
-   "company": "Guggenheim Partners",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
    "company": "Monzo",
    "token": "monzo",
    "ats": "greenhouse",
@@ -2303,7 +2298,7 @@
    "ok": true
   },
   {
-   "company": "Knight Frank",
+   "company": "Just",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -2352,7 +2347,14 @@
    "ok": true
   },
   {
-   "company": "Liberty Global",
+   "company": "Mizuho",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
+   "company": "Knight Frank",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -2373,7 +2375,7 @@
    "ok": true
   },
   {
-   "company": "Mizuho",
+   "company": "Liberty Global",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -2394,11 +2396,11 @@
    "ok": true
   },
   {
-   "company": "NASDAQ",
-   "ats": "workday",
+   "company": "Oyster",
+   "token": "oyster",
+   "ats": "ashby",
    "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
+   "ok": true
   },
   {
    "company": "PagerDuty",
@@ -2408,11 +2410,11 @@
    "ok": true
   },
   {
-   "company": "Oyster",
-   "token": "oyster",
-   "ats": "ashby",
+   "company": "NASDAQ",
+   "ats": "workday",
    "found": 0,
-   "ok": true
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
    "company": "Pinecone",
@@ -2422,13 +2424,6 @@
    "ok": true
   },
   {
-   "company": "MBDA",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
    "company": "project44",
    "token": "project44",
    "ats": "greenhouse",
@@ -2436,18 +2431,18 @@
    "ok": true
   },
   {
+   "company": "NCR Atleos",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
    "company": "Proxima",
    "token": "proxima",
    "ats": "ashby",
    "found": 0,
    "ok": true
-  },
-  {
-   "company": "Nordic Semiconductor",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
   },
   {
    "company": "Quilter",
@@ -2471,9 +2466,16 @@
    "ok": true
   },
   {
-   "company": "Reddit",
-   "token": "reddit",
-   "ats": "greenhouse",
+   "company": "MBDA",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
+   "company": "Render",
+   "token": "render",
+   "ats": "ashby",
    "found": 0,
    "ok": true
   },
@@ -2485,9 +2487,9 @@
    "ok": true
   },
   {
-   "company": "Render",
-   "token": "render",
-   "ats": "ashby",
+   "company": "Reddit",
+   "token": "reddit",
+   "ats": "greenhouse",
    "found": 0,
    "ok": true
   },
@@ -2499,18 +2501,18 @@
    "ok": true
   },
   {
+   "company": "Nordic Semiconductor",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
    "company": "Roku",
    "token": "roku",
    "ats": "greenhouse",
    "found": 0,
    "ok": true
-  },
-  {
-   "company": "NCR Atleos",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
   },
   {
    "company": "Runway",
@@ -2525,20 +2527,6 @@
    "ats": "ashby",
    "found": 0,
    "ok": true
-  },
-  {
-   "company": "Oxford Nanopore Technologies",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
-   "company": "Oxford Properties Group",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
   },
   {
    "company": "Sardine",
@@ -2590,11 +2578,18 @@
    "ok": true
   },
   {
-   "company": "Spotify",
-   "token": "spotify",
-   "ats": "lever",
+   "company": "Oxford Nanopore Technologies",
+   "ats": "workday",
    "found": 0,
-   "ok": true
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
+   "company": "Oxford Properties Group",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
    "company": "Squarespace",
@@ -2604,8 +2599,23 @@
    "ok": true
   },
   {
-   "company": "Qualcomm",
+   "company": "Ryan Specialty",
    "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
+   "company": "Ryan",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
+   "company": "Suno",
+   "token": "suno",
+   "ats": "ashby",
    "found": 0,
    "ok": true
   },
@@ -2624,20 +2634,6 @@
    "ok": true
   },
   {
-   "company": "Suno",
-   "token": "suno",
-   "ats": "ashby",
-   "found": 0,
-   "ok": true
-  },
-  {
-   "company": "Swile",
-   "token": "swile",
-   "ats": "lever",
-   "found": 0,
-   "ok": true
-  },
-  {
    "company": "Synthesia",
    "token": "synthesia",
    "ats": "ashby",
@@ -2648,6 +2644,13 @@
    "company": "Tailscale",
    "token": "tailscale",
    "ats": "greenhouse",
+   "found": 0,
+   "ok": true
+  },
+  {
+   "company": "Swile",
+   "token": "swile",
+   "ats": "lever",
    "found": 0,
    "ok": true
   },
@@ -2666,11 +2669,10 @@
    "ok": true
   },
   {
-   "company": "State Street",
+   "company": "Qualcomm",
    "ats": "workday",
    "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
+   "ok": true
   },
   {
    "company": "Standard Chartered",
@@ -2680,16 +2682,23 @@
    "error": "HTTP 429"
   },
   {
-   "company": "Treefera",
-   "token": "treefera",
-   "ats": "ashby",
+   "company": "State Street",
+   "ats": "workday",
    "found": 0,
-   "ok": true
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
    "company": "Twilio",
    "token": "twilio",
    "ats": "greenhouse",
+   "found": 0,
+   "ok": true
+  },
+  {
+   "company": "Treefera",
+   "token": "treefera",
+   "ats": "ashby",
    "found": 0,
    "ok": true
   },
@@ -2722,18 +2731,18 @@
    "ok": true
   },
   {
-   "company": "Vercel",
-   "token": "vercel",
-   "ats": "greenhouse",
-   "found": 0,
-   "ok": true
-  },
-  {
    "company": "Santander",
    "ats": "workday",
    "found": 0,
    "ok": false,
    "error": "HTTP 429"
+  },
+  {
+   "company": "Vercel",
+   "token": "vercel",
+   "ats": "greenhouse",
+   "found": 0,
+   "ok": true
   },
   {
    "company": "Weaviate",
@@ -2764,14 +2773,14 @@
    "ok": true
   },
   {
-   "company": "T. Rowe Price",
-   "ats": "workday",
+   "company": "Zopa",
+   "token": "zopa",
+   "ats": "lever",
    "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
+   "ok": true
   },
   {
-   "company": "Tencent",
+   "company": "T. Rowe Price",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -2785,22 +2794,15 @@
    "ok": true
   },
   {
-   "company": "Zopa",
-   "token": "zopa",
-   "ats": "lever",
+   "company": "Tencent",
+   "ats": "workday",
    "found": 0,
-   "ok": true
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
    "company": "UserTesting",
    "ats": "workday",
-   "found": 0,
-   "ok": true
-  },
-  {
-   "company": "Younited",
-   "token": "younited",
-   "ats": "lever",
    "found": 0,
    "ok": true
   },
@@ -2812,21 +2814,256 @@
    "error": "HTTP 429"
   },
   {
-   "company": "Ryan Specialty",
-   "ats": "workday",
+   "company": "Spotify",
+   "token": "spotify",
+   "ats": "lever",
    "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
+   "ok": true
   },
   {
-   "company": "Ryan",
-   "ats": "workday",
+   "company": "Younited",
+   "token": "younited",
+   "ats": "lever",
    "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
+   "ok": true
   }
  ],
  "offers": [
+  {
+   "id": "gh-pinterest-8443069",
+   "company": "Pinterest",
+   "ats": "greenhouse",
+   "title": "Product Manager Intern 2027 (USA)",
+   "location": "San Francisco, CA, US",
+   "regions": [
+    "us"
+   ],
+   "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8443069",
+   "postedAt": "2026-12-11T19:13:54-05:00",
+   "department": "University Engineering",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "product",
+   "industry": "tech",
+   "tags": [
+    "consumer"
+   ],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "<div class= content-intro ><p><strong>About Pinterest:</strong></p> <p>Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we’re on a mission to bring everyone the inspiration to create a life they ",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-robinhood-8475675",
+   "company": "Robinhood",
+   "ats": "greenhouse",
+   "title": "Financial Reporting Intern (Summer 2027)",
+   "location": "Menlo Park, CA",
+   "regions": [
+    "us"
+   ],
+   "url": "https://boards.greenhouse.io/robinhood/jobs/8475675?t=gh_src=&gh_jid=8475675",
+   "postedAt": "2026-12-11T18:52:12-05:00",
+   "department": "Accounting",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "business",
+   "industry": "tech",
+   "tags": [
+    "fintech"
+   ],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "<div class= content-intro ><h2>Join us in building the future of finance.</h2> <p>Our mission is to democratize finance for all. <a href= https://www.cerulli.com/press-releases/cerulli-anticipates-124-trillion-in-wealth-will-transfer-through-2048 target= _blank >An estimated $124 trillion of assets</a> will be inherite",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-spacex-8743440002",
+   "company": "SpaceX",
+   "ats": "greenhouse",
+   "title": "New Graduate Software Engineer (Starshield)",
+   "location": "Hawthorne, CA",
+   "regions": [
+    "us"
+   ],
+   "url": "https://boards.greenhouse.io/spacex/jobs/8743440002?gh_jid=8743440002",
+   "postedAt": "2026-12-11T18:28:17-05:00",
+   "department": "Starshield Software Engineering",
+   "kind": "graduate",
+   "year": null,
+   "yearSource": null,
+   "season": null,
+   "track": "engineering",
+   "industry": "tech",
+   "tags": [
+    "hardware"
+   ],
+   "cycle": 2027,
+   "cycleSource": "posting-date",
+   "excerpt": "<div class= content-intro ><p>SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.</p></div>",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-affirm-8228810003",
+   "company": "Affirm",
+   "ats": "greenhouse",
+   "title": "Social Media Specialist - Community, Early Career (SF)",
+   "location": "San Francisco, California, United States",
+   "regions": [
+    "us"
+   ],
+   "url": "https://job-boards.greenhouse.io/affirm/jobs/8228810003",
+   "postedAt": "2026-12-11T16:03:30-05:00",
+   "department": "Brand & Communications",
+   "kind": "internship",
+   "year": null,
+   "yearSource": null,
+   "season": "summer",
+   "track": "engineering",
+   "industry": "tech",
+   "tags": [
+    "fintech"
+   ],
+   "cycle": 2027,
+   "cycleSource": "posting-date",
+   "excerpt": "<div class= content-intro ><p>At Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most.</p></div><p><strong>About Affirm’s Early Career Program </strong></p> <p>Affirm’s Early Career Program (ECP) br",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "ab-qonto-9c2adc53-3573-4ada-86b5-65fe542fe151",
+   "company": "Qonto",
+   "ats": "ashby",
+   "title": "Partner Success Intern",
+   "location": "Paris, France",
+   "regions": [
+    "europe",
+    "paris"
+   ],
+   "url": "https://jobs.ashbyhq.com/qonto/9c2adc53-3573-4ada-86b5-65fe542fe151",
+   "postedAt": "2026-12-11T12:54:57.756+00:00",
+   "department": "Acasi",
+   "kind": "internship",
+   "year": null,
+   "yearSource": null,
+   "season": "summer",
+   "track": "business",
+   "industry": "tech",
+   "tags": [
+    "fintech",
+    "france"
+   ],
+   "cycle": 2027,
+   "cycleSource": "posting-date",
+   "excerpt": "[OUR MISSION AND CUSTOMERS] We are creating the freedom for SMEs to succeed by delivering Europe's leading finance workspace with banking at its core, augmented by financial tools. We are proud to be rated 4.7 on Trustpilot, based on 60,000 reviews. Our culture puts customer satisfaction at the core of what we do (more",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-guidepoint-8973933002",
+   "company": "Guidepoint",
+   "ats": "greenhouse",
+   "title": "Client Service Intern",
+   "location": "Singapore",
+   "regions": [
+    "apac"
+   ],
+   "url": "https://job-boards.greenhouse.io/guidepoint/jobs/8973933002",
+   "postedAt": "2026-12-11T10:25:14-05:00",
+   "department": "Client Service",
+   "kind": "internship",
+   "year": null,
+   "yearSource": null,
+   "season": "summer",
+   "track": "engineering",
+   "industry": "consulting",
+   "tags": [
+    "expert-network"
+   ],
+   "cycle": 2027,
+   "cycleSource": "posting-date",
+   "excerpt": "<p> </p> <p><strong>Who We Are:</strong></p> <p>Guidepoint is a leading research enablement platform designed to advance understanding and empower our clients’ decision-making process. Powered by innovative technology, real-time data, and hard-to-source expertise, we help our clients to turn answers into action..</p> <",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-celonis-8209111003",
+   "company": "Celonis",
+   "ats": "greenhouse",
+   "title": "Intern Online Training Translation (Spanish & French speaking)",
+   "location": "Madrid, Spain",
+   "regions": [
+    "europe"
+   ],
+   "url": "https://job-boards.greenhouse.io/celonis/jobs/8209111003?gh_jid=8209111003",
+   "postedAt": "2026-12-11T09:23:57-05:00",
+   "department": "Services",
+   "kind": "internship",
+   "year": null,
+   "yearSource": null,
+   "season": "summer",
+   "track": "ai-ml",
+   "industry": "tech",
+   "tags": [],
+   "cycle": 2027,
+   "cycleSource": "posting-date",
+   "excerpt": "<div class= content-intro ><p>Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model — which combines process data, business knowledge, and intelligence into a living digital twin of the enterprise that AI can actually understand, turning AI's operational blind spots in",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-helsing-5076170101",
+   "company": "Helsing",
+   "ats": "greenhouse",
+   "title": "Finance Working Student",
+   "location": "Munich",
+   "regions": [
+    "europe",
+    "germany"
+   ],
+   "url": "https://helsing.ai/jobs/5076170101?gh_jid=5076170101",
+   "postedAt": "2026-12-11T08:55:21-05:00",
+   "department": "Finance",
+   "kind": "internship",
+   "year": null,
+   "yearSource": null,
+   "season": "summer",
+   "track": "business",
+   "industry": "tech",
+   "tags": [
+    "ai",
+    "defense"
+   ],
+   "cycle": 2027,
+   "cycleSource": "posting-date",
+   "excerpt": "<h2><strong>Who we are</strong></h2> <div> <p><span data-contrast= auto >Helsing is a defence AI company. Our mission is to protect our democracies. We aim to achieve technological leadership, so that open societies can continue to make sovereign decisions and control their ethical standards.</span><span data-ccp-props",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-celonis-8068519003",
+   "company": "Celonis",
+   "ats": "greenhouse",
+   "title": "Working Student - Master's Thesis in Process Intelligence",
+   "location": "Aachen, Germany",
+   "regions": [
+    "europe",
+    "germany"
+   ],
+   "url": "https://job-boards.greenhouse.io/celonis/jobs/8068519003?gh_jid=8068519003",
+   "postedAt": "2026-12-11T07:46:53-05:00",
+   "department": "Engineering",
+   "kind": "internship",
+   "year": null,
+   "yearSource": null,
+   "season": "summer",
+   "track": "ai-ml",
+   "industry": "tech",
+   "tags": [],
+   "cycle": 2027,
+   "cycleSource": "posting-date",
+   "excerpt": "<div class= content-intro ><p>Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model — which combines process data, business knowledge, and intelligence into a living digital twin of the enterprise that AI can actually understand, turning AI's operational blind spots in",
+   "hasDeadlineHint": false
+  },
   {
    "id": "gh-raisin-5075013101",
    "company": "Raisin",
@@ -3576,7 +3813,7 @@
    "id": "gh-bybit-5072032101",
    "company": "Bybit",
    "ats": "greenhouse",
-   "title": "Test Development Engineer Intern / 测试实习生",
+   "title": "Test Development Engineer Intern / 测试实习生 - Fiat",
    "location": "Hong Kong SAR",
    "regions": [
     "apac"
@@ -5025,7 +5262,7 @@
    "id": "lv-veepee-05fec099-decc-41b7-a24a-2b6f6b1138ca",
    "company": "Veepee",
    "ats": "lever",
-   "title": "Sales Analyst & Support - KUA - Internship",
+   "title": "Sales Analyst & Support - KUA - Internship H/F/X",
    "location": "Milan; Milan",
    "regions": [
     "europe",
@@ -6201,33 +6438,6 @@
    "cycle": 2027,
    "cycleSource": "title",
    "excerpt": "About Our Internship Program Zoox's internship program offers hands-on experience with cutting-edge technology, mentorship from some of the industry's brightest minds, and the opportunity to make meaningful contributions to real projects. We seek interns who demonstrate strong academic performance, engagement beyond th",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-aqr-8164005",
-   "company": "AQR Capital",
-   "ats": "greenhouse",
-   "title": "[TEMPLATE] Campus, Technical",
-   "location": "ADD LOCATION HERE",
-   "regions": [
-    "other"
-   ],
-   "url": "https://careers.aqr.com/jobs?gh_jid=8164005&gh_jid=8164005",
-   "postedAt": "2026-11-13T20:26:35-05:00",
-   "department": "",
-   "kind": "internship",
-   "year": null,
-   "yearSource": null,
-   "season": "summer",
-   "track": "quant",
-   "industry": "finance",
-   "tags": [
-    "hedge-fund",
-    "quant"
-   ],
-   "cycle": 2027,
-   "cycleSource": "posting-date",
-   "excerpt": "<p><strong>About AQR Capital Management</strong></p> <p>Founded in 1998, AQR is a global systematic investment management firm. As quantitative investors, research is the foundation of everything we do. We manage a range of alternative and long-only strategies designed to meet the needs of institutional and wealth inve",
    "hasDeadlineHint": false
   },
   {
@@ -9403,33 +9613,6 @@
    "hasDeadlineHint": false
   },
   {
-   "id": "ab-alan-22f1cd8e-0cff-4a31-8bf6-547c0dba45a7",
-   "company": "Alan",
-   "ats": "ashby",
-   "title": "Summer Intern 2027 - Alan Summer Internship Program",
-   "location": "Paris",
-   "regions": [
-    "paris",
-    "europe"
-   ],
-   "url": "https://jobs.ashbyhq.com/alan/22f1cd8e-0cff-4a31-8bf6-547c0dba45a7",
-   "postedAt": "2026-10-29T16:54:14.530+00:00",
-   "department": "Associates",
-   "kind": "internship",
-   "year": 2027,
-   "yearSource": "title",
-   "season": "summer",
-   "track": "other",
-   "industry": "tech",
-   "tags": [
-    "france"
-   ],
-   "cycle": 2027,
-   "cycleSource": "title",
-   "excerpt": "Health can’t wait . Not for symptoms to get worse. Not for a six‑month appointment. Not for a system to catch up. But that’s exactly how healthcare works today. You wait, until you can’t. Alan exists to end the wait. Health is a universal right, and we believe this right can only become real when it’s coupled with prev",
-   "hasDeadlineHint": false
-  },
-  {
    "id": "gh-cloudflare-8328914",
    "company": "Cloudflare",
    "ats": "greenhouse",
@@ -10387,32 +10570,6 @@
    "hasDeadlineHint": false
   },
   {
-   "id": "gh-togetherai-5270409007",
-   "company": "Together AI",
-   "ats": "greenhouse",
-   "title": "Growth Marketing Intern (Summer 2027)",
-   "location": "San Francisco",
-   "regions": [
-    "us"
-   ],
-   "url": "https://job-boards.greenhouse.io/togetherai/jobs/5270409007",
-   "postedAt": "2026-10-22T12:56:29-04:00",
-   "department": "Marketing",
-   "kind": "internship",
-   "year": 2027,
-   "yearSource": "title",
-   "season": "summer",
-   "track": "business",
-   "industry": "tech",
-   "tags": [
-    "ai"
-   ],
-   "cycle": 2027,
-   "cycleSource": "title",
-   "excerpt": "<h3><span style= font-family: helvetica, arial, sans-serif; ><strong>About The Role</strong></span></h3> <p><span style= font-family: helvetica, arial, sans-serif; >We’re hiring a Growth Marketing Intern to join our Demand Gen Growth Marketing team. You’ll help drive growth for our PLG business through experimentation ",
-   "hasDeadlineHint": false
-  },
-  {
    "id": "gh-affirm-8039471003",
    "company": "Affirm",
    "ats": "greenhouse",
@@ -11069,6 +11226,33 @@
    "hasDeadlineHint": false
   },
   {
+   "id": "lv-veepee-190e4686-b4d6-4430-b0fe-5af5603d32b2",
+   "company": "Veepee",
+   "ats": "lever",
+   "title": "Stage- Chargé(e) de campagne publicitaire H/F/X - Janvier 2027",
+   "location": "Saint-Denis; Saint-Denis",
+   "regions": [
+    "paris",
+    "europe"
+   ],
+   "url": "https://jobs.lever.co/veepee/190e4686-b4d6-4430-b0fe-5af5603d32b2",
+   "postedAt": "2026-10-14T14:32:10.972Z",
+   "department": "Sales Operations",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "other",
+   "industry": "tech",
+   "tags": [
+    "france"
+   ],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "Pionnier des ventes événementielles en ligne depuis 2001 et acteur incontournable du e-commerce en Europe, Veepee collabore avec plus de 7 000 marques pour proposer des produits à forte décote, disponibles sur une durée limitée. Présent dans de nombreux univers parmi lesquels la mode, la maison, le vin, le voyage, ou e",
+   "hasDeadlineHint": false
+  },
+  {
    "id": "lv-veepee-7abf8a79-9c0a-48a9-8f1c-3755b0153440",
    "company": "Veepee",
    "ats": "lever",
@@ -11309,33 +11493,6 @@
    "hasDeadlineHint": false
   },
   {
-   "id": "lv-veepee-b027cc23-6022-4ac7-9f8a-89ed9d6cdc17",
-   "company": "Veepee",
-   "ats": "lever",
-   "title": "Stage - Account Manager - Secteur Beauté - H/F/X - Janvier 2027",
-   "location": "Saint-Denis; Saint-Denis",
-   "regions": [
-    "paris",
-    "europe"
-   ],
-   "url": "https://jobs.lever.co/veepee/b027cc23-6022-4ac7-9f8a-89ed9d6cdc17",
-   "postedAt": "2026-10-12T14:19:39.140Z",
-   "department": "Business Development",
-   "kind": "internship",
-   "year": 2027,
-   "yearSource": "title",
-   "season": "summer",
-   "track": "other",
-   "industry": "tech",
-   "tags": [
-    "france"
-   ],
-   "cycle": 2027,
-   "cycleSource": "title",
-   "excerpt": "Pionnier des ventes événementielles en ligne depuis 2001 et acteur incontournable du e-commerce en Europe, Veepee collabore avec plus de 7 000 marques pour proposer des produits à forte décote, disponibles sur une durée limitée. Présent dans de nombreux univers parmi lesquels la mode, la maison, le vin, le voyage, ou e",
-   "hasDeadlineHint": false
-  },
-  {
    "id": "gh-dvtrading-4742955005",
    "company": "DV Trading",
    "ats": "greenhouse",
@@ -11436,32 +11593,6 @@
    "cycle": 2027,
    "cycleSource": "posting-date",
    "excerpt": "<div class= content-intro ><p>At Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most.</p></div><p data-pm-slice= 1 1 [] >Affirm is reinventing credit to make it more honest and friendly, giving con",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-figma-6174190004",
-   "company": "Figma",
-   "ats": "greenhouse",
-   "title": "Early Career, Inside Sales Representative (2027)",
-   "location": "San Francisco, CA • New York, NY",
-   "regions": [
-    "us"
-   ],
-   "url": "https://boards.greenhouse.io/figma/jobs/6174190004?gh_jid=6174190004",
-   "postedAt": "2026-10-11T15:54:43-04:00",
-   "department": "Early Career",
-   "kind": "early-career",
-   "year": 2027,
-   "yearSource": "title",
-   "season": null,
-   "track": "business",
-   "industry": "tech",
-   "tags": [
-    "saas"
-   ],
-   "cycle": 2027,
-   "cycleSource": "title",
-   "excerpt": "<div class= content-intro ><p>Figma is growing our team of passionate creatives and builders on a mission to make design accessible to all. Figma’s platform helps teams bring ideas to life—whether you're brainstorming, creating a prototype, translating designs into code, or iterating with AI. From idea to product, Figm",
    "hasDeadlineHint": false
   },
   {
@@ -11698,30 +11829,6 @@
    "cycle": 2027,
    "cycleSource": "posting-date",
    "excerpt": "<p>Flow Traders is looking for a PhD Graduate Quantitative Researcher to join the quantitative trading team at our Amsterdam office. This is a unique opportunity to join a leading proprietary trading firm, working alongside some of the brightest minds in the industry. As a firm, we are committed to leveraging advances ",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-mongodb-8258279",
-   "company": "MongoDB",
-   "ats": "greenhouse",
-   "title": "2027 - Software Engineer Intern, Dublin - 6 Month Internship",
-   "location": "Dublin",
-   "regions": [
-    "europe"
-   ],
-   "url": "https://www.mongodb.com/careers/job/?gh_jid=8258279",
-   "postedAt": "2026-10-09T06:28:50-04:00",
-   "department": "Intern",
-   "kind": "internship",
-   "year": 2027,
-   "yearSource": "title",
-   "season": "summer",
-   "track": "engineering",
-   "industry": "tech",
-   "tags": [],
-   "cycle": 2027,
-   "cycleSource": "title",
-   "excerpt": "<p>**This is a 6 month internship starting in January 2027**<br><br>We’re seeking curious minds like yours to collaborate with full-time engineers and cross functional teammates, learn development standard methodologies, and gain practical software engineering experience. <br><br>Software engineering interns are fully ",
    "hasDeadlineHint": false
   },
   {
@@ -13160,32 +13267,6 @@
    "hasDeadlineHint": false
   },
   {
-   "id": "gh-stepstone-8239658",
-   "company": "StepStone Group",
-   "ats": "greenhouse",
-   "title": "2027 Private Equity Infrastructure & Real Assets Co-op Analyst",
-   "location": "Toronto",
-   "regions": [
-    "canada"
-   ],
-   "url": "https://www.stepstonegroup.com/current-opportunities/?gh_jid=8239658",
-   "postedAt": "2026-09-30T10:20:24-04:00",
-   "department": "Research and Investments",
-   "kind": "internship",
-   "year": 2027,
-   "yearSource": "title",
-   "season": "summer",
-   "track": "engineering",
-   "industry": "finance",
-   "tags": [
-    "private-equity"
-   ],
-   "cycle": 2027,
-   "cycleSource": "title",
-   "excerpt": "<div class= content-intro ><p><span data-teams= true ><span class= ui-provider a b c d e f g h i j k l m n o p q r s t u v w x y z ab ac ae af ag ah ai aj ak >We are global private markets specialists delivering tailored investment solutions, advisory services, and impactful, data driven insights to the world’s investo",
-   "hasDeadlineHint": false
-  },
-  {
    "id": "gh-schonfeld-8238451",
    "company": "Schonfeld",
    "ats": "greenhouse",
@@ -13596,32 +13677,6 @@
    "yearSource": "title",
    "season": "summer",
    "track": "ai-ml",
-   "industry": "tech",
-   "tags": [
-    "hardware"
-   ],
-   "cycle": 2027,
-   "cycleSource": "title",
-   "excerpt": "<div class= content-intro ><p>Waymo is an autonomous driving technology company with the mission to be the world's most trusted driver. Since its start as the Google Self-Driving Car Project in 2009, Waymo has focused on building the Waymo Driver—The World's Most Experienced Driver™—to improve access to mobility while ",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-waymo-8231711",
-   "company": "Waymo",
-   "ats": "greenhouse",
-   "title": "2027 Summer Intern, MS/PhD, Systems Engineer, Autonomous Vehicle Networks & Diagnostics",
-   "location": "Mountain View, CA, USA",
-   "regions": [
-    "us"
-   ],
-   "url": "https://careers.withwaymo.com/jobs?gh_jid=8231711",
-   "postedAt": "2026-09-25T16:33:28-04:00",
-   "department": "Pipeline (N/A)",
-   "kind": "internship",
-   "year": 2027,
-   "yearSource": "title",
-   "season": "summer",
-   "track": "engineering",
    "industry": "tech",
    "tags": [
     "hardware"
@@ -18050,33 +18105,6 @@
    "hasDeadlineHint": false
   },
   {
-   "id": "ab-voleon-d732fd5a-ac98-4985-9e60-d1d59f02a66c",
-   "company": "Voleon",
-   "ats": "ashby",
-   "title": "Software Engineer - University Hire 2027",
-   "location": "Berkeley, CA; New York City, NY",
-   "regions": [
-    "us"
-   ],
-   "url": "https://jobs.ashbyhq.com/voleon/d732fd5a-ac98-4985-9e60-d1d59f02a66c",
-   "postedAt": "2026-08-25T14:20:14.967+00:00",
-   "department": "Software",
-   "kind": "early-career",
-   "year": 2027,
-   "yearSource": "title",
-   "season": null,
-   "track": "engineering",
-   "industry": "finance",
-   "tags": [
-    "hedge-fund",
-    "quant"
-   ],
-   "cycle": 2027,
-   "cycleSource": "title",
-   "excerpt": "Voleon is a technology company that applies state-of-the-art AI and machine learning techniques to real-world problems in finance. For nearly two decades, we have led our industry and worked at the frontier of applying AI/ML to investment management. We have become a multibillion-dollar asset manager, and we have ambit",
-   "hasDeadlineHint": false
-  },
-  {
    "id": "gh-verkada-5219131007",
    "company": "Verkada",
    "ats": "greenhouse",
@@ -19156,32 +19184,6 @@
    "hasDeadlineHint": false
   },
   {
-   "id": "ab-applied-250080bd-10a8-4e5f-82b8-506029292d19",
-   "company": "Applied Intuition",
-   "ats": "ashby",
-   "title": "Software Integration Engineer - New Grad (2027)",
-   "location": "Sunnyvale",
-   "regions": [
-    "us"
-   ],
-   "url": "https://jobs.ashbyhq.com/applied/250080bd-10a8-4e5f-82b8-506029292d19",
-   "postedAt": "2026-08-14T21:59:07.522+00:00",
-   "department": "2026-2027 New Grad",
-   "kind": "graduate",
-   "year": 2027,
-   "yearSource": "title",
-   "season": null,
-   "track": "engineering",
-   "industry": "tech",
-   "tags": [
-    "hardware"
-   ],
-   "cycle": 2027,
-   "cycleSource": "title",
-   "excerpt": "Applied Intuition, Inc. is powering the future of physical AI. Founded in 2017 and now valued at $15 billion, the Silicon Valley company is creating the digital infrastructure needed to bring intelligence to every moving machine on the planet. Applied Intuition services the automotive, defense, trucking, construction, ",
-   "hasDeadlineHint": false
-  },
-  {
    "id": "ab-applied-a837cbd6-9fe4-4d74-a2dc-84f602c40694",
    "company": "Applied Intuition",
    "ats": "ashby",
@@ -19231,33 +19233,6 @@
    "cycle": 2027,
    "cycleSource": "title",
    "excerpt": "Applied Intuition, Inc. is powering the future of physical AI. Founded in 2017 and now valued at $15 billion, the Silicon Valley company is creating the digital infrastructure needed to bring intelligence to every moving machine on the planet. Applied Intuition services the automotive, defense, trucking, construction, ",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "ab-voleon-57f1b666-2f4b-4bad-aac0-fa42a1c8fdf6",
-   "company": "Voleon",
-   "ats": "ashby",
-   "title": "Software Engineer Intern - (Summer 2027)",
-   "location": "Berkeley, CA; New York City, NY",
-   "regions": [
-    "us"
-   ],
-   "url": "https://jobs.ashbyhq.com/voleon/57f1b666-2f4b-4bad-aac0-fa42a1c8fdf6",
-   "postedAt": "2026-08-14T20:19:32.967+00:00",
-   "department": "Software",
-   "kind": "internship",
-   "year": 2027,
-   "yearSource": "title",
-   "season": "summer",
-   "track": "engineering",
-   "industry": "finance",
-   "tags": [
-    "hedge-fund",
-    "quant"
-   ],
-   "cycle": 2027,
-   "cycleSource": "title",
-   "excerpt": "The Voleon Group is a quantitative hedge fund headquartered in Berkeley, CA. We apply statistical machine learning to get an edge in highly competitive, fast-moving financial markets. We employ world-class engineering and research talent to solve financial prediction problems. We are seeking passionate software enginee",
    "hasDeadlineHint": false
   },
   {
@@ -21242,17 +21217,17 @@
    "hasDeadlineHint": false
   },
   {
-   "id": "gh-virtu-8631180002",
-   "company": "Virtu Financial",
+   "id": "gh-akunacapital-8021481",
+   "company": "Akuna Capital",
    "ats": "greenhouse",
-   "title": "2027 Internship - Quantitative Researcher (Master or PhD)",
-   "location": "Dublin, Ireland",
+   "title": "Quantitative Development & Strategy Intern, Summer 2027",
+   "location": "Chicago, IL",
    "regions": [
-    "europe"
+    "us"
    ],
-   "url": "https://job-boards.greenhouse.io/virtu/jobs/8631180002",
-   "postedAt": "2026-07-14T09:39:40-04:00",
-   "department": "Internships",
+   "url": "https://www.akunacapital.com/careers/job/8021481/?gh_jid=8021481",
+   "postedAt": "2026-07-13T14:29:20-04:00",
+   "department": "Quant",
    "kind": "internship",
    "year": 2027,
    "yearSource": "title",
@@ -21265,7 +21240,7 @@
    ],
    "cycle": 2027,
    "cycleSource": "title",
-   "excerpt": "<div>Virtu is an industry-leading financial technology firm that operates both proprietary trading and client-facing businesses in the global financial marketplace. Our cutting edge, proprietary technology is core to everything we do. We trade in over 35 countries, across 235 financial exchanges and over 25% of retail ",
+   "excerpt": "<p><span style= color: rgb(0, 0, 0); ><strong>About Akuna:</strong></span></p> <p><span style= color: rgb(0, 0, 0); ><span data-contrast= none >Akuna Capital is an innovative trading firm with a strong focus on collaboration, cutting-edge technology, data driven solutions, and automation. We specialize in providing liq",
    "hasDeadlineHint": false
   },
   {
@@ -21756,87 +21731,6 @@
    "cycle": 2027,
    "cycleSource": "posting-date",
    "excerpt": "<p data-renderer-start-pos= 1448 >Jump Trading Group is committed to world class research. We empower exceptional talents in Mathematics, Physics, and Computer Science to seek scientific boundaries, push through them, and apply cutting edge research to global financial markets. Our culture is unique. Constant innovatio",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-jumptrading-8052351",
-   "company": "Jump Trading",
-   "ats": "greenhouse",
-   "title": "Campus AI Research Engineer – Research Automation (Intern)",
-   "location": "Chicago; New York",
-   "regions": [
-    "us"
-   ],
-   "url": "https://www.jumptrading.com/hr/job?gh_jid=8052351",
-   "postedAt": "2026-07-08T17:37:50-04:00",
-   "department": "Front Office ",
-   "kind": "internship",
-   "year": null,
-   "yearSource": null,
-   "season": "summer",
-   "track": "ai-ml",
-   "industry": "finance",
-   "tags": [
-    "trading",
-    "quant"
-   ],
-   "cycle": 2027,
-   "cycleSource": "posting-date",
-   "excerpt": "<p>Jump Trading Group is committed to world class research. We empower exceptional talents in Mathematics, Physics, and Computer Science to seek scientific boundaries, push through them, and apply cutting edge research to global financial markets. Our culture is unique. Constant innovation requires fearlessness, creati",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-jumptrading-8052313",
-   "company": "Jump Trading",
-   "ats": "greenhouse",
-   "title": "Campus AI Research Engineer (Full-Time)",
-   "location": "Chicago; New York",
-   "regions": [
-    "us"
-   ],
-   "url": "https://www.jumptrading.com/hr/job?gh_jid=8052313",
-   "postedAt": "2026-07-08T17:37:02-04:00",
-   "department": "Front Office ",
-   "kind": "early-career",
-   "year": null,
-   "yearSource": null,
-   "season": null,
-   "track": "ai-ml",
-   "industry": "finance",
-   "tags": [
-    "trading",
-    "quant"
-   ],
-   "cycle": 2027,
-   "cycleSource": "posting-date",
-   "excerpt": "<p>Jump Trading Group is committed to world class research. We empower exceptional talents in Mathematics, Physics, and Computer Science to seek scientific boundaries, push through them, and apply cutting edge research to global financial markets. Our culture is unique. Constant innovation requires fearlessness, creati",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-jumptrading-8052281",
-   "company": "Jump Trading",
-   "ats": "greenhouse",
-   "title": "Campus AI Research Engineer (Intern)",
-   "location": "Chicago; New York",
-   "regions": [
-    "us"
-   ],
-   "url": "https://www.jumptrading.com/hr/job?gh_jid=8052281",
-   "postedAt": "2026-07-08T17:36:47-04:00",
-   "department": "Front Office ",
-   "kind": "internship",
-   "year": null,
-   "yearSource": null,
-   "season": "summer",
-   "track": "ai-ml",
-   "industry": "finance",
-   "tags": [
-    "trading",
-    "quant"
-   ],
-   "cycle": 2027,
-   "cycleSource": "posting-date",
-   "excerpt": "<p>Jump Trading Group is committed to world class research. We empower exceptional talents in Mathematics, Physics, and Computer Science to seek scientific boundaries, push through them, and apply cutting edge research to global financial markets. Our culture is unique. Constant innovation requires fearlessness, creati",
    "hasDeadlineHint": false
   },
   {
@@ -22555,33 +22449,6 @@
    "cycle": 2027,
    "cycleSource": "posting-date",
    "excerpt": "<p>IMC is seeking Deep Learning Researchers to join our growing team. As a Deep Learning Researcher, you will develop and apply state-of-the-art deep learning techniques at the intersection of AI and markets. You will help accelerate our efforts in areas such as modern neural network architectures and representation le",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-imc-4823805101",
-   "company": "IMC Trading",
-   "ats": "greenhouse",
-   "title": "Graduate Hardware Engineer",
-   "location": "Chicago, United States",
-   "regions": [
-    "us"
-   ],
-   "url": "https://job-boards.eu.greenhouse.io/imc/jobs/4823805101",
-   "postedAt": "2026-07-01T13:08:35-04:00",
-   "department": "Development (Group)",
-   "kind": "graduate",
-   "year": null,
-   "yearSource": null,
-   "season": null,
-   "track": "engineering",
-   "industry": "finance",
-   "tags": [
-    "trading",
-    "quant"
-   ],
-   "cycle": 2027,
-   "cycleSource": "posting-date",
-   "excerpt": "<p>Having the best technology drives our business. As a Hardware Engineer at IMC, you are responsible for spotting new opportunities, solving problems and developing new technologies. Our Hardware development process is innovative, pragmatic and fun, even as complexity grows. You will collaborate with team members and ",
    "hasDeadlineHint": false
   },
   {
@@ -24139,102 +24006,6 @@
    "hasDeadlineHint": false
   },
   {
-   "id": "wd-gartner-112992",
-   "company": "Gartner",
-   "ats": "workday",
-   "title": "North America Summer 2027 Sales Internship",
-   "location": "2 Locations",
-   "regions": [
-    "other"
-   ],
-   "url": "https://gartner.wd5.myworkdayjobs.com/EXT/job/Fort-Myers-FL/North-America-Summer-2027-Sales-Internship_112992",
-   "postedAt": null,
-   "department": "",
-   "kind": "internship",
-   "year": 2027,
-   "yearSource": "title",
-   "season": "summer",
-   "track": "business",
-   "industry": "consulting",
-   "tags": [],
-   "cycle": 2027,
-   "cycleSource": "title",
-   "excerpt": "",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "wd-gartner-115598",
-   "company": "Gartner",
-   "ats": "workday",
-   "title": "Sales Internship, Barcelona, Summer 2027 (2028 Graduates)",
-   "location": "Barcelona",
-   "regions": [
-    "europe"
-   ],
-   "url": "https://gartner.wd5.myworkdayjobs.com/EXT/job/Barcelona/Sales-Internship--Barcelona--Summer-2027--2028-Graduates-_115598",
-   "postedAt": null,
-   "department": "",
-   "kind": "internship",
-   "year": 2027,
-   "yearSource": "title",
-   "season": "summer",
-   "track": "business",
-   "industry": "consulting",
-   "tags": [],
-   "cycle": 2027,
-   "cycleSource": "title",
-   "excerpt": "",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "wd-gartner-115596",
-   "company": "Gartner",
-   "ats": "workday",
-   "title": "Sales Internship, London, Summer 2027 (2028 Graduates)",
-   "location": "London",
-   "regions": [
-    "uk"
-   ],
-   "url": "https://gartner.wd5.myworkdayjobs.com/EXT/job/London/Sales-Internship--London--Summer-2027--2028-Graduates-_115596",
-   "postedAt": null,
-   "department": "",
-   "kind": "internship",
-   "year": 2027,
-   "yearSource": "title",
-   "season": "summer",
-   "track": "business",
-   "industry": "consulting",
-   "tags": [],
-   "cycle": 2027,
-   "cycleSource": "title",
-   "excerpt": "",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "wd-gartner-114070",
-   "company": "Gartner",
-   "ats": "workday",
-   "title": "Client Success Associate - French/English Bilingual Speakers (2027 University Graduates)",
-   "location": "2 Locations",
-   "regions": [
-    "other"
-   ],
-   "url": "https://gartner.wd5.myworkdayjobs.com/EXT/job/Irving-TX/Client-Success-Associate---French-English-Bilingual-Speakers--2027-University-Graduates--_114070",
-   "postedAt": null,
-   "department": "",
-   "kind": "early-career",
-   "year": 2027,
-   "yearSource": "title",
-   "season": null,
-   "track": "other",
-   "industry": "consulting",
-   "tags": [],
-   "cycle": 2027,
-   "cycleSource": "title",
-   "excerpt": "",
-   "hasDeadlineHint": false
-  },
-  {
    "id": "manual-0-ch-jobs/jobs/businessanalystintern-15275",
    "company": "McKinsey & Company",
    "ats": "manual",
@@ -24335,30 +24106,6 @@
    "cycle": 2028,
    "cycleSource": "title",
    "excerpt": "Investment Banking Summer Internship Analyst - Capital Markets, Derivatives - Summer 2028 Key Details: This is a full-time paid internship program spanning ten weeks from June - August 2028. This role is designated as a hybrid position. You are expected to adhere to Capital One’s hybrid policy regarding required on-sit",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "wd-capitalone-R1006805",
-   "company": "Capital One",
-   "ats": "workday",
-   "title": "Investment Banking Summer Internship Analyst - Capital Markets, Financing - Summer 2028",
-   "location": "New York, NY",
-   "regions": [
-    "us"
-   ],
-   "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/New-York-NY/Investment-Banking-Summer-Internship-Analyst---Capital-Markets--Financing---Summer-2028_R1006805-1",
-   "postedAt": "2026-12-07",
-   "department": "",
-   "kind": "internship",
-   "year": 2028,
-   "yearSource": "title",
-   "season": "summer",
-   "track": "banking",
-   "industry": "finance",
-   "tags": [],
-   "cycle": 2028,
-   "cycleSource": "title",
-   "excerpt": "Investment Banking Summer Internship Analyst - Capital Markets, Financing - Summer 2028 Key Details: This is a full-time paid internship program spanning ten weeks from June - August 2028. This role is designated as a hybrid position. You are expected to adhere to Capital One’s hybrid policy regarding required on-site ",
    "hasDeadlineHint": false
   },
   {
@@ -25713,15 +25460,15 @@
    "hasDeadlineHint": false
   },
   {
-   "id": "gh-epicgames-5708589004",
+   "id": "gh-epicgames-6138134004",
    "company": "Epic Games",
    "ats": "greenhouse",
    "title": "Machine Learning Intern",
-   "location": "London,England,United Kingdom",
+   "location": "BLANK,BLANK,Multiple Locations",
    "regions": [
-    "uk"
+    "other"
    ],
-   "url": "https://epicgames.com/careers/jobs/5708589004?gh_jid=5708589004",
+   "url": "https://epicgames.com/careers/jobs/6138134004?gh_jid=6138134004",
    "postedAt": "2026-08-07T12:12:54-04:00",
    "department": "Engineering Specialist",
    "kind": "internship",
@@ -25737,15 +25484,15 @@
    "hasDeadlineHint": false
   },
   {
-   "id": "gh-epicgames-6138134004",
+   "id": "gh-epicgames-5708589004",
    "company": "Epic Games",
    "ats": "greenhouse",
    "title": "Machine Learning Intern",
-   "location": "BLANK,BLANK,Multiple Locations",
+   "location": "London,England,United Kingdom",
    "regions": [
-    "other"
+    "uk"
    ],
-   "url": "https://epicgames.com/careers/jobs/6138134004?gh_jid=6138134004",
+   "url": "https://epicgames.com/careers/jobs/5708589004?gh_jid=5708589004",
    "postedAt": "2026-08-07T12:12:54-04:00",
    "department": "Engineering Specialist",
    "kind": "internship",
@@ -28965,126 +28712,6 @@
    "hasDeadlineHint": false
   },
   {
-   "id": "gh-retailinsights-5805810003",
-   "company": "Retail Insights",
-   "ats": "greenhouse",
-   "title": "Graduate sales specialist at Retail Insights",
-   "location": "London, United Kingdom",
-   "regions": [
-    "uk"
-   ],
-   "url": "https://job-boards.greenhouse.io/retailinsights/jobs/5805810003",
-   "postedAt": "2023-11-14T10:57:59-05:00",
-   "department": "Sales",
-   "kind": "graduate",
-   "year": null,
-   "yearSource": null,
-   "season": null,
-   "track": "business",
-   "industry": "tech",
-   "tags": [],
-   "cycle": null,
-   "cycleSource": null,
-   "excerpt": "<p>Do you thrive in a fast-paced environment, where you gain a tremendous amount of responsibility? Do you want to be part of an exceptional entrepreneurial team with motivated and extremely driven people? Are you curious or passionate about creating events? If so, you might be our Graduate sales specialist.</p> <h3><s",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-retailinsights-5805795003",
-   "company": "Retail Insights",
-   "ats": "greenhouse",
-   "title": "Graduate sales executive at Retail Insights",
-   "location": "London, United Kingdom",
-   "regions": [
-    "uk"
-   ],
-   "url": "https://job-boards.greenhouse.io/retailinsights/jobs/5805795003",
-   "postedAt": "2023-11-14T10:57:38-05:00",
-   "department": "Sales",
-   "kind": "graduate",
-   "year": null,
-   "yearSource": null,
-   "season": null,
-   "track": "business",
-   "industry": "tech",
-   "tags": [],
-   "cycle": null,
-   "cycleSource": null,
-   "excerpt": "<p>Do you thrive in a fast-paced environment, where you gain a tremendous amount of responsibility? Do you want to be part of an exceptional entrepreneurial team with motivated and extremely driven people? Are you curious or passionate about creating events? If so, you might be our Graduate sales executive.</p> <h3><st",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-retailinsights-5805758003",
-   "company": "Retail Insights",
-   "ats": "greenhouse",
-   "title": "Graduate Sales Development Representative at Retail Insights",
-   "location": "London, United Kingdom",
-   "regions": [
-    "uk"
-   ],
-   "url": "https://job-boards.greenhouse.io/retailinsights/jobs/5805758003",
-   "postedAt": "2023-11-14T10:46:08-05:00",
-   "department": "Sales",
-   "kind": "graduate",
-   "year": null,
-   "yearSource": null,
-   "season": null,
-   "track": "business",
-   "industry": "tech",
-   "tags": [],
-   "cycle": null,
-   "cycleSource": null,
-   "excerpt": "<p>Do you thrive in a fast-paced environment, where you gain a tremendous amount of responsibility? Do you want to be part of an exceptional entrepreneurial team with motivated and extremely driven people? Are you curious or passionate about creating events? If so, you might be our Graduate Sales Development Representa",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-retailinsights-5805739003",
-   "company": "Retail Insights",
-   "ats": "greenhouse",
-   "title": "Graduate Partnership Manager at Retail Insights",
-   "location": "London, United Kingdom",
-   "regions": [
-    "uk"
-   ],
-   "url": "https://job-boards.greenhouse.io/retailinsights/jobs/5805739003",
-   "postedAt": "2023-11-14T10:46:00-05:00",
-   "department": "Sales",
-   "kind": "graduate",
-   "year": null,
-   "yearSource": null,
-   "season": null,
-   "track": "engineering",
-   "industry": "tech",
-   "tags": [],
-   "cycle": null,
-   "cycleSource": null,
-   "excerpt": "<p>Do you thrive in a fast-paced environment, where you gain a tremendous amount of responsibility? Do you want to be part of an exceptional entrepreneurial team with motivated and extremely driven people? Are you curious or passionate about creating events? If so, you might be our Graduate Partnership Manager.</p> <h3",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-retailinsights-5800318003",
-   "company": "Retail Insights",
-   "ats": "greenhouse",
-   "title": "Graduate New Business Executive at Retail Insights",
-   "location": "London, United Kingdom",
-   "regions": [
-    "uk"
-   ],
-   "url": "https://job-boards.greenhouse.io/retailinsights/jobs/5800318003",
-   "postedAt": "2023-11-14T10:23:51-05:00",
-   "department": "Sales",
-   "kind": "graduate",
-   "year": null,
-   "yearSource": null,
-   "season": null,
-   "track": "engineering",
-   "industry": "tech",
-   "tags": [],
-   "cycle": null,
-   "cycleSource": null,
-   "excerpt": "<p>Do you thrive in a fast-paced environment, where you gain a tremendous amount of responsibility? Do you want to be part of an exceptional entrepreneurial team with motivated and extremely driven people? Are you curious or passionate about creating events? If so, you might be our Graduate New Business Executive.</p> ",
-   "hasDeadlineHint": false
-  },
-  {
    "id": "gh-databricks-7011263002",
    "company": "Databricks",
    "ats": "greenhouse",
@@ -30064,54 +29691,6 @@
    "cycle": null,
    "cycleSource": null,
    "excerpt": "A World-Changing Company Palantir builds the world’s leading software for data-driven decisions and operations. By bringing the right data to the people who need it, our platforms empower our partners to develop lifesaving drugs, forecast supply chain disruptions, locate missing children, and more. The Role The Privacy",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "wd-gartner-116750",
-   "company": "Gartner",
-   "ats": "workday",
-   "title": "Client Success Associate - Bilingual Speakers (2026 & 2027 University Graduates)",
-   "location": "2 Locations",
-   "regions": [
-    "other"
-   ],
-   "url": "https://gartner.wd5.myworkdayjobs.com/EXT/job/Irving-TX/Client-Success-Associate---Bilingual-Speakers--2026---2027-University-Graduates-_116750",
-   "postedAt": null,
-   "department": "",
-   "kind": "early-career",
-   "year": 2026,
-   "yearSource": "title",
-   "season": null,
-   "track": "other",
-   "industry": "consulting",
-   "tags": [],
-   "cycle": 2026,
-   "cycleSource": "title",
-   "excerpt": "",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "wd-gartner-105584",
-   "company": "Gartner",
-   "ats": "workday",
-   "title": "Client Success Associate Internship, Summer 2026 (2027 Graduates) - Swedish Speaker",
-   "location": "2 Locations",
-   "regions": [
-    "other"
-   ],
-   "url": "https://gartner.wd5.myworkdayjobs.com/EXT/job/Surrey/Client-Success-Associate-Internship--Summer-2026--2027-Graduates----Swedish-Speaker_105584",
-   "postedAt": null,
-   "department": "",
-   "kind": "internship",
-   "year": 2026,
-   "yearSource": "title",
-   "season": "summer",
-   "track": "other",
-   "industry": "consulting",
-   "tags": [],
-   "cycle": 2026,
-   "cycleSource": "title",
-   "excerpt": "",
    "hasDeadlineHint": false
   }
  ]
