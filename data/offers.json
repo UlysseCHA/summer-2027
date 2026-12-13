@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T21:57:17.246Z",
+ "generatedAt": "2026-12-13T12:59:44.142Z",
  "target": {
   "year": 2027,
   "season": "summer",
@@ -7,26 +7,26 @@
   "windowEnd": "2027-07-31"
  },
  "counts": {
-  "total": 1032,
+  "total": 1060,
   "byYear": {
    "2026": 19,
    "2027": 498,
    "2028": 43,
-   "non precisee": 472
+   "non precisee": 500
   },
   "byCycle": {
    "2026": 19,
-   "2027": 811,
+   "2027": 821,
    "2028": 43,
-   "non precisee": 159
+   "non precisee": 177
   },
   "byIndustry": {
    "tech": 663,
    "consulting": 73,
-   "finance": 296
+   "finance": 324
   },
   "byKind": {
-   "internship": 773,
+   "internship": 801,
    "graduate": 217,
    "early-career": 42
   }
@@ -65,6 +65,12 @@
    "token": "stripe",
    "ats": "greenhouse",
    "found": 31,
+   "ok": true
+  },
+  {
+   "company": "Lombard Odier IM",
+   "ats": "workday",
+   "found": 28,
    "ok": true
   },
   {
@@ -555,16 +561,16 @@
    "ok": true
   },
   {
-   "company": "Voloridge Investment Management",
-   "token": "voloridgeinvestmentmanagement",
-   "ats": "greenhouse",
+   "company": "Voleon",
+   "token": "voleon",
+   "ats": "ashby",
    "found": 3,
    "ok": true
   },
   {
-   "company": "Voleon",
-   "token": "voleon",
-   "ats": "ashby",
+   "company": "Voloridge Investment Management",
+   "token": "voloridgeinvestmentmanagement",
+   "ats": "greenhouse",
    "found": 3,
    "ok": true
   },
@@ -736,9 +742,9 @@
    "ok": true
   },
   {
-   "company": "Amber Group",
-   "token": "ambergroup",
-   "ats": "lever",
+   "company": "Aquatic Capital Management",
+   "token": "aquaticcapitalmanagement",
+   "ats": "greenhouse",
    "found": 1,
    "ok": true
   },
@@ -750,9 +756,9 @@
    "ok": true
   },
   {
-   "company": "Aquatic Capital Management",
-   "token": "aquaticcapitalmanagement",
-   "ats": "greenhouse",
+   "company": "Amber Group",
+   "token": "ambergroup",
+   "ats": "lever",
    "found": 1,
    "ok": true
   },
@@ -848,16 +854,16 @@
    "ok": true
   },
   {
-   "company": "Winton",
-   "token": "winton",
-   "ats": "greenhouse",
+   "company": "Wincent",
+   "token": "wincent",
+   "ats": "ashby",
    "found": 1,
    "ok": true
   },
   {
-   "company": "Wincent",
-   "token": "wincent",
-   "ats": "ashby",
+   "company": "Winton",
+   "token": "winton",
+   "ats": "greenhouse",
    "found": 1,
    "ok": true
   },
@@ -995,13 +1001,6 @@
    "ok": true
   },
   {
-   "company": "AgWest Farm Credit",
-   "token": "agwestfarmcredit",
-   "ats": "greenhouse",
-   "found": 0,
-   "ok": true
-  },
-  {
    "company": "3Red Partners",
    "token": "3redpartners",
    "ats": "greenhouse",
@@ -1009,8 +1008,8 @@
    "ok": true
   },
   {
-   "company": "B2C2",
-   "token": "b2c2",
+   "company": "AgWest Farm Credit",
+   "token": "agwestfarmcredit",
    "ats": "greenhouse",
    "found": 0,
    "ok": true
@@ -1019,6 +1018,13 @@
    "company": "Alpine Investors",
    "token": "alpine-investors",
    "ats": "ashby",
+   "found": 0,
+   "ok": true
+  },
+  {
+   "company": "B2C2",
+   "token": "b2c2",
+   "ats": "greenhouse",
    "found": 0,
    "ok": true
   },
@@ -1037,13 +1043,6 @@
    "error": "HTTP 429"
   },
   {
-   "company": "Arrowstreet Capital",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
    "company": "Bastion Trading",
    "token": "bastion",
    "ats": "ashby",
@@ -1051,7 +1050,7 @@
    "ok": true
   },
   {
-   "company": "Bank of America",
+   "company": "Arrowstreet Capital",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -1065,22 +1064,15 @@
    "ok": true
   },
   {
-   "company": "BlackEdge Capital",
-   "token": "blackedgecapital",
-   "ats": "greenhouse",
-   "found": 0,
-   "ok": true
-  },
-  {
-   "company": "Barings",
+   "company": "Bank of America",
    "ats": "workday",
    "found": 0,
    "ok": false,
    "error": "HTTP 429"
   },
   {
-   "company": "Blockchain com",
-   "token": "blockchain",
+   "company": "BlackEdge Capital",
+   "token": "blackedgecapital",
    "ats": "greenhouse",
    "found": 0,
    "ok": true
@@ -1093,8 +1085,8 @@
    "ok": true
   },
   {
-   "company": "Bracebridge Capital",
-   "token": "bracebridgecapital",
+   "company": "Blockchain com",
+   "token": "blockchain",
    "ats": "greenhouse",
    "found": 0,
    "ok": true
@@ -1107,7 +1099,21 @@
    "error": "HTTP 429"
   },
   {
-   "company": "Barclays",
+   "company": "Alantra",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
+   "company": "Bracebridge Capital",
+   "token": "bracebridgecapital",
+   "ats": "greenhouse",
+   "found": 0,
+   "ok": true
+  },
+  {
+   "company": "Barings",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -1115,6 +1121,13 @@
   },
   {
    "company": "Ardian",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
+   "company": "Barclays",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -1142,7 +1155,7 @@
    "error": "HTTP 429"
   },
   {
-   "company": "Alantra",
+   "company": "Blue Owl Capital",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -1152,13 +1165,6 @@
    "company": "Column",
    "token": "column",
    "ats": "ashby",
-   "found": 0,
-   "ok": true
-  },
-  {
-   "company": "Crypto com",
-   "token": "crypto",
-   "ats": "lever",
    "found": 0,
    "ok": true
   },
@@ -1177,13 +1183,6 @@
    "ok": true
   },
   {
-   "company": "Blue Owl Capital",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
    "company": "FalconX",
    "token": "falconx",
    "ats": "greenhouse",
@@ -1196,6 +1195,13 @@
    "ats": "greenhouse",
    "found": 0,
    "ok": true
+  },
+  {
+   "company": "Cambridge Associates",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
    "company": "Galaxy Digital",
@@ -1212,6 +1218,13 @@
    "ok": true
   },
   {
+   "company": "Citi",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
    "company": "Genesis Quant Capital",
    "token": "genesis",
    "ats": "lever",
@@ -1226,16 +1239,16 @@
    "ok": true
   },
   {
-   "company": "Cambridge Associates",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
    "company": "Jane Street",
    "token": "janestreet",
    "ats": "greenhouse",
+   "found": 0,
+   "ok": true
+  },
+  {
+   "company": "Crypto com",
+   "token": "crypto",
+   "ats": "lever",
    "found": 0,
    "ok": true
   },
@@ -1261,20 +1274,6 @@
    "error": "HTTP 429"
   },
   {
-   "company": "Citi",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
-   "company": "Houlihan Lokey",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
    "company": "CIBC",
    "ats": "workday",
    "found": 0,
@@ -1289,6 +1288,13 @@
    "ok": true
   },
   {
+   "company": "Houlihan Lokey",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
    "company": "Modern Treasury",
    "token": "moderntreasury",
    "ats": "ashby",
@@ -1296,7 +1302,7 @@
    "ok": true
   },
   {
-   "company": "Invesco",
+   "company": "Deutsche Bank",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -1310,7 +1316,7 @@
    "ok": true
   },
   {
-   "company": "Deutsche Bank",
+   "company": "Invesco",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -1352,7 +1358,7 @@
    "ok": true
   },
   {
-   "company": "Mastercard",
+   "company": "Moelis & Company",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -1366,14 +1372,14 @@
    "ok": true
   },
   {
-   "company": "Moelis & Company",
+   "company": "Nationwide",
    "ats": "workday",
    "found": 0,
    "ok": false,
    "error": "HTTP 429"
   },
   {
-   "company": "Nationwide",
+   "company": "Northwestern Mutual",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -1394,7 +1400,14 @@
    "ok": true
   },
   {
-   "company": "Northwestern Mutual",
+   "company": "Mastercard",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
+   "company": "LSEG",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -1416,13 +1429,6 @@
    "error": "HTTP 429"
   },
   {
-   "company": "LSEG",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
    "company": "Simplex Trading",
    "token": "simplextrading",
    "ats": "greenhouse",
@@ -1437,14 +1443,14 @@
    "error": "HTTP 429"
   },
   {
-   "company": "Lombard Odier IM",
+   "company": "PSG Equity",
    "ats": "workday",
    "found": 0,
    "ok": false,
    "error": "HTTP 429"
   },
   {
-   "company": "PSG Equity",
+   "company": "Raymond James",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -1456,13 +1462,6 @@
    "ats": "greenhouse",
    "found": 0,
    "ok": true
-  },
-  {
-   "company": "Raymond James",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
   },
   {
    "company": "Sands Capital",
@@ -1514,17 +1513,18 @@
    "ok": true
   },
   {
-   "company": "Robeco",
-   "ats": "workday",
-   "found": 0,
-   "ok": true
-  },
-  {
    "company": "XTX Markets",
    "token": "xtxmarketstechnologies",
    "ats": "greenhouse",
    "found": 0,
    "ok": true
+  },
+  {
+   "company": "Robeco",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
    "company": "BCG",
@@ -1553,6 +1553,13 @@
    "ats": "greenhouse",
    "found": 0,
    "ok": true
+  },
+  {
+   "company": "U.S. Bank",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
    "company": "Visa",
@@ -1590,7 +1597,7 @@
    "ok": true
   },
   {
-   "company": "U.S. Bank",
+   "company": "Triton Partners",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -1618,13 +1625,6 @@
    "ok": true
   },
   {
-   "company": "Adams Street Partners",
-   "token": "adamsstreetpartners",
-   "ats": "greenhouse",
-   "found": 0,
-   "ok": true
-  },
-  {
    "company": "Abridge",
    "token": "abridge",
    "ats": "ashby",
@@ -1634,6 +1634,13 @@
   {
    "company": "Adyen",
    "token": "adyen",
+   "ats": "greenhouse",
+   "found": 0,
+   "ok": true
+  },
+  {
+   "company": "Adams Street Partners",
+   "token": "adamsstreetpartners",
    "ats": "greenhouse",
    "found": 0,
    "ok": true
@@ -1653,13 +1660,6 @@
    "ok": true
   },
   {
-   "company": "Gartner",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
    "company": "Algolia",
    "token": "algolia",
    "ats": "greenhouse",
@@ -1672,13 +1672,6 @@
    "ats": "greenhouse",
    "found": 0,
    "ok": true
-  },
-  {
-   "company": "Guidehouse",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
   },
   {
    "company": "Ankorstore",
@@ -1695,6 +1688,13 @@
    "ok": true
   },
   {
+   "company": "Gartner",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
    "company": "AQ Technology Partners",
    "token": "aqtechnologypartners",
    "ats": "greenhouse",
@@ -1709,13 +1709,6 @@
    "ok": true
   },
   {
-   "company": "Audax Group",
-   "token": "audaxgroup",
-   "ats": "greenhouse",
-   "found": 0,
-   "ok": true
-  },
-  {
    "company": "ATKG",
    "token": "atkgcareers",
    "ats": "greenhouse",
@@ -1723,7 +1716,21 @@
    "ok": true
   },
   {
+   "company": "Audax Group",
+   "token": "audaxgroup",
+   "ats": "greenhouse",
+   "found": 0,
+   "ok": true
+  },
+  {
    "company": "Accenture",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
+   "company": "Guidehouse",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -1737,18 +1744,18 @@
    "ok": true
   },
   {
-   "company": "Stout",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
    "company": "Baseten",
    "token": "baseten",
    "ats": "ashby",
    "found": 0,
    "ok": true
+  },
+  {
+   "company": "Stout",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
    "company": "Bessemer Venture Partners",
@@ -1800,14 +1807,14 @@
    "error": "HTTP 429"
   },
   {
-   "company": "Brown Edwards",
+   "company": "AVEVA",
    "ats": "workday",
    "found": 0,
    "ok": false,
    "error": "HTTP 429"
   },
   {
-   "company": "AVEVA",
+   "company": "Brown Edwards",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -1821,7 +1828,7 @@
    "ok": true
   },
   {
-   "company": "Cadence",
+   "company": "Baillie Gifford",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -1842,7 +1849,7 @@
    "ok": true
   },
   {
-   "company": "BBVA",
+   "company": "Brown Gibbons Lang & Company",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -1877,14 +1884,7 @@
    "ok": true
   },
   {
-   "company": "Cboe Global Markets",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
-   "company": "Triton Partners",
+   "company": "Cadence",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -1898,11 +1898,18 @@
    "ok": true
   },
   {
-   "company": "Ciena",
+   "company": "Cboe Global Markets",
    "ats": "workday",
    "found": 0,
    "ok": false,
    "error": "HTTP 429"
+  },
+  {
+   "company": "Decagon",
+   "token": "decagon",
+   "ats": "ashby",
+   "found": 0,
+   "ok": true
   },
   {
    "company": "Discord",
@@ -1915,13 +1922,6 @@
    "company": "Doctolib",
    "token": "doctolib",
    "ats": "greenhouse",
-   "found": 0,
-   "ok": true
-  },
-  {
-   "company": "Decagon",
-   "token": "decagon",
-   "ats": "ashby",
    "found": 0,
    "ok": true
   },
@@ -1954,7 +1954,7 @@
    "ok": true
   },
   {
-   "company": "Baillie Gifford",
+   "company": "BBVA",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -1996,6 +1996,13 @@
    "ok": true
   },
   {
+   "company": "Crowdstrike",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
    "company": "GCM Grosvenor",
    "token": "gcmgrosvenor",
    "ats": "greenhouse",
@@ -2008,6 +2015,13 @@
    "ats": "ashby",
    "found": 0,
    "ok": true
+  },
+  {
+   "company": "Centrica",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
    "company": "General Atlantic",
@@ -2038,21 +2052,14 @@
    "ok": true
   },
   {
-   "company": "Crowdstrike",
+   "company": "Colliers",
    "ats": "workday",
    "found": 0,
    "ok": false,
    "error": "HTTP 429"
   },
   {
-   "company": "Centrica",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
-   "company": "Brown Gibbons Lang & Company",
+   "company": "Dow Jones",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -2073,13 +2080,6 @@
    "ok": true
   },
   {
-   "company": "Dow Jones",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
    "company": "eBay",
    "ats": "workday",
    "found": 0,
@@ -2087,14 +2087,7 @@
    "error": "HTTP 429"
   },
   {
-   "company": "Colliers",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
-   "company": "Global Atlantic",
+   "company": "Ciena",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -2108,11 +2101,32 @@
    "error": "HTTP 429"
   },
   {
+   "company": "Global Atlantic",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
+   "company": "Global Infrastructure Advisors",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
    "company": "Harris Associates",
    "token": "harrisassociates",
    "ats": "greenhouse",
    "found": 0,
    "ok": true
+  },
+  {
+   "company": "Frontier Economics",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
    "company": "Harvey",
@@ -2122,7 +2136,7 @@
    "ok": true
   },
   {
-   "company": "Global Infrastructure Advisors",
+   "company": "Greystar",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -2143,13 +2157,6 @@
    "ok": true
   },
   {
-   "company": "Intercom",
-   "token": "intercom",
-   "ats": "greenhouse",
-   "found": 0,
-   "ok": true
-  },
-  {
    "company": "JetBrains",
    "token": "jetbrains",
    "ats": "greenhouse",
@@ -2157,14 +2164,14 @@
    "ok": true
   },
   {
-   "company": "Greystar",
-   "ats": "workday",
+   "company": "Intercom",
+   "token": "intercom",
+   "ats": "greenhouse",
    "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
+   "ok": true
   },
   {
-   "company": "Frontier Economics",
+   "company": "Guggenheim Partners",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -2185,7 +2192,7 @@
    "ok": true
   },
   {
-   "company": "Guggenheim Partners",
+   "company": "Grosvenor",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -2199,7 +2206,7 @@
    "error": "HTTP 429"
   },
   {
-   "company": "Grosvenor",
+   "company": "Gunvor",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -2211,13 +2218,6 @@
    "ats": "ashby",
    "found": 0,
    "ok": true
-  },
-  {
-   "company": "Gunvor",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
   },
   {
    "company": "LlamaIndex",
@@ -2262,7 +2262,7 @@
    "ok": true
   },
   {
-   "company": "Leerink Partners",
+   "company": "Hiscox",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -2276,7 +2276,14 @@
    "ok": true
   },
   {
-   "company": "Hiscox",
+   "company": "Julius Baer",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
+   "company": "Just",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -2290,6 +2297,13 @@
    "ok": true
   },
   {
+   "company": "Leerink Partners",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
    "company": "N26",
    "token": "n26",
    "ats": "greenhouse",
@@ -2297,25 +2311,11 @@
    "ok": true
   },
   {
-   "company": "Just",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
    "company": "National Gas",
    "token": "national",
    "ats": "greenhouse",
    "found": 0,
    "ok": true
-  },
-  {
-   "company": "Knight Frank",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
   },
   {
    "company": "Netcraft",
@@ -2339,14 +2339,14 @@
    "ok": true
   },
   {
-   "company": "Liberty Global",
-   "ats": "workday",
+   "company": "Newton",
+   "token": "newton",
+   "ats": "lever",
    "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
+   "ok": true
   },
   {
-   "company": "Mizuho",
+   "company": "Knight Frank",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -2374,14 +2374,14 @@
    "ok": true
   },
   {
-   "company": "Motorola Solutions",
+   "company": "Liberty Global",
    "ats": "workday",
    "found": 0,
    "ok": false,
    "error": "HTTP 429"
   },
   {
-   "company": "MBDA",
+   "company": "Mizuho",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -2402,7 +2402,14 @@
    "ok": true
   },
   {
-   "company": "Julius Baer",
+   "company": "Motorola Solutions",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
+   "company": "NCR Atleos",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -2414,6 +2421,13 @@
    "ats": "ashby",
    "found": 0,
    "ok": true
+  },
+  {
+   "company": "NASDAQ",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
    "company": "project44",
@@ -2444,13 +2458,6 @@
    "ok": true
   },
   {
-   "company": "Nordic Semiconductor",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
    "company": "Railway",
    "token": "railway",
    "ats": "ashby",
@@ -2472,20 +2479,6 @@
    "ok": true
   },
   {
-   "company": "NASDAQ",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
-   "company": "NCR Atleos",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
    "company": "Render",
    "token": "render",
    "ats": "ashby",
@@ -2500,16 +2493,23 @@
    "ok": true
   },
   {
+   "company": "Nordic Semiconductor",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
+   "company": "MBDA",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
    "company": "Roku",
    "token": "roku",
    "ats": "greenhouse",
-   "found": 0,
-   "ok": true
-  },
-  {
-   "company": "Runna",
-   "token": "runna",
-   "ats": "ashby",
    "found": 0,
    "ok": true
   },
@@ -2521,22 +2521,22 @@
    "ok": true
   },
   {
-   "company": "Oxford Properties Group",
-   "ats": "workday",
+   "company": "Runna",
+   "token": "runna",
+   "ats": "ashby",
    "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
-   "company": "Oxford Nanopore Technologies",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
+   "ok": true
   },
   {
    "company": "Sardine",
    "token": "sardine",
+   "ats": "ashby",
+   "found": 0,
+   "ok": true
+  },
+  {
+   "company": "Sentry",
+   "token": "sentry",
    "ats": "ashby",
    "found": 0,
    "ok": true
@@ -2549,8 +2549,8 @@
    "ok": true
   },
   {
-   "company": "Sentry",
-   "token": "sentry",
+   "company": "Shield AI",
+   "token": "shield-ai",
    "ats": "ashby",
    "found": 0,
    "ok": true
@@ -2559,13 +2559,6 @@
    "company": "Sixth Street",
    "token": "sixthstreet",
    "ats": "greenhouse",
-   "found": 0,
-   "ok": true
-  },
-  {
-   "company": "Shield AI",
-   "token": "shield-ai",
-   "ats": "ashby",
    "found": 0,
    "ok": true
   },
@@ -2598,6 +2591,20 @@
    "ok": true
   },
   {
+   "company": "Oxford Nanopore Technologies",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
+   "company": "Oxford Properties Group",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
    "company": "Sumo Logic",
    "token": "sumologic",
    "ats": "greenhouse",
@@ -2619,24 +2626,11 @@
    "ok": true
   },
   {
-   "company": "Qualcomm",
-   "ats": "workday",
+   "company": "Swile",
+   "token": "swile",
+   "ats": "lever",
    "found": 0,
    "ok": true
-  },
-  {
-   "company": "Ryan",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
-   "company": "Ryan Specialty",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
   },
   {
    "company": "Synthesia",
@@ -2653,6 +2647,13 @@
    "ok": true
   },
   {
+   "company": "Ryan Specialty",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
    "company": "The Trade Desk",
    "token": "thetradedesk",
    "ats": "greenhouse",
@@ -2667,7 +2668,7 @@
    "ok": true
   },
   {
-   "company": "Standard Chartered",
+   "company": "Ryan",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -2684,13 +2685,6 @@
    "company": "Twilio",
    "token": "twilio",
    "ats": "greenhouse",
-   "found": 0,
-   "ok": true
-  },
-  {
-   "company": "Newton",
-   "token": "newton",
-   "ats": "lever",
    "found": 0,
    "ok": true
   },
@@ -2716,6 +2710,20 @@
    "ok": true
   },
   {
+   "company": "State Street",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
+   "company": "Standard Chartered",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
    "company": "Vanta",
    "token": "vanta",
    "ats": "ashby",
@@ -2728,13 +2736,6 @@
    "ats": "greenhouse",
    "found": 0,
    "ok": true
-  },
-  {
-   "company": "State Street",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
   },
   {
    "company": "Weaviate",
@@ -2758,6 +2759,12 @@
    "ok": true
   },
   {
+   "company": "Qualcomm",
+   "ats": "workday",
+   "found": 0,
+   "ok": true
+  },
+  {
    "company": "Writer",
    "token": "writer",
    "ats": "ashby",
@@ -2765,42 +2772,8 @@
    "ok": true
   },
   {
-   "company": "T. Rowe Price",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
-   "company": "Zscaler",
-   "token": "zscaler",
-   "ats": "greenhouse",
-   "found": 0,
-   "ok": true
-  },
-  {
-   "company": "Tencent",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
-   "company": "Santander",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
-   "company": "UserTesting",
-   "ats": "workday",
-   "found": 0,
-   "ok": true
-  },
-  {
-   "company": "Swile",
-   "token": "swile",
+   "company": "Younited",
+   "token": "younited",
    "ats": "lever",
    "found": 0,
    "ok": true
@@ -2813,14 +2786,41 @@
    "ok": true
   },
   {
-   "company": "Younited",
-   "token": "younited",
-   "ats": "lever",
+   "company": "Zscaler",
+   "token": "zscaler",
+   "ats": "greenhouse",
+   "found": 0,
+   "ok": true
+  },
+  {
+   "company": "Santander",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
+   "company": "Tencent",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
+   "company": "UserTesting",
+   "ats": "workday",
    "found": 0,
    "ok": true
   },
   {
    "company": "Tokio Marine Kiln",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
+   "company": "T. Rowe Price",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -3604,6 +3604,31 @@
    "hasDeadlineHint": false
   },
   {
+   "id": "wd-lombardodier-R0007866",
+   "company": "Lombard Odier IM",
+   "ats": "workday",
+   "title": "Stagiaire Assistant(e) Banquier Privé (6mois)",
+   "location": "Paris",
+   "regions": [
+    "paris",
+    "europe"
+   ],
+   "url": "https://lombardodier.wd3.myworkdayjobs.com/Lombard_Odier_Careers/job/Paris/Stagiaire-Assistant-e--Banquier-Priv--6mois-_R0007866",
+   "postedAt": "2026-12-09",
+   "department": "",
+   "kind": "internship",
+   "year": null,
+   "yearSource": null,
+   "season": "summer",
+   "track": "banking",
+   "industry": "finance",
+   "tags": [],
+   "cycle": 2027,
+   "cycleSource": "posting-date",
+   "excerpt": "A career at Lombard Odier means working for a renowned global wealth and asset manager, with a strong focus on sustainable investing. An innovative bank of choice for private and institutional clients, our independently owned Firm is one of the best-capitalised banking groups in the world, managing close to CHF 300 bil",
+   "hasDeadlineHint": false
+  },
+  {
    "id": "lv-zoox-0bb7b3e0-d003-4c08-a00e-c21f6a697c6d",
    "company": "Zoox",
    "ats": "lever",
@@ -4040,6 +4065,30 @@
    "cycle": 2027,
    "cycleSource": "posting-date",
    "excerpt": "<div class= content-intro ><p><strong>About Us</strong></p> <div data-page-id= HladdPLXIoNz4nxkqkCuk4rAs8v data-lark-html-role= root data-docx-has-block-data= false > <div class= ace-line ace-line old-record-id-XCikdRR2xoZIjdxtCKcuOflrs8d >Established in 2018, Bybit is one of the world’s leading cryptocurrency exchange",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "wd-lombardodier-R0007769",
+   "company": "Lombard Odier IM",
+   "ats": "workday",
+   "title": "Internship - Network Engineer - Network, Observability and Security",
+   "location": "Geneva",
+   "regions": [
+    "europe"
+   ],
+   "url": "https://lombardodier.wd3.myworkdayjobs.com/Lombard_Odier_Careers/job/Geneva/Internship---Network-Engineer---Network--Observability-and-Security_R0007769",
+   "postedAt": "2026-12-07",
+   "department": "",
+   "kind": "internship",
+   "year": null,
+   "yearSource": null,
+   "season": "summer",
+   "track": "engineering",
+   "industry": "finance",
+   "tags": [],
+   "cycle": 2027,
+   "cycleSource": "posting-date",
+   "excerpt": "A career at Lombard Odier means working for a renowned global wealth and asset manager, with a strong focus on sustainable investing. An innovative bank of choice for private and institutional clients, our independently owned Firm is one of the best-capitalised banking groups in the world, managing close to CHF 300 bil",
    "hasDeadlineHint": false
   },
   {
@@ -6388,6 +6437,30 @@
    "hasDeadlineHint": false
   },
   {
+   "id": "wd-lombardodier-R0007612",
+   "company": "Lombard Odier IM",
+   "ats": "workday",
+   "title": "Internship - Infrastructure Support Specialist",
+   "location": "Luxembourg",
+   "regions": [
+    "europe"
+   ],
+   "url": "https://lombardodier.wd3.myworkdayjobs.com/Lombard_Odier_Careers/job/Luxembourg/Internship---Infrastructure-Support-Specialist_R0007612",
+   "postedAt": "2026-11-16",
+   "department": "",
+   "kind": "internship",
+   "year": null,
+   "yearSource": null,
+   "season": "summer",
+   "track": "engineering",
+   "industry": "finance",
+   "tags": [],
+   "cycle": 2027,
+   "cycleSource": "posting-date",
+   "excerpt": "A career at Lombard Odier means working for a renowned global wealth and asset manager, with a strong focus on sustainable investing. An innovative bank of choice for private and institutional clients, our independently owned Firm is one of the best-capitalised banking groups in the world, managing close to CHF 300 bil",
+   "hasDeadlineHint": false
+  },
+  {
    "id": "gh-samsara-8214590",
    "company": "Samsara",
    "ats": "greenhouse",
@@ -6665,6 +6738,30 @@
    "cycle": 2027,
    "cycleSource": "title",
    "excerpt": "Texas Capital is built to help businesses and their leaders. Our depth of knowledge and expertise allows us to bring the best of the big firms at a scale that works for our clients, with highly experienced bankers who truly invest in people’s success — today and tomorrow. While we are rooted in core financial products,",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "wd-lombardodier-R0007779",
+   "company": "Lombard Odier IM",
+   "ats": "workday",
+   "title": "Internship – AI and Innovation in ServiceNow Analyst",
+   "location": "Geneva",
+   "regions": [
+    "europe"
+   ],
+   "url": "https://lombardodier.wd3.myworkdayjobs.com/Lombard_Odier_Careers/job/Geneva/Internship---AI-and-Innovation-in-ServiceNow-Analyst_R0007779",
+   "postedAt": "2026-11-13",
+   "department": "",
+   "kind": "internship",
+   "year": null,
+   "yearSource": null,
+   "season": "summer",
+   "track": "ai-ml",
+   "industry": "finance",
+   "tags": [],
+   "cycle": 2027,
+   "cycleSource": "posting-date",
+   "excerpt": "A career at Lombard Odier means working for a renowned global wealth and asset manager, with a strong focus on sustainable investing. An innovative bank of choice for private and institutional clients, our independently owned Firm is one of the best-capitalised banking groups in the world, managing close to CHF 300 bil",
    "hasDeadlineHint": false
   },
   {
@@ -11035,6 +11132,150 @@
    "cycle": 2027,
    "cycleSource": "title",
    "excerpt": "Pionnier des ventes événementielles en ligne depuis 2001 et acteur incontournable du e-commerce en Europe, Veepee collabore avec plus de 7 000 marques pour proposer des produits à forte décote, disponibles sur une durée limitée. Présent dans de nombreux univers parmi lesquels la mode, la maison, le vin, le voyage, ou e",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "wd-lombardodier-R0007627",
+   "company": "Lombard Odier IM",
+   "ats": "workday",
+   "title": "Internship – Software Engineer – Global Markets Services AI Project",
+   "location": "Geneva",
+   "regions": [
+    "europe"
+   ],
+   "url": "https://lombardodier.wd3.myworkdayjobs.com/Lombard_Odier_Careers/job/Geneva/Internship---Software-Engineer---Global-Markets-Services-AI-Project_R0007627-1",
+   "postedAt": "2026-10-19",
+   "department": "",
+   "kind": "internship",
+   "year": null,
+   "yearSource": null,
+   "season": "summer",
+   "track": "ai-ml",
+   "industry": "finance",
+   "tags": [],
+   "cycle": 2027,
+   "cycleSource": "posting-date",
+   "excerpt": "A career at Lombard Odier means working for a renowned global wealth and asset manager, with a strong focus on sustainable investing. An innovative bank of choice for private and institutional clients, our independently owned Firm is one of the best-capitalised banking groups in the world, managing close to CHF 300 bil",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "wd-lombardodier-R0007637",
+   "company": "Lombard Odier IM",
+   "ats": "workday",
+   "title": "Internship – Data Engineer - Optimization of Data Delivery",
+   "location": "Geneva",
+   "regions": [
+    "europe"
+   ],
+   "url": "https://lombardodier.wd3.myworkdayjobs.com/Lombard_Odier_Careers/job/Geneva/Internship---Data-Engineer---Optimization-of-Data-Delivery_R0007637",
+   "postedAt": "2026-10-19",
+   "department": "",
+   "kind": "internship",
+   "year": null,
+   "yearSource": null,
+   "season": "summer",
+   "track": "engineering",
+   "industry": "finance",
+   "tags": [],
+   "cycle": 2027,
+   "cycleSource": "posting-date",
+   "excerpt": "A career at Lombard Odier means working for a renowned global wealth and asset manager, with a strong focus on sustainable investing. An innovative bank of choice for private and institutional clients, our independently owned Firm is one of the best-capitalised banking groups in the world, managing close to CHF 300 bil",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "wd-lombardodier-R0007635",
+   "company": "Lombard Odier IM",
+   "ats": "workday",
+   "title": "Internship – AI Engineer - AI in Enterprise Java Application Frameworks",
+   "location": "Geneva",
+   "regions": [
+    "europe"
+   ],
+   "url": "https://lombardodier.wd3.myworkdayjobs.com/Lombard_Odier_Careers/job/Geneva/Internship---AI-Engineer---AI-in-Enterprise-Java-Application-Frameworks_R0007635",
+   "postedAt": "2026-10-19",
+   "department": "",
+   "kind": "internship",
+   "year": null,
+   "yearSource": null,
+   "season": "summer",
+   "track": "ai-ml",
+   "industry": "finance",
+   "tags": [],
+   "cycle": 2027,
+   "cycleSource": "posting-date",
+   "excerpt": "A career at Lombard Odier means working for a renowned global wealth and asset manager, with a strong focus on sustainable investing. An innovative bank of choice for private and institutional clients, our independently owned Firm is one of the best-capitalised banking groups in the world, managing close to CHF 300 bil",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "wd-lombardodier-R0007634",
+   "company": "Lombard Odier IM",
+   "ats": "workday",
+   "title": "Internship – AI Software Engineer - Contribution to the Design and Implementation of an Agentic Sandbox Platform",
+   "location": "Geneva",
+   "regions": [
+    "europe"
+   ],
+   "url": "https://lombardodier.wd3.myworkdayjobs.com/Lombard_Odier_Careers/job/Geneva/Internship---AI-Software-Engineer---Contribution-to-the-Design-and-Implementation-of-an-Agentic-Sandbox-Platform_R0007634",
+   "postedAt": "2026-10-19",
+   "department": "",
+   "kind": "internship",
+   "year": null,
+   "yearSource": null,
+   "season": "summer",
+   "track": "ai-ml",
+   "industry": "finance",
+   "tags": [],
+   "cycle": 2027,
+   "cycleSource": "posting-date",
+   "excerpt": "A career at Lombard Odier means working for a renowned global wealth and asset manager, with a strong focus on sustainable investing. An innovative bank of choice for private and institutional clients, our independently owned Firm is one of the best-capitalised banking groups in the world, managing close to CHF 300 bil",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "wd-lombardodier-R0007636",
+   "company": "Lombard Odier IM",
+   "ats": "workday",
+   "title": "Internship – AI Engineer - AI-Powered Software Migration Factory",
+   "location": "Geneva",
+   "regions": [
+    "europe"
+   ],
+   "url": "https://lombardodier.wd3.myworkdayjobs.com/Lombard_Odier_Careers/job/Geneva/Internship---AI-Engineer---AI-Powered-Software-Migration-Factory_R0007636-1",
+   "postedAt": "2026-10-19",
+   "department": "",
+   "kind": "internship",
+   "year": null,
+   "yearSource": null,
+   "season": "summer",
+   "track": "ai-ml",
+   "industry": "finance",
+   "tags": [],
+   "cycle": 2027,
+   "cycleSource": "posting-date",
+   "excerpt": "A career at Lombard Odier means working for a renowned global wealth and asset manager, with a strong focus on sustainable investing. An innovative bank of choice for private and institutional clients, our independently owned Firm is one of the best-capitalised banking groups in the world, managing close to CHF 300 bil",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "wd-lombardodier-R0007628",
+   "company": "Lombard Odier IM",
+   "ats": "workday",
+   "title": "Internship – AI Software Engineer - AI-Powered Portfolio Intelligence (PMS)",
+   "location": "Geneva",
+   "regions": [
+    "europe"
+   ],
+   "url": "https://lombardodier.wd3.myworkdayjobs.com/Lombard_Odier_Careers/job/Geneva/Internship---AI-Software-Engineer---AI-Powered-Portfolio-Intelligence--PMS-_R0007628",
+   "postedAt": "2026-10-19",
+   "department": "",
+   "kind": "internship",
+   "year": null,
+   "yearSource": null,
+   "season": "summer",
+   "track": "ai-ml",
+   "industry": "finance",
+   "tags": [],
+   "cycle": 2027,
+   "cycleSource": "posting-date",
+   "excerpt": "A career at Lombard Odier means working for a renowned global wealth and asset manager, with a strong focus on sustainable investing. An innovative bank of choice for private and institutional clients, our independently owned Firm is one of the best-capitalised banking groups in the world, managing close to CHF 300 bil",
    "hasDeadlineHint": false
   },
   {
@@ -25459,15 +25700,15 @@
    "hasDeadlineHint": false
   },
   {
-   "id": "gh-epicgames-5708589004",
+   "id": "gh-epicgames-6138134004",
    "company": "Epic Games",
    "ats": "greenhouse",
    "title": "Machine Learning Intern",
-   "location": "London,England,United Kingdom",
+   "location": "BLANK,BLANK,Multiple Locations",
    "regions": [
-    "uk"
+    "other"
    ],
-   "url": "https://epicgames.com/careers/jobs/5708589004?gh_jid=5708589004",
+   "url": "https://epicgames.com/careers/jobs/6138134004?gh_jid=6138134004",
    "postedAt": "2026-08-07T12:12:54-04:00",
    "department": "Engineering Specialist",
    "kind": "internship",
@@ -25483,15 +25724,15 @@
    "hasDeadlineHint": false
   },
   {
-   "id": "gh-epicgames-6138134004",
+   "id": "gh-epicgames-5708589004",
    "company": "Epic Games",
    "ats": "greenhouse",
    "title": "Machine Learning Intern",
-   "location": "BLANK,BLANK,Multiple Locations",
+   "location": "London,England,United Kingdom",
    "regions": [
-    "other"
+    "uk"
    ],
-   "url": "https://epicgames.com/careers/jobs/6138134004?gh_jid=6138134004",
+   "url": "https://epicgames.com/careers/jobs/5708589004?gh_jid=5708589004",
    "postedAt": "2026-08-07T12:12:54-04:00",
    "department": "Engineering Specialist",
    "kind": "internship",
@@ -29690,6 +29931,438 @@
    "cycle": null,
    "cycleSource": null,
    "excerpt": "A World-Changing Company Palantir builds the world’s leading software for data-driven decisions and operations. By bringing the right data to the people who need it, our platforms empower our partners to develop lifesaving drugs, forecast supply chain disruptions, locate missing children, and more. The Role The Privacy",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "wd-lombardodier-R0007604",
+   "company": "Lombard Odier IM",
+   "ats": "workday",
+   "title": "Internship - Project Manager (6-month contract)",
+   "location": "Luxembourg",
+   "regions": [
+    "europe"
+   ],
+   "url": "https://lombardodier.wd3.myworkdayjobs.com/Lombard_Odier_Careers/job/Luxembourg/Internship---Project-Manager--6-month-contract-_R0007604",
+   "postedAt": null,
+   "department": "",
+   "kind": "internship",
+   "year": null,
+   "yearSource": null,
+   "season": "summer",
+   "track": "other",
+   "industry": "finance",
+   "tags": [],
+   "cycle": null,
+   "cycleSource": null,
+   "excerpt": "",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "wd-lombardodier-R0007842",
+   "company": "Lombard Odier IM",
+   "ats": "workday",
+   "title": "AI Innovation Intern (Private Banking) - 6 months",
+   "location": "Madrid",
+   "regions": [
+    "europe"
+   ],
+   "url": "https://lombardodier.wd3.myworkdayjobs.com/Lombard_Odier_Careers/job/Madrid/AI-Innovation-Intern--Private-Banking----6-months_R0007842",
+   "postedAt": null,
+   "department": "",
+   "kind": "internship",
+   "year": null,
+   "yearSource": null,
+   "season": "summer",
+   "track": "ai-ml",
+   "industry": "finance",
+   "tags": [],
+   "cycle": null,
+   "cycleSource": null,
+   "excerpt": "",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "wd-lombardodier-R0007283",
+   "company": "Lombard Odier IM",
+   "ats": "workday",
+   "title": "Business Support Intern",
+   "location": "Luxembourg",
+   "regions": [
+    "europe"
+   ],
+   "url": "https://lombardodier.wd3.myworkdayjobs.com/Lombard_Odier_Careers/job/Luxembourg/Business-Support-Intern_R0007283",
+   "postedAt": null,
+   "department": "",
+   "kind": "internship",
+   "year": null,
+   "yearSource": null,
+   "season": "summer",
+   "track": "other",
+   "industry": "finance",
+   "tags": [],
+   "cycle": null,
+   "cycleSource": null,
+   "excerpt": "",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "wd-lombardodier-R0007399",
+   "company": "Lombard Odier IM",
+   "ats": "workday",
+   "title": "Intern Risk Management - 6-month Internship",
+   "location": "Luxembourg",
+   "regions": [
+    "europe"
+   ],
+   "url": "https://lombardodier.wd3.myworkdayjobs.com/Lombard_Odier_Careers/job/Luxembourg/Intern-Risk-Management---6-month-Internship_R0007399",
+   "postedAt": null,
+   "department": "",
+   "kind": "internship",
+   "year": null,
+   "yearSource": null,
+   "season": "summer",
+   "track": "banking",
+   "industry": "finance",
+   "tags": [],
+   "cycle": null,
+   "cycleSource": null,
+   "excerpt": "",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "wd-lombardodier-R0007258",
+   "company": "Lombard Odier IM",
+   "ats": "workday",
+   "title": "Internship - Enhancing Financial Knowledge Access with Generative AI",
+   "location": "Geneva",
+   "regions": [
+    "europe"
+   ],
+   "url": "https://lombardodier.wd3.myworkdayjobs.com/Lombard_Odier_Careers/job/Geneva/Internship---Enhancing-Financial-Knowledge-Access-with-Generative-AI_R0007258",
+   "postedAt": null,
+   "department": "",
+   "kind": "internship",
+   "year": null,
+   "yearSource": null,
+   "season": "summer",
+   "track": "ai-ml",
+   "industry": "finance",
+   "tags": [],
+   "cycle": null,
+   "cycleSource": null,
+   "excerpt": "",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "wd-lombardodier-R0007640",
+   "company": "Lombard Odier IM",
+   "ats": "workday",
+   "title": "Internship – AI Engineer - AI-Powered CRM – Data Extraction & KYC Support",
+   "location": "Geneva",
+   "regions": [
+    "europe"
+   ],
+   "url": "https://lombardodier.wd3.myworkdayjobs.com/Lombard_Odier_Careers/job/Geneva/Internship---AI-Engineer---AI-Powered-CRM---Data-Extraction---KYC-Support_R0007640",
+   "postedAt": null,
+   "department": "",
+   "kind": "internship",
+   "year": null,
+   "yearSource": null,
+   "season": "summer",
+   "track": "ai-ml",
+   "industry": "finance",
+   "tags": [],
+   "cycle": null,
+   "cycleSource": null,
+   "excerpt": "",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "wd-lombardodier-R0007633",
+   "company": "Lombard Odier IM",
+   "ats": "workday",
+   "title": "Internship – AI Software Engineer - AI-Powered Non-Regression Test Case Generation",
+   "location": "Geneva",
+   "regions": [
+    "europe"
+   ],
+   "url": "https://lombardodier.wd3.myworkdayjobs.com/Lombard_Odier_Careers/job/Geneva/Internship---AI-Software-Engineer---AI-Powered-Non-Regression-Test-Case-Generation_R0007633",
+   "postedAt": null,
+   "department": "",
+   "kind": "internship",
+   "year": null,
+   "yearSource": null,
+   "season": "summer",
+   "track": "ai-ml",
+   "industry": "finance",
+   "tags": [],
+   "cycle": null,
+   "cycleSource": null,
+   "excerpt": "",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "wd-lombardodier-R0007632",
+   "company": "Lombard Odier IM",
+   "ats": "workday",
+   "title": "Internship – AI Software Engineer - AI-Driven Batch-to-Service Migration for Securities Settlement",
+   "location": "Geneva",
+   "regions": [
+    "europe"
+   ],
+   "url": "https://lombardodier.wd3.myworkdayjobs.com/Lombard_Odier_Careers/job/Geneva/Internship---AI-Software-Engineer---AI-Driven-Batch-to-Service-Migration-for-Securities-Settlement_R0007632",
+   "postedAt": null,
+   "department": "",
+   "kind": "internship",
+   "year": null,
+   "yearSource": null,
+   "season": "summer",
+   "track": "ai-ml",
+   "industry": "finance",
+   "tags": [],
+   "cycle": null,
+   "cycleSource": null,
+   "excerpt": "",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "wd-lombardodier-R0007639",
+   "company": "Lombard Odier IM",
+   "ats": "workday",
+   "title": "Internship – AI Engineer - AI-Powered CRM, Engagement & Churn Analysis",
+   "location": "Geneva",
+   "regions": [
+    "europe"
+   ],
+   "url": "https://lombardodier.wd3.myworkdayjobs.com/Lombard_Odier_Careers/job/Geneva/Internship---AI-Engineer---AI-Powered-CRM--Engagement---Churn-Analysis_R0007639",
+   "postedAt": null,
+   "department": "",
+   "kind": "internship",
+   "year": null,
+   "yearSource": null,
+   "season": "summer",
+   "track": "ai-ml",
+   "industry": "finance",
+   "tags": [],
+   "cycle": null,
+   "cycleSource": null,
+   "excerpt": "",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "wd-lombardodier-R0007641",
+   "company": "Lombard Odier IM",
+   "ats": "workday",
+   "title": "Internship – AI Software Engineer - AI-Powered Relationship Intelligence for Private Banking",
+   "location": "Geneva",
+   "regions": [
+    "europe"
+   ],
+   "url": "https://lombardodier.wd3.myworkdayjobs.com/Lombard_Odier_Careers/job/Geneva/Internship---AI-Software-Engineer---AI-Powered-Relationship-Intelligence-for-Private-Banking_R0007641",
+   "postedAt": null,
+   "department": "",
+   "kind": "internship",
+   "year": null,
+   "yearSource": null,
+   "season": "summer",
+   "track": "ai-ml",
+   "industry": "finance",
+   "tags": [],
+   "cycle": null,
+   "cycleSource": null,
+   "excerpt": "",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "wd-lombardodier-R0007643",
+   "company": "Lombard Odier IM",
+   "ats": "workday",
+   "title": "Internship – Software Engineer - Competency Graph Administration Platform Modernization",
+   "location": "Geneva",
+   "regions": [
+    "europe"
+   ],
+   "url": "https://lombardodier.wd3.myworkdayjobs.com/Lombard_Odier_Careers/job/Geneva/Internship---Software-Engineer---Competency-Graph-Administration-Platform-Modernization_R0007643",
+   "postedAt": null,
+   "department": "",
+   "kind": "internship",
+   "year": null,
+   "yearSource": null,
+   "season": "summer",
+   "track": "engineering",
+   "industry": "finance",
+   "tags": [],
+   "cycle": null,
+   "cycleSource": null,
+   "excerpt": "",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "wd-lombardodier-R0007638",
+   "company": "Lombard Odier IM",
+   "ats": "workday",
+   "title": "Internship – Data Engineer - Accelerating Adoption of Microsoft Fabric",
+   "location": "Geneva",
+   "regions": [
+    "europe"
+   ],
+   "url": "https://lombardodier.wd3.myworkdayjobs.com/Lombard_Odier_Careers/job/Geneva/Internship---Data-Engineer---Accelerating-Adoption-of-Microsoft-Fabric_R0007638",
+   "postedAt": null,
+   "department": "",
+   "kind": "internship",
+   "year": null,
+   "yearSource": null,
+   "season": "summer",
+   "track": "engineering",
+   "industry": "finance",
+   "tags": [],
+   "cycle": null,
+   "cycleSource": null,
+   "excerpt": "",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "wd-lombardodier-R0007630",
+   "company": "Lombard Odier IM",
+   "ats": "workday",
+   "title": "Internship – Software engineer - Cash Management Tool Redevelopment",
+   "location": "Geneva",
+   "regions": [
+    "europe"
+   ],
+   "url": "https://lombardodier.wd3.myworkdayjobs.com/Lombard_Odier_Careers/job/Geneva/Internship---Software-engineer---Cash-Management-Tool-Redevelopment_R0007630",
+   "postedAt": null,
+   "department": "",
+   "kind": "internship",
+   "year": null,
+   "yearSource": null,
+   "season": "summer",
+   "track": "engineering",
+   "industry": "finance",
+   "tags": [],
+   "cycle": null,
+   "cycleSource": null,
+   "excerpt": "",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "wd-lombardodier-R0007629",
+   "company": "Lombard Odier IM",
+   "ats": "workday",
+   "title": "Internship – Machine Learning Engineer - Action Dashboard Ranking Engine",
+   "location": "Geneva",
+   "regions": [
+    "europe"
+   ],
+   "url": "https://lombardodier.wd3.myworkdayjobs.com/Lombard_Odier_Careers/job/Geneva/Internship---Machine-Learning-Engineer---Action-Dashboard-Ranking-Engine_R0007629",
+   "postedAt": null,
+   "department": "",
+   "kind": "internship",
+   "year": null,
+   "yearSource": null,
+   "season": "summer",
+   "track": "ai-ml",
+   "industry": "finance",
+   "tags": [],
+   "cycle": null,
+   "cycleSource": null,
+   "excerpt": "",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "wd-lombardodier-R0007631",
+   "company": "Lombard Odier IM",
+   "ats": "workday",
+   "title": "Internship – Software Engineer - Application Monitoring & Observability",
+   "location": "Geneva",
+   "regions": [
+    "europe"
+   ],
+   "url": "https://lombardodier.wd3.myworkdayjobs.com/Lombard_Odier_Careers/job/Geneva/Internship---Software-Engineer---Application-Monitoring---Observability_R0007631",
+   "postedAt": null,
+   "department": "",
+   "kind": "internship",
+   "year": null,
+   "yearSource": null,
+   "season": "summer",
+   "track": "engineering",
+   "industry": "finance",
+   "tags": [],
+   "cycle": null,
+   "cycleSource": null,
+   "excerpt": "",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "wd-lombardodier-R0007605",
+   "company": "Lombard Odier IM",
+   "ats": "workday",
+   "title": "Internship – Operations Support Specialist",
+   "location": "Luxembourg",
+   "regions": [
+    "europe"
+   ],
+   "url": "https://lombardodier.wd3.myworkdayjobs.com/Lombard_Odier_Careers/job/Luxembourg/Internship---Operations-Support-Specialist_R0007605",
+   "postedAt": null,
+   "department": "",
+   "kind": "internship",
+   "year": null,
+   "yearSource": null,
+   "season": "summer",
+   "track": "business",
+   "industry": "finance",
+   "tags": [],
+   "cycle": null,
+   "cycleSource": null,
+   "excerpt": "",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "wd-lombardodier-R0007645",
+   "company": "Lombard Odier IM",
+   "ats": "workday",
+   "title": "Internship - Workstation Architect",
+   "location": "Geneva",
+   "regions": [
+    "europe"
+   ],
+   "url": "https://lombardodier.wd3.myworkdayjobs.com/Lombard_Odier_Careers/job/Geneva/Internship---Workstation-Architect_R0007645",
+   "postedAt": null,
+   "department": "",
+   "kind": "internship",
+   "year": null,
+   "yearSource": null,
+   "season": "summer",
+   "track": "other",
+   "industry": "finance",
+   "tags": [],
+   "cycle": null,
+   "cycleSource": null,
+   "excerpt": "",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "wd-lombardodier-R0007619",
+   "company": "Lombard Odier IM",
+   "ats": "workday",
+   "title": "Internship – Platform Engineer - Secure Cloud-Native Platforms for Financial Services",
+   "location": "Geneva",
+   "regions": [
+    "europe"
+   ],
+   "url": "https://lombardodier.wd3.myworkdayjobs.com/Lombard_Odier_Careers/job/Geneva/Internship---Platform-Engineer---Secure-Cloud-Native-Platforms-for-Financial-Services_R0007619",
+   "postedAt": null,
+   "department": "",
+   "kind": "internship",
+   "year": null,
+   "yearSource": null,
+   "season": "summer",
+   "track": "engineering",
+   "industry": "finance",
+   "tags": [],
+   "cycle": null,
+   "cycleSource": null,
+   "excerpt": "",
    "hasDeadlineHint": false
   }
  ]
