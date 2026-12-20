@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T21:07:32.989Z",
+ "generatedAt": "2026-12-20T04:38:21.153Z",
  "target": {
   "year": 2027,
   "season": "summer",
@@ -7,28 +7,28 @@
   "windowEnd": "2027-07-31"
  },
  "counts": {
-  "total": 893,
+  "total": 904,
   "byYear": {
-   "2026": 16,
-   "2027": 404,
-   "2028": 31,
-   "non precisee": 442
+   "2026": 15,
+   "2027": 427,
+   "2028": 32,
+   "non precisee": 430
   },
   "byCycle": {
-   "2026": 16,
-   "2027": 693,
-   "2028": 31,
-   "non precisee": 153
+   "2026": 15,
+   "2027": 703,
+   "2028": 32,
+   "non precisee": 154
   },
   "byIndustry": {
-   "tech": 561,
-   "finance": 279,
-   "consulting": 53
+   "tech": 598,
+   "finance": 278,
+   "consulting": 28
   },
   "byKind": {
-   "graduate": 207,
-   "internship": 648,
-   "early-career": 38
+   "graduate": 191,
+   "internship": 679,
+   "early-career": 34
   }
  },
  "sources": [
@@ -54,17 +54,17 @@
    "ok": true
   },
   {
+   "company": "Waymo",
+   "token": "waymo",
+   "ats": "greenhouse",
+   "found": 41,
+   "ok": true
+  },
+  {
    "company": "Stripe",
    "token": "stripe",
    "ats": "greenhouse",
    "found": 31,
-   "ok": true
-  },
-  {
-   "company": "Third Bridge",
-   "token": "thirdbridge",
-   "ats": "greenhouse",
-   "found": 25,
    "ok": true
   },
   {
@@ -152,16 +152,16 @@
    "ok": true
   },
   {
-   "company": "Riot Games",
-   "token": "riotgames",
-   "ats": "greenhouse",
+   "company": "Match Group",
+   "token": "matchgroup",
+   "ats": "lever",
    "found": 14,
    "ok": true
   },
   {
-   "company": "Match Group",
-   "token": "matchgroup",
-   "ats": "lever",
+   "company": "Riot Games",
+   "token": "riotgames",
+   "ats": "greenhouse",
    "found": 14,
    "ok": true
   },
@@ -188,6 +188,13 @@
   {
    "company": "Jump Trading",
    "token": "jumptrading",
+   "ats": "greenhouse",
+   "found": 12,
+   "ok": true
+  },
+  {
+   "company": "Verkada",
+   "token": "verkada",
    "ats": "greenhouse",
    "found": 12,
    "ok": true
@@ -242,13 +249,6 @@
    "ok": true
   },
   {
-   "company": "Affirm",
-   "token": "affirm",
-   "ats": "greenhouse",
-   "found": 9,
-   "ok": true
-  },
-  {
    "company": "Keyrock",
    "token": "keyrock",
    "ats": "ashby",
@@ -265,13 +265,6 @@
   {
    "company": "AlixPartners",
    "token": "alixpartners",
-   "ats": "greenhouse",
-   "found": 8,
-   "ok": true
-  },
-  {
-   "company": "Airbnb",
-   "token": "airbnb",
    "ats": "greenhouse",
    "found": 8,
    "ok": true
@@ -520,13 +513,6 @@
    "ok": true
   },
   {
-   "company": "Asana",
-   "token": "asana",
-   "ats": "greenhouse",
-   "found": 3,
-   "ok": true
-  },
-  {
    "company": "Flexport",
    "token": "flexport",
    "ats": "greenhouse",
@@ -582,15 +568,15 @@
    "ok": true
   },
   {
-   "company": "Block",
-   "token": "block",
+   "company": "Brex",
+   "token": "brex",
    "ats": "greenhouse",
    "found": 2,
    "ok": true
   },
   {
-   "company": "Brex",
-   "token": "brex",
+   "company": "Block",
+   "token": "block",
    "ats": "greenhouse",
    "found": 2,
    "ok": true
@@ -640,6 +626,20 @@
   {
    "company": "Symphony",
    "token": "symphony",
+   "ats": "greenhouse",
+   "found": 2,
+   "ok": true
+  },
+  {
+   "company": "Twitch",
+   "token": "twitch",
+   "ats": "greenhouse",
+   "found": 2,
+   "ok": true
+  },
+  {
+   "company": "Xantium",
+   "token": "xantium",
    "ats": "greenhouse",
    "found": 2,
    "ok": true
@@ -771,21 +771,15 @@
    "ok": true
   },
   {
-   "company": "Nationwide",
-   "ats": "workday",
-   "found": 1,
-   "ok": true
-  },
-  {
-   "company": "ATLAS SP Partners",
-   "token": "atlassp",
-   "ats": "greenhouse",
-   "found": 1,
-   "ok": true
-  },
-  {
    "company": "BlaBlaCar",
    "token": "blablacar",
+   "ats": "lever",
+   "found": 1,
+   "ok": true
+  },
+  {
+   "company": "D.A. Davidson",
+   "token": "dadavidson",
    "ats": "lever",
    "found": 1,
    "ok": true
@@ -794,13 +788,6 @@
    "company": "Dataiku",
    "token": "dataiku",
    "ats": "greenhouse",
-   "found": 1,
-   "ok": true
-  },
-  {
-   "company": "D.A. Davidson",
-   "token": "dadavidson",
-   "ats": "lever",
    "found": 1,
    "ok": true
   },
@@ -889,15 +876,22 @@
    "ok": true
   },
   {
-   "company": "3Red Partners",
-   "token": "3redpartners",
+   "company": "UVIMCO",
+   "token": "uvimco",
    "ats": "greenhouse",
-   "found": 0,
+   "found": 1,
    "ok": true
   },
   {
    "company": "AgWest Farm Credit",
    "token": "agwestfarmcredit",
+   "ats": "greenhouse",
+   "found": 0,
+   "ok": true
+  },
+  {
+   "company": "3Red Partners",
+   "token": "3redpartners",
    "ats": "greenhouse",
    "found": 0,
    "ok": true
@@ -931,25 +925,18 @@
    "error": "HTTP 429"
   },
   {
-   "company": "Bastion Trading",
-   "token": "bastion",
-   "ats": "ashby",
-   "found": 0,
-   "ok": true
-  },
-  {
-   "company": "Bank of America",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
    "company": "Arrowstreet Capital",
    "ats": "workday",
    "found": 0,
    "ok": false,
    "error": "HTTP 429"
+  },
+  {
+   "company": "Bastion Trading",
+   "token": "bastion",
+   "ats": "ashby",
+   "found": 0,
+   "ok": true
   },
   {
    "company": "Betterment",
@@ -966,11 +953,18 @@
    "ok": true
   },
   {
-   "company": "Barings",
+   "company": "Bank of America",
    "ats": "workday",
    "found": 0,
    "ok": false,
    "error": "HTTP 429"
+  },
+  {
+   "company": "Belvedere Trading",
+   "token": "belvederetrading",
+   "ats": "lever",
+   "found": 0,
+   "ok": true
   },
   {
    "company": "Blockchain com",
@@ -980,7 +974,7 @@
    "ok": true
   },
   {
-   "company": "abrdn",
+   "company": "Barings",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -1001,13 +995,6 @@
    "ok": true
   },
   {
-   "company": "Alantra",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
    "company": "Ardian",
    "ats": "workday",
    "found": 0,
@@ -1015,7 +1002,14 @@
    "error": "HTTP 429"
   },
   {
-   "company": "Barclays",
+   "company": "abrdn",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
+   "company": "Alantra",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -1029,14 +1023,14 @@
    "ok": true
   },
   {
-   "company": "BlackRock",
+   "company": "Barclays",
    "ats": "workday",
    "found": 0,
    "ok": false,
    "error": "HTTP 429"
   },
   {
-   "company": "Blackstone",
+   "company": "BlackRock",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -1050,16 +1044,16 @@
    "ok": true
   },
   {
+   "company": "Blackstone",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
    "company": "Compound Equity Group",
    "token": "compound",
    "ats": "ashby",
-   "found": 0,
-   "ok": true
-  },
-  {
-   "company": "Belvedere Trading",
-   "token": "belvederetrading",
-   "ats": "lever",
    "found": 0,
    "ok": true
   },
@@ -1078,11 +1072,11 @@
    "ok": true
   },
   {
-   "company": "Crypto com",
-   "token": "crypto",
-   "ats": "lever",
+   "company": "Cambridge Associates",
+   "ats": "workday",
    "found": 0,
-   "ok": true
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
    "company": "FalconX",
@@ -1113,11 +1107,18 @@
    "ok": true
   },
   {
-   "company": "Cambridge Associates",
-   "ats": "workday",
+   "company": "Crypto com",
+   "token": "crypto",
+   "ats": "lever",
    "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
+   "ok": true
+  },
+  {
+   "company": "Genesis Quant Capital",
+   "token": "genesis",
+   "ats": "lever",
+   "found": 0,
+   "ok": true
   },
   {
    "company": "Insight Investment",
@@ -1125,13 +1126,6 @@
    "ats": "greenhouse",
    "found": 0,
    "ok": true
-  },
-  {
-   "company": "CIBC",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
   },
   {
    "company": "Jane Street",
@@ -1162,6 +1156,20 @@
    "ok": true
   },
   {
+   "company": "CIBC",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
+   "company": "Invesco",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
    "company": "Fifth Third Bank",
    "ats": "workday",
    "found": 0,
@@ -1169,11 +1177,11 @@
    "error": "HTTP 429"
   },
   {
-   "company": "Genesis Quant Capital",
-   "token": "genesis",
-   "ats": "lever",
+   "company": "KeyBank",
+   "ats": "workday",
    "found": 0,
-   "ok": true
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
    "company": "Houlihan Lokey",
@@ -1204,13 +1212,6 @@
    "ok": true
   },
   {
-   "company": "Deutsche Bank",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
    "company": "National Bank of Canada",
    "token": "national",
    "ats": "greenhouse",
@@ -1218,14 +1219,7 @@
    "ok": true
   },
   {
-   "company": "Invesco",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
-   "company": "KeyBank",
+   "company": "Deutsche Bank",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -1267,7 +1261,7 @@
    "ok": true
   },
   {
-   "company": "Mastercard",
+   "company": "Lloyds Banking Group",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -1281,7 +1275,7 @@
    "ok": true
   },
   {
-   "company": "Northwestern Mutual",
+   "company": "Mastercard",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -1309,18 +1303,18 @@
    "ok": true
   },
   {
+   "company": "Nationwide",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
    "company": "Ripple",
    "token": "ripple",
    "ats": "greenhouse",
    "found": 0,
    "ok": true
-  },
-  {
-   "company": "PJT Partners",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
   },
   {
    "company": "Rothschild & Co",
@@ -1331,14 +1325,14 @@
    "error": "HTTP 403"
   },
   {
-   "company": "Lombard Odier IM",
+   "company": "PJT Partners",
    "ats": "workday",
    "found": 0,
    "ok": false,
    "error": "HTTP 429"
   },
   {
-   "company": "Lloyds Banking Group",
+   "company": "Lombard Odier IM",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -1352,11 +1346,25 @@
    "ok": true
   },
   {
+   "company": "Northwestern Mutual",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
    "company": "LSEG",
    "ats": "workday",
    "found": 0,
    "ok": false,
    "error": "HTTP 429"
+  },
+  {
+   "company": "Trade Republic",
+   "token": "traderepublic",
+   "ats": "greenhouse",
+   "found": 0,
+   "ok": true
   },
   {
    "company": "PSG Equity",
@@ -1373,37 +1381,9 @@
    "error": "HTTP 429"
   },
   {
-   "company": "Trade Republic",
-   "token": "traderepublic",
-   "ats": "greenhouse",
-   "found": 0,
-   "ok": true
-  },
-  {
-   "company": "Robeco",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
    "company": "Unit",
    "token": "unit",
    "ats": "ashby",
-   "found": 0,
-   "ok": true
-  },
-  {
-   "company": "Valkyrie Trading",
-   "token": "valkyrietrading",
-   "ats": "lever",
-   "found": 0,
-   "ok": true
-  },
-  {
-   "company": "Vatic Labs",
-   "token": "vaticlabs",
-   "ats": "greenhouse",
    "found": 0,
    "ok": true
   },
@@ -1415,11 +1395,18 @@
    "error": "HTTP 429"
   },
   {
-   "company": "SouthState Bank",
-   "ats": "workday",
+   "company": "Vatic Labs",
+   "token": "vaticlabs",
+   "ats": "greenhouse",
    "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
+   "ok": true
+  },
+  {
+   "company": "Valkyrie Trading",
+   "token": "valkyrietrading",
+   "ats": "lever",
+   "found": 0,
+   "ok": true
   },
   {
    "company": "Waterfall Asset Management",
@@ -1427,6 +1414,13 @@
    "ats": "lever",
    "found": 0,
    "ok": true
+  },
+  {
+   "company": "SouthState Bank",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
    "company": "Wealthfront",
@@ -1443,14 +1437,14 @@
    "ok": true
   },
   {
-   "company": "U.S. Bank",
+   "company": "Robeco",
    "ats": "workday",
    "found": 0,
    "ok": false,
    "error": "HTTP 429"
   },
   {
-   "company": "Triton Partners",
+   "company": "U.S. Bank",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -1464,7 +1458,7 @@
    "error": "HTTP 429"
   },
   {
-   "company": "Baker Tilly",
+   "company": "Triton Partners",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -1510,13 +1504,6 @@
    "error": "HTTP 429"
   },
   {
-   "company": "Oliver Wyman",
-   "token": "oliverwyman",
-   "ats": "lever",
-   "found": 0,
-   "ok": true
-  },
-  {
    "company": "Cornerstone Research",
    "token": "cornerstone",
    "ats": "greenhouse",
@@ -1533,7 +1520,21 @@
    "error": "HTTP 429"
   },
   {
-   "company": "Guidehouse",
+   "company": "Oliver Wyman",
+   "token": "oliverwyman",
+   "ats": "lever",
+   "found": 0,
+   "ok": true
+  },
+  {
+   "company": "Point B",
+   "token": "pointb",
+   "ats": "lever",
+   "found": 0,
+   "ok": true
+  },
+  {
+   "company": "Gartner",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -1556,6 +1557,13 @@
    "error": "HTTP 429"
   },
   {
+   "company": "Baker Tilly",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
    "company": "Putnam Associates",
    "token": "putnamassociatesllc",
    "ats": "greenhouse",
@@ -1572,13 +1580,6 @@
    "error": "HTTP 429"
   },
   {
-   "company": "Stout",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
    "company": "Abridge",
    "token": "abridge",
    "ats": "ashby",
@@ -1586,7 +1587,7 @@
    "ok": true
   },
   {
-   "company": "Gartner",
+   "company": "Stout",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -1609,32 +1610,35 @@
    "error": "HTTP 429"
   },
   {
+   "company": "Agicap",
+   "token": "agicap",
+   "ats": "lever",
+   "found": 0,
+   "ok": true
+  },
+  {
+   "company": "Third Bridge",
+   "token": "thirdbridge",
+   "ats": "greenhouse",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
    "company": "Thoughtworks",
    "token": "thoughtworks",
    "ats": "greenhouse",
    "found": 0,
-   "ok": true
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
-   "company": "Airtable",
-   "token": "airtable",
+   "company": "Adams Street Partners",
+   "token": "adamsstreetpartners",
    "ats": "greenhouse",
    "found": 0,
-   "ok": true
-  },
-  {
-   "company": "Algolia",
-   "token": "algolia",
-   "ats": "greenhouse",
-   "found": 0,
-   "ok": true
-  },
-  {
-   "company": "Alpha FMC",
-   "token": "alphafmc",
-   "ats": "greenhouse",
-   "found": 0,
-   "ok": true
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
    "company": "Ankorstore",
@@ -1644,18 +1648,27 @@
    "ok": true
   },
   {
-   "company": "Anthropic",
-   "token": "anthropic",
+   "company": "Adyen",
+   "token": "adyen",
    "ats": "greenhouse",
    "found": 0,
-   "ok": true
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
-   "company": "AQ Technology Partners",
-   "token": "aqtechnologypartners",
+   "company": "Affirm",
+   "token": "affirm",
    "ats": "greenhouse",
    "found": 0,
-   "ok": true
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
+   "company": "Guidehouse",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
    "company": "Ardea Partners",
@@ -1665,35 +1678,101 @@
    "ok": true
   },
   {
+   "company": "Airbnb",
+   "token": "airbnb",
+   "ats": "greenhouse",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
+   "company": "Airtable",
+   "token": "airtable",
+   "ats": "greenhouse",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
+   "company": "Algolia",
+   "token": "algolia",
+   "ats": "greenhouse",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
+   "company": "Alpha FMC",
+   "token": "alphafmc",
+   "ats": "greenhouse",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
+   "company": "Anthropic",
+   "token": "anthropic",
+   "ats": "greenhouse",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
+   "company": "Ankura",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
+   "company": "AQ Technology Partners",
+   "token": "aqtechnologypartners",
+   "ats": "greenhouse",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
+   "company": "Asana",
+   "token": "asana",
+   "ats": "greenhouse",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
    "company": "ATKG",
    "token": "atkgcareers",
    "ats": "greenhouse",
    "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
+   "company": "Baseten",
+   "token": "baseten",
+   "ats": "ashby",
+   "found": 0,
    "ok": true
+  },
+  {
+   "company": "ATLAS SP Partners",
+   "token": "atlassp",
+   "ats": "greenhouse",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
    "company": "Audax Group",
    "token": "audaxgroup",
    "ats": "greenhouse",
    "found": 0,
-   "ok": true
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
-   "company": "Adams Street Partners",
-   "token": "adamsstreetpartners",
-   "ats": "greenhouse",
-   "found": 0,
-   "ok": true
-  },
-  {
-   "company": "Adyen",
-   "token": "adyen",
-   "ats": "greenhouse",
-   "found": 0,
-   "ok": true
-  },
-  {
-   "company": "Ankura",
+   "company": "Baker Hughes",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -1704,21 +1783,15 @@
    "token": "baringa",
    "ats": "greenhouse",
    "found": 0,
-   "ok": true
-  },
-  {
-   "company": "Baseten",
-   "token": "baseten",
-   "ats": "ashby",
-   "found": 0,
-   "ok": true
-  },
-  {
-   "company": "Autodesk",
-   "ats": "workday",
-   "found": 0,
    "ok": false,
    "error": "HTTP 429"
+  },
+  {
+   "company": "Box",
+   "token": "boxinc",
+   "ats": "greenhouse",
+   "found": 0,
+   "ok": true
   },
   {
    "company": "Bessemer Venture Partners",
@@ -1728,9 +1801,9 @@
    "ok": true
   },
   {
-   "company": "Box",
-   "token": "boxinc",
-   "ats": "greenhouse",
+   "company": "Browserbase",
+   "token": "browserbase",
+   "ats": "ashby",
    "found": 0,
    "ok": true
   },
@@ -1749,32 +1822,11 @@
    "error": "HTTP 429"
   },
   {
-   "company": "Browserbase",
-   "token": "browserbase",
-   "ats": "ashby",
-   "found": 0,
-   "ok": true
-  },
-  {
-   "company": "Baker Hughes",
+   "company": "BBVA",
    "ats": "workday",
    "found": 0,
    "ok": false,
    "error": "HTTP 429"
-  },
-  {
-   "company": "Point B",
-   "token": "pointb",
-   "ats": "lever",
-   "found": 0,
-   "ok": true
-  },
-  {
-   "company": "Agicap",
-   "token": "agicap",
-   "ats": "lever",
-   "found": 0,
-   "ok": true
   },
   {
    "company": "Chime",
@@ -1784,7 +1836,7 @@
    "ok": true
   },
   {
-   "company": "Brown Gibbons Lang & Company",
+   "company": "Autodesk",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -1798,13 +1850,6 @@
    "ok": true
   },
   {
-   "company": "Cadence",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
    "company": "Cohere",
    "token": "cohere",
    "ats": "ashby",
@@ -1812,16 +1857,16 @@
    "ok": true
   },
   {
-   "company": "Brown Edwards",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
    "company": "Confluent",
    "token": "confluent",
    "ats": "ashby",
+   "found": 0,
+   "ok": true
+  },
+  {
+   "company": "Contentsquare",
+   "token": "contentsquare",
+   "ats": "lever",
    "found": 0,
    "ok": true
   },
@@ -1840,6 +1885,13 @@
    "ok": true
   },
   {
+   "company": "Brown Edwards",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
    "company": "Cursor (Anysphere)",
    "token": "cursor",
    "ats": "ashby",
@@ -1847,22 +1899,29 @@
    "ok": true
   },
   {
-   "company": "Contentsquare",
-   "token": "contentsquare",
-   "ats": "lever",
+   "company": "Brown Gibbons Lang & Company",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
+   "company": "Cadence",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
+   "company": "Deliveroo",
+   "token": "deliveroo",
+   "ats": "ashby",
    "found": 0,
    "ok": true
   },
   {
    "company": "Decagon",
    "token": "decagon",
-   "ats": "ashby",
-   "found": 0,
-   "ok": true
-  },
-  {
-   "company": "Deliveroo",
-   "token": "deliveroo",
    "ats": "ashby",
    "found": 0,
    "ok": true
@@ -1882,23 +1941,9 @@
    "ok": true
   },
   {
-   "company": "Dojo",
-   "token": "dojo",
-   "ats": "greenhouse",
-   "found": 0,
-   "ok": true
-  },
-  {
    "company": "Drata",
    "token": "drata",
    "ats": "ashby",
-   "found": 0,
-   "ok": true
-  },
-  {
-   "company": "Ducera Partners",
-   "token": "ducerapartners",
-   "ats": "greenhouse",
    "found": 0,
    "ok": true
   },
@@ -1908,6 +1953,20 @@
    "found": 0,
    "ok": false,
    "error": "HTTP 429"
+  },
+  {
+   "company": "Dojo",
+   "token": "dojo",
+   "ats": "greenhouse",
+   "found": 0,
+   "ok": true
+  },
+  {
+   "company": "Ducera Partners",
+   "token": "ducerapartners",
+   "ats": "greenhouse",
+   "found": 0,
+   "ok": true
   },
   {
    "company": "Elastic",
@@ -1931,13 +1990,6 @@
    "ok": true
   },
   {
-   "company": "BBVA",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
    "company": "Fastly",
    "token": "fastly",
    "ats": "greenhouse",
@@ -1950,13 +2002,6 @@
    "ats": "ashby",
    "found": 0,
    "ok": true
-  },
-  {
-   "company": "Ciena",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
   },
   {
    "company": "GCM Grosvenor",
@@ -2001,14 +2046,21 @@
    "ok": true
   },
   {
-   "company": "Crowdstrike",
+   "company": "Centrica",
    "ats": "workday",
    "found": 0,
    "ok": false,
    "error": "HTTP 429"
   },
   {
-   "company": "Centrica",
+   "company": "Ciena",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
+   "company": "Crowdstrike",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -2029,14 +2081,14 @@
    "ok": true
   },
   {
-   "company": "Dow Jones",
+   "company": "Colliers",
    "ats": "workday",
    "found": 0,
    "ok": false,
    "error": "HTTP 429"
   },
   {
-   "company": "Colliers",
+   "company": "Dow Jones",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -2078,6 +2130,13 @@
    "ok": true
   },
   {
+   "company": "Frontier Economics",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
    "company": "Global Infrastructure Advisors",
    "ats": "workday",
    "found": 0,
@@ -2107,13 +2166,6 @@
   },
   {
    "company": "Greystar",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
-   "company": "Frontier Economics",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -2155,14 +2207,14 @@
    "ok": true
   },
   {
-   "company": "Grosvenor",
+   "company": "HarbourVest",
    "ats": "workday",
    "found": 0,
    "ok": false,
    "error": "HTTP 429"
   },
   {
-   "company": "HarbourVest",
+   "company": "Grosvenor",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -2197,6 +2249,13 @@
    "ok": true
   },
   {
+   "company": "Gunvor",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
    "company": "Marqeta",
    "token": "marqeta",
    "ats": "greenhouse",
@@ -2211,16 +2270,16 @@
    "ok": true
   },
   {
-   "company": "Gunvor",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
    "company": "Maxwell Locke & Ritter",
    "token": "maxwell",
    "ats": "greenhouse",
+   "found": 0,
+   "ok": true
+  },
+  {
+   "company": "Miro",
+   "token": "miro",
+   "ats": "ashby",
    "found": 0,
    "ok": true
   },
@@ -2232,14 +2291,14 @@
    "error": "HTTP 429"
   },
   {
-   "company": "Miro",
-   "token": "miro",
-   "ats": "ashby",
+   "company": "Julius Baer",
+   "ats": "workday",
    "found": 0,
-   "ok": true
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
-   "company": "Leerink Partners",
+   "company": "Just",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -2253,7 +2312,7 @@
    "ok": true
   },
   {
-   "company": "Just",
+   "company": "Knight Frank",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -2267,13 +2326,6 @@
    "ok": true
   },
   {
-   "company": "Knight Frank",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
    "company": "National Gas",
    "token": "national",
    "ats": "greenhouse",
@@ -2281,18 +2333,18 @@
    "ok": true
   },
   {
-   "company": "Liberty Global",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
    "company": "Netcraft",
    "token": "netcraft",
    "ats": "greenhouse",
    "found": 0,
    "ok": true
+  },
+  {
+   "company": "Leerink Partners",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
    "company": "Netlify",
@@ -2314,13 +2366,6 @@
    "ats": "lever",
    "found": 0,
    "ok": true
-  },
-  {
-   "company": "Mizuho",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
   },
   {
    "company": "Nuro",
@@ -2351,14 +2396,14 @@
    "ok": true
   },
   {
-   "company": "NASDAQ",
+   "company": "Liberty Global",
    "ats": "workday",
    "found": 0,
    "ok": false,
    "error": "HTTP 429"
   },
   {
-   "company": "NCR Atleos",
+   "company": "Mizuho",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -2428,6 +2473,13 @@
    "ok": true
   },
   {
+   "company": "Motorola Solutions",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
    "company": "Reddit",
    "token": "reddit",
    "ats": "greenhouse",
@@ -2449,11 +2501,32 @@
    "ok": true
   },
   {
+   "company": "NASDAQ",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
    "company": "Replit",
    "token": "replit",
    "ats": "ashby",
    "found": 0,
    "ok": true
+  },
+  {
+   "company": "NCR Atleos",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
+   "company": "Nordic Semiconductor",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
    "company": "Runna",
@@ -2468,27 +2541,6 @@
    "ats": "ashby",
    "found": 0,
    "ok": true
-  },
-  {
-   "company": "Motorola Solutions",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
-   "company": "Oxford Nanopore Technologies",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
-   "company": "Oxford Properties Group",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
   },
   {
    "company": "Sardine",
@@ -2540,7 +2592,7 @@
    "ok": true
   },
   {
-   "company": "Julius Baer",
+   "company": "Oxford Nanopore Technologies",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -2557,12 +2609,6 @@
    "company": "Spotify",
    "token": "spotify",
    "ats": "lever",
-   "found": 0,
-   "ok": true
-  },
-  {
-   "company": "Qualcomm",
-   "ats": "workday",
    "found": 0,
    "ok": true
   },
@@ -2588,11 +2634,11 @@
    "ok": true
   },
   {
-   "company": "Swile",
-   "token": "swile",
-   "ats": "lever",
+   "company": "Oxford Properties Group",
+   "ats": "workday",
    "found": 0,
-   "ok": true
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
    "company": "Synthesia",
@@ -2602,6 +2648,13 @@
    "ok": true
   },
   {
+   "company": "Ryan",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
    "company": "Tailscale",
    "token": "tailscale",
    "ats": "greenhouse",
@@ -2609,7 +2662,7 @@
    "ok": true
   },
   {
-   "company": "Ryan",
+   "company": "Ryan Specialty",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -2630,15 +2683,16 @@
    "ok": true
   },
   {
-   "company": "Ryan Specialty",
-   "ats": "workday",
+   "company": "Together AI",
+   "token": "togetherai",
+   "ats": "greenhouse",
    "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
+   "ok": true
   },
   {
-   "company": "Nordic Semiconductor",
-   "ats": "workday",
+   "company": "Swile",
+   "token": "swile",
+   "ats": "lever",
    "found": 0,
    "ok": true
   },
@@ -2657,14 +2711,14 @@
    "ok": true
   },
   {
-   "company": "Standard Chartered",
-   "ats": "workday",
+   "company": "Twilio",
+   "token": "twilio",
+   "ats": "greenhouse",
    "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
+   "ok": true
   },
   {
-   "company": "Santander",
+   "company": "Standard Chartered",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -2678,9 +2732,9 @@
    "error": "HTTP 429"
   },
   {
-   "company": "UiPath",
-   "token": "uipath",
-   "ats": "ashby",
+   "company": "Udemy",
+   "token": "udemy",
+   "ats": "greenhouse",
    "found": 0,
    "ok": true
   },
@@ -2692,26 +2746,17 @@
    "ok": true
   },
   {
-   "company": "Together AI",
-   "token": "togetherai",
-   "ats": "greenhouse",
+   "company": "UiPath",
+   "token": "uipath",
+   "ats": "ashby",
    "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
+   "ok": true
   },
   {
-   "company": "T. Rowe Price",
+   "company": "Qualcomm",
    "ats": "workday",
    "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
-   "company": "Tencent",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
+   "ok": true
   },
   {
    "company": "Vanta",
@@ -2721,19 +2766,11 @@
    "ok": true
   },
   {
-   "company": "Twilio",
-   "token": "twilio",
+   "company": "Vercel",
+   "token": "vercel",
    "ats": "greenhouse",
    "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
-   "company": "Tokio Marine Kiln",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
+   "ok": true
   },
   {
    "company": "Weaviate",
@@ -2743,20 +2780,18 @@
    "ok": true
   },
   {
-   "company": "Twitch",
-   "token": "twitch",
+   "company": "Wise",
+   "token": "wise",
    "ats": "greenhouse",
    "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
+   "ok": true
   },
   {
-   "company": "Udemy",
-   "token": "udemy",
+   "company": "Wiz",
+   "token": "wizinc",
    "ats": "greenhouse",
    "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
+   "ok": true
   },
   {
    "company": "Writer",
@@ -2766,39 +2801,8 @@
    "ok": true
   },
   {
-   "company": "UVIMCO",
-   "token": "uvimco",
-   "ats": "greenhouse",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
-   "company": "UserTesting",
+   "company": "Santander",
    "ats": "workday",
-   "found": 0,
-   "ok": true
-  },
-  {
-   "company": "Vercel",
-   "token": "vercel",
-   "ats": "greenhouse",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
-   "company": "Verkada",
-   "token": "verkada",
-   "ats": "greenhouse",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
-   "company": "Waymo",
-   "token": "waymo",
-   "ats": "greenhouse",
    "found": 0,
    "ok": false,
    "error": "HTTP 429"
@@ -2811,6 +2815,13 @@
    "ok": true
   },
   {
+   "company": "T. Rowe Price",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
    "company": "Zopa",
    "token": "zopa",
    "ats": "lever",
@@ -2818,25 +2829,21 @@
    "ok": true
   },
   {
-   "company": "Wise",
-   "token": "wise",
-   "ats": "greenhouse",
+   "company": "Tencent",
+   "ats": "workday",
    "found": 0,
    "ok": false,
    "error": "HTTP 429"
   },
   {
-   "company": "Wiz",
-   "token": "wizinc",
-   "ats": "greenhouse",
+   "company": "UserTesting",
+   "ats": "workday",
    "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
+   "ok": true
   },
   {
-   "company": "Xantium",
-   "token": "xantium",
-   "ats": "greenhouse",
+   "company": "Tokio Marine Kiln",
+   "ats": "workday",
    "found": 0,
    "ok": false,
    "error": "HTTP 429"
@@ -2875,6 +2882,56 @@
    "cycle": 2027,
    "cycleSource": "posting-date",
    "excerpt": "A World-Changing Company At Palantir, we’re passionate about building software that solves problems. We partner with the most important institutions in the world to transform how they use data and technology. Our software has been used to stop terrorist attacks, discover new medicines, gain an edge in global financial ",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-xantium-4371217009",
+   "company": "Xantium",
+   "ats": "greenhouse",
+   "title": "Quantitative Researcher Intern",
+   "location": "London, England",
+   "regions": [
+    "uk"
+   ],
+   "url": "https://job-boards.greenhouse.io/xantium/jobs/4371217009",
+   "postedAt": "2026-12-18T13:42:15-05:00",
+   "department": "",
+   "kind": "internship",
+   "year": null,
+   "yearSource": null,
+   "season": "summer",
+   "track": "quant",
+   "industry": "tech",
+   "tags": [],
+   "cycle": 2027,
+   "cycleSource": "posting-date",
+   "excerpt": "",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-verkada-5326620007",
+   "company": "Verkada",
+   "ats": "greenhouse",
+   "title": "Product Design Mechanical Engineer (Summer Co-op)",
+   "location": "San Mateo, CA United States",
+   "regions": [
+    "us"
+   ],
+   "url": "https://job-boards.greenhouse.io/verkada/jobs/5326620007",
+   "postedAt": "2026-12-18T12:34:01-05:00",
+   "department": "Hardware Engineering",
+   "kind": "internship",
+   "year": null,
+   "yearSource": null,
+   "season": "summer",
+   "track": "engineering",
+   "industry": "tech",
+   "tags": [
+    "hardware"
+   ],
+   "cycle": 2027,
+   "cycleSource": "posting-date",
+   "excerpt": "<div class= content-intro ><h3><strong>Who We Are</strong></h3> <p>Verkada is transforming how organizations protect their people and places with an integrated, privacy-sensitive AI-powered platform that includes solutions for video security, access control, air quality sensors, alarms, intercoms, and visitor managemen",
    "hasDeadlineHint": false
   },
   {
@@ -3110,32 +3167,6 @@
    "cycle": 2027,
    "cycleSource": "title",
    "excerpt": "161 Bay Street (93021), Canada, Toronto,Toronto, Ontario, Intern, Full Stack Software Engineer - Team Integrated Storefront - Summer 2027 MUST INCLUDE YOUR RESUME AND UNOFFICIAL TRANSCRIPT IN ONE PDF DOCUMENT IN THE ATTACHMENT SECTION UNDER RESUME/CV WHEN YOU CREATE YOUR PROFILE TO APPLY. About Capital One Canada For 3",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-thirdbridge-5071819101",
-   "company": "Third Bridge",
-   "ats": "greenhouse",
-   "title": "Associate Intern, Korean Speaker_Hong Kong",
-   "location": "Hong Kong",
-   "regions": [
-    "apac"
-   ],
-   "url": "https://job-boards.eu.greenhouse.io/thirdbridge/jobs/5071819101?gh_jid=5071819101",
-   "postedAt": "2026-12-17T23:06:32-05:00",
-   "department": "Client Services Asia",
-   "kind": "internship",
-   "year": null,
-   "yearSource": null,
-   "season": "summer",
-   "track": "ai-ml",
-   "industry": "consulting",
-   "tags": [
-    "research"
-   ],
-   "cycle": 2027,
-   "cycleSource": "posting-date",
-   "excerpt": "<div class= content-intro ><p><strong>Third Bridge </strong>is a leading global provider of expert insights, <strong>delivering the human intelligence top investment funds and Fortune 500s need to make high-stakes decisions</strong> with conviction.</p> <p>Founded in 2007 and powered by 1,500+ people worldwide, we <str",
    "hasDeadlineHint": false
   },
   {
@@ -3880,32 +3911,6 @@
    "hasDeadlineHint": false
   },
   {
-   "id": "gh-alphasights-8152244",
-   "company": "AlphaSights",
-   "ats": "greenhouse",
-   "title": "Summer Internship Program, Client Service (2027 Start)",
-   "location": "Hong Kong",
-   "regions": [
-    "apac"
-   ],
-   "url": "https://www.alphasights.com/careers/open-roles?gh_jid=8152244",
-   "postedAt": "2026-12-14T00:59:32-05:00",
-   "department": "",
-   "kind": "internship",
-   "year": 2027,
-   "yearSource": "title",
-   "season": "summer",
-   "track": "other",
-   "industry": "consulting",
-   "tags": [
-    "expert-network"
-   ],
-   "cycle": 2027,
-   "cycleSource": "title",
-   "excerpt": "",
-   "hasDeadlineHint": false
-  },
-  {
    "id": "wd-capitalone-R1007273",
    "company": "Capital One",
    "ats": "workday",
@@ -4080,32 +4085,6 @@
    "hasDeadlineHint": false
   },
   {
-   "id": "gh-affirm-8228810003",
-   "company": "Affirm",
-   "ats": "greenhouse",
-   "title": "Social Media Specialist - Community, Early Career (SF)",
-   "location": "San Francisco, California, United States",
-   "regions": [
-    "us"
-   ],
-   "url": "https://job-boards.greenhouse.io/affirm/jobs/8228810003",
-   "postedAt": "2026-12-11T16:03:30-05:00",
-   "department": "Brand & Communications",
-   "kind": "internship",
-   "year": null,
-   "yearSource": null,
-   "season": "summer",
-   "track": "engineering",
-   "industry": "tech",
-   "tags": [
-    "fintech"
-   ],
-   "cycle": 2027,
-   "cycleSource": "posting-date",
-   "excerpt": "<div class= content-intro ><p>At Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most.</p></div><p><strong>About Affirm’s Early Career Program </strong></p> <p>Affirm’s Early Career Program (ECP) br",
-   "hasDeadlineHint": false
-  },
-  {
    "id": "ab-qonto-9c2adc53-3573-4ada-86b5-65fe542fe151",
    "company": "Qonto",
    "ats": "ashby",
@@ -4233,6 +4212,32 @@
    "hasDeadlineHint": false
   },
   {
+   "id": "gh-waymo-8471060",
+   "company": "Waymo",
+   "ats": "greenhouse",
+   "title": "2027 Summer Intern, MS/PhD, Vehicle Dynamics Modeling and Simulation",
+   "location": "Mountain View, CA, USA",
+   "regions": [
+    "us"
+   ],
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8471060",
+   "postedAt": "2026-12-10T17:06:38-05:00",
+   "department": "Pipeline (N/A)",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "other",
+   "industry": "tech",
+   "tags": [
+    "hardware"
+   ],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "<div class= content-intro ><p>Waymo is an autonomous driving technology company with the mission to be the world's most trusted driver. Since its start as the Google Self-Driving Car Project in 2009, Waymo has focused on building the Waymo Driver—The World's Most Experienced Driver™—to improve access to mobility while ",
+   "hasDeadlineHint": true
+  },
+  {
    "id": "gh-celonis-8225282003",
    "company": "Celonis",
    "ats": "greenhouse",
@@ -4254,84 +4259,6 @@
    "cycle": 2027,
    "cycleSource": "posting-date",
    "excerpt": "<div class= content-intro ><p>Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model — which combines process data, business knowledge, and intelligence into a living digital twin of the enterprise that AI can actually understand, turning AI's operational blind spots in",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-asana-8443370",
-   "company": "Asana",
-   "ats": "greenhouse",
-   "title": "Software Engineer Intern",
-   "location": "Vancouver, BC",
-   "regions": [
-    "canada"
-   ],
-   "url": "https://www.asana.com/jobs/apply/8443370?gh_jid=8443370",
-   "postedAt": "2026-12-10T15:24:51-05:00",
-   "department": "Internship",
-   "kind": "internship",
-   "year": 2027,
-   "yearSource": "description",
-   "season": "summer",
-   "track": "engineering",
-   "industry": "tech",
-   "tags": [
-    "saas"
-   ],
-   "cycle": 2027,
-   "cycleSource": "description",
-   "excerpt": "<p>We’re looking for students aspiring to be efficient, productive, and impactful software developers to join our Summer 2027 Engineering Internship Program. Jumpstart your career in a supportive environment that enables you to take on challenging work that directly impacts the business. </p> <p>Our 12-week program is ",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-asana-8443383",
-   "company": "Asana",
-   "ats": "greenhouse",
-   "title": "Software Engineer Intern",
-   "location": "Warsaw",
-   "regions": [
-    "europe"
-   ],
-   "url": "https://www.asana.com/jobs/apply/8443383?gh_jid=8443383",
-   "postedAt": "2026-12-10T15:24:47-05:00",
-   "department": "Internship",
-   "kind": "internship",
-   "year": 2027,
-   "yearSource": "description",
-   "season": "summer",
-   "track": "engineering",
-   "industry": "tech",
-   "tags": [
-    "saas"
-   ],
-   "cycle": 2027,
-   "cycleSource": "description",
-   "excerpt": "<p>We’re looking for students aspiring to be efficient, productive, and impactful software developers to join our Summer 2027 Engineering Internship Program. Jumpstart your career in a supportive environment that enables you to take on challenging work that directly impacts the business. </p> <p>Our 12-week program is ",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-asana-8443434",
-   "company": "Asana",
-   "ats": "greenhouse",
-   "title": "Software Engineer Intern",
-   "location": "Reykjavík",
-   "regions": [
-    "other"
-   ],
-   "url": "https://www.asana.com/jobs/apply/8443434?gh_jid=8443434",
-   "postedAt": "2026-12-10T15:24:41-05:00",
-   "department": "Internship",
-   "kind": "internship",
-   "year": 2027,
-   "yearSource": "description",
-   "season": "summer",
-   "track": "engineering",
-   "industry": "tech",
-   "tags": [
-    "saas"
-   ],
-   "cycle": 2027,
-   "cycleSource": "description",
-   "excerpt": "<p>We’re looking for students aspiring to be efficient, productive, and impactful software developers to join our Summer 2027 Engineering Internship Program. Jumpstart your career in a supportive environment that enables you to take on challenging work that directly impacts the business. </p> <p>Our 12-week program is ",
    "hasDeadlineHint": false
   },
   {
@@ -4565,32 +4492,6 @@
    "hasDeadlineHint": true
   },
   {
-   "id": "gh-thirdbridge-5073287101",
-   "company": "Third Bridge",
-   "ats": "greenhouse",
-   "title": "Graduate Programme - Commercial (UAE National Only)",
-   "location": "Dubai",
-   "regions": [
-    "mena"
-   ],
-   "url": "https://job-boards.eu.greenhouse.io/thirdbridge/jobs/5073287101?gh_jid=5073287101",
-   "postedAt": "2026-12-09T06:29:56-05:00",
-   "department": "Consulting Asia",
-   "kind": "graduate",
-   "year": null,
-   "yearSource": null,
-   "season": null,
-   "track": "ai-ml",
-   "industry": "consulting",
-   "tags": [
-    "research"
-   ],
-   "cycle": 2027,
-   "cycleSource": "posting-date",
-   "excerpt": "<div class= content-intro ><p><strong>Third Bridge </strong>is a leading global provider of expert insights, <strong>delivering the human intelligence top investment funds and Fortune 500s need to make high-stakes decisions</strong> with conviction.</p> <p>Founded in 2007 and powered by 1,500+ people worldwide, we <str",
-   "hasDeadlineHint": false
-  },
-  {
    "id": "gh-bybit-5072571101",
    "company": "Bybit",
    "ats": "greenhouse",
@@ -4641,6 +4542,32 @@
    "cycleSource": "title",
    "excerpt": "About Our Internship Program Zoox's internship program offers hands-on experience with cutting-edge technology, mentorship from some of the industry's brightest minds, and the opportunity to make meaningful contributions to real projects. We seek interns who demonstrate strong academic performance, engagement beyond th",
    "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-waymo-8464008",
+   "company": "Waymo",
+   "ats": "greenhouse",
+   "title": "2027 Summer Intern, BS/MS, Machine Learning Engineer",
+   "location": "Mountain View, California",
+   "regions": [
+    "us"
+   ],
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8464008",
+   "postedAt": "2026-12-08T15:02:42-05:00",
+   "department": "Pipeline (N/A)",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "ai-ml",
+   "industry": "tech",
+   "tags": [
+    "hardware"
+   ],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "<div class= content-intro ><p>Waymo is an autonomous driving technology company with the mission to be the world's most trusted driver. Since its start as the Google Self-Driving Car Project in 2009, Waymo has focused on building the Waymo Driver—The World's Most Experienced Driver™—to improve access to mobility while ",
+   "hasDeadlineHint": true
   },
   {
    "id": "ab-wincent-84911913-45bc-4263-aa01-9035ed87a3a6",
@@ -4874,6 +4801,162 @@
    "hasDeadlineHint": true
   },
   {
+   "id": "gh-waymo-8301854",
+   "company": "Waymo",
+   "ats": "greenhouse",
+   "title": "2027 Summer Intern, PhD, Research, VLM Harnesses for AV Planning",
+   "location": "Mountain View, CA, USA",
+   "regions": [
+    "us"
+   ],
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8301854",
+   "postedAt": "2026-12-07T14:48:07-05:00",
+   "department": "",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "other",
+   "industry": "tech",
+   "tags": [
+    "hardware"
+   ],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-waymo-8227640",
+   "company": "Waymo",
+   "ats": "greenhouse",
+   "title": "2027 Summer Intern, PhD, Research Scientist, Foundation Models",
+   "location": "Mountain View, CA, USA",
+   "regions": [
+    "us"
+   ],
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8227640",
+   "postedAt": "2026-12-07T14:48:06-05:00",
+   "department": "",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "ai-ml",
+   "industry": "tech",
+   "tags": [
+    "hardware"
+   ],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-waymo-8243732",
+   "company": "Waymo",
+   "ats": "greenhouse",
+   "title": "2027 Summer Intern, PhD, Research, World Action Model",
+   "location": "Mountain View, CA, USA",
+   "regions": [
+    "us"
+   ],
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8243732",
+   "postedAt": "2026-12-07T14:48:06-05:00",
+   "department": "",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "other",
+   "industry": "tech",
+   "tags": [
+    "hardware"
+   ],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-waymo-8265173",
+   "company": "Waymo",
+   "ats": "greenhouse",
+   "title": "2027 Summer Intern, PhD, Research, World Modeling Evaluation",
+   "location": "Mountain View, CA, USA",
+   "regions": [
+    "us"
+   ],
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8265173",
+   "postedAt": "2026-12-07T14:48:06-05:00",
+   "department": "",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "other",
+   "industry": "tech",
+   "tags": [
+    "hardware"
+   ],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-waymo-8197899",
+   "company": "Waymo",
+   "ats": "greenhouse",
+   "title": "2027 Summer Intern, PhD, Safety Research, Human Behavior Analytics",
+   "location": "Mountain View, CA, USA",
+   "regions": [
+    "us"
+   ],
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8197899",
+   "postedAt": "2026-12-07T14:48:05-05:00",
+   "department": "",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "data",
+   "industry": "tech",
+   "tags": [
+    "hardware"
+   ],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-waymo-8458009",
+   "company": "Waymo",
+   "ats": "greenhouse",
+   "title": "2027 Summer Intern, MS/PhD, Waymo Planner Technology - Machine Learning Engineer",
+   "location": "Mountain View, California",
+   "regions": [
+    "us"
+   ],
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8458009",
+   "postedAt": "2026-12-07T14:47:50-05:00",
+   "department": "Pipeline (N/A)",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "ai-ml",
+   "industry": "tech",
+   "tags": [
+    "hardware"
+   ],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "<div class= content-intro ><p>Waymo is an autonomous driving technology company with the mission to be the world's most trusted driver. Since its start as the Google Self-Driving Car Project in 2009, Waymo has focused on building the Waymo Driver—The World's Most Experienced Driver™—to improve access to mobility while ",
+   "hasDeadlineHint": true
+  },
+  {
    "id": "gh-pinterest-8443043",
    "company": "Pinterest",
    "ats": "greenhouse",
@@ -4975,32 +5058,6 @@
    "cycle": 2027,
    "cycleSource": "posting-date",
    "excerpt": "<div class= content-intro ><p><strong>About Us</strong></p> <div data-page-id= HladdPLXIoNz4nxkqkCuk4rAs8v data-lark-html-role= root data-docx-has-block-data= false > <div class= ace-line ace-line old-record-id-XCikdRR2xoZIjdxtCKcuOflrs8d >Established in 2018, Bybit is one of the world’s leading cryptocurrency exchange",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-alphasights-7779679",
-   "company": "AlphaSights",
-   "ats": "greenhouse",
-   "title": "Summer Associate, Client Service, Japanese Speaker, 2027",
-   "location": "Tokyo",
-   "regions": [
-    "apac"
-   ],
-   "url": "https://www.alphasights.com/careers/open-roles?gh_jid=7779679",
-   "postedAt": "2026-12-06T20:44:56-05:00",
-   "department": "",
-   "kind": "internship",
-   "year": 2027,
-   "yearSource": "title",
-   "season": "summer",
-   "track": "other",
-   "industry": "consulting",
-   "tags": [
-    "expert-network"
-   ],
-   "cycle": 2027,
-   "cycleSource": "title",
-   "excerpt": "",
    "hasDeadlineHint": false
   },
   {
@@ -5211,32 +5268,6 @@
    "hasDeadlineHint": false
   },
   {
-   "id": "gh-airbnb-8431495",
-   "company": "Airbnb",
-   "ats": "greenhouse",
-   "title": "Legal Intern, Privacy",
-   "location": "United States",
-   "regions": [
-    "us"
-   ],
-   "url": "https://careers.airbnb.com/positions/8431495?gh_jid=8431495",
-   "postedAt": "2026-12-01T20:26:51-05:00",
-   "department": "Intern",
-   "kind": "internship",
-   "year": 2027,
-   "yearSource": "description",
-   "season": "summer",
-   "track": "business",
-   "industry": "tech",
-   "tags": [
-    "consumer"
-   ],
-   "cycle": 2027,
-   "cycleSource": "description",
-   "excerpt": "<div class= content-intro ><p><span style= font-family: helvetica, arial, sans-serif; font-size: 12pt; >Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the",
-   "hasDeadlineHint": false
-  },
-  {
    "id": "gh-moloco-8220103003",
    "company": "Moloco",
    "ats": "greenhouse",
@@ -5289,6 +5320,32 @@
    "hasDeadlineHint": false
   },
   {
+   "id": "gh-verkada-5298961007",
+   "company": "Verkada",
+   "ats": "greenhouse",
+   "title": "Embedded Software Engineer - University Graduate 2027",
+   "location": "San Mateo, CA United States",
+   "regions": [
+    "us"
+   ],
+   "url": "https://job-boards.greenhouse.io/verkada/jobs/5298961007",
+   "postedAt": "2026-12-01T13:04:16-05:00",
+   "department": "Software - Early Careers",
+   "kind": "graduate",
+   "year": null,
+   "yearSource": null,
+   "season": null,
+   "track": "engineering",
+   "industry": "tech",
+   "tags": [
+    "hardware"
+   ],
+   "cycle": 2027,
+   "cycleSource": "posting-date",
+   "excerpt": "<div class= content-intro ><h3><strong>Who We Are</strong></h3> <p>Verkada is transforming how organizations protect their people and places with an integrated, privacy-sensitive AI-powered platform that includes solutions for video security, access control, air quality sensors, alarms, intercoms, and visitor managemen",
+   "hasDeadlineHint": false
+  },
+  {
    "id": "gh-robinhood-8430220",
    "company": "Robinhood",
    "ats": "greenhouse",
@@ -5312,32 +5369,6 @@
    "cycle": 2027,
    "cycleSource": "title",
    "excerpt": "<div class= content-intro ><h2>Join us in building the future of finance.</h2> <p>Our mission is to democratize finance for all. <a href= https://www.cerulli.com/press-releases/cerulli-anticipates-124-trillion-in-wealth-will-transfer-through-2048 target= _blank >An estimated $124 trillion of assets</a> will be inherite",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-airbnb-8431597",
-   "company": "Airbnb",
-   "ats": "greenhouse",
-   "title": "Legal Intern, General Counsel",
-   "location": "United States",
-   "regions": [
-    "us"
-   ],
-   "url": "https://careers.airbnb.com/positions/8431597?gh_jid=8431597",
-   "postedAt": "2026-12-01T12:12:22-05:00",
-   "department": "Intern",
-   "kind": "internship",
-   "year": 2027,
-   "yearSource": "description",
-   "season": "summer",
-   "track": "business",
-   "industry": "tech",
-   "tags": [
-    "consumer"
-   ],
-   "cycle": 2027,
-   "cycleSource": "description",
-   "excerpt": "<div class= content-intro ><p><span style= font-family: helvetica, arial, sans-serif; font-size: 12pt; >Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the",
    "hasDeadlineHint": false
   },
   {
@@ -5809,32 +5840,6 @@
    "hasDeadlineHint": false
   },
   {
-   "id": "gh-airbnb-8360382",
-   "company": "Airbnb",
-   "ats": "greenhouse",
-   "title": "Legal Intern, Tax",
-   "location": "United States",
-   "regions": [
-    "us"
-   ],
-   "url": "https://careers.airbnb.com/positions/8360382?gh_jid=8360382",
-   "postedAt": "2026-12-01T02:45:00-05:00",
-   "department": "Intern",
-   "kind": "internship",
-   "year": 2027,
-   "yearSource": "description",
-   "season": "summer",
-   "track": "business",
-   "industry": "tech",
-   "tags": [
-    "consumer"
-   ],
-   "cycle": 2027,
-   "cycleSource": "description",
-   "excerpt": "<div class= content-intro ><p><span style= font-family: helvetica, arial, sans-serif; font-size: 12pt; >Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the",
-   "hasDeadlineHint": false
-  },
-  {
    "id": "ab-snowflake-6c1db466-b22f-4f44-afd2-ff9895cec221",
    "company": "Snowflake",
    "ats": "ashby",
@@ -5909,30 +5914,56 @@
    "hasDeadlineHint": false
   },
   {
-   "id": "gh-thirdbridge-5055139101",
-   "company": "Third Bridge",
+   "id": "gh-waymo-8418200",
+   "company": "Waymo",
    "ats": "greenhouse",
-   "title": "Graduate Associate, Client Services - Korean Speaker (2027 Start)",
-   "location": "London",
+   "title": "2027 Summer Intern, PhD, Research, Multimodal LLM",
+   "location": "Mountain View, CA, USA",
    "regions": [
-    "uk"
+    "us"
    ],
-   "url": "https://job-boards.eu.greenhouse.io/thirdbridge/jobs/5055139101?gh_jid=5055139101",
-   "postedAt": "2026-11-30T10:27:43-05:00",
-   "department": "Client Services",
-   "kind": "graduate",
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8418200",
+   "postedAt": "2026-11-30T13:04:33-05:00",
+   "department": "Pipeline (N/A)",
+   "kind": "internship",
    "year": 2027,
    "yearSource": "title",
-   "season": null,
+   "season": "summer",
    "track": "ai-ml",
-   "industry": "consulting",
+   "industry": "tech",
    "tags": [
-    "research"
+    "hardware"
    ],
    "cycle": 2027,
    "cycleSource": "title",
-   "excerpt": "<div class= content-intro ><p><strong>Third Bridge </strong>is a leading global provider of expert insights, <strong>delivering the human intelligence top investment funds and Fortune 500s need to make high-stakes decisions</strong> with conviction.</p> <p>Founded in 2007 and powered by 1,500+ people worldwide, we <str",
-   "hasDeadlineHint": false
+   "excerpt": "<div class= content-intro ><p>Waymo is an autonomous driving technology company with the mission to be the world's most trusted driver. Since its start as the Google Self-Driving Car Project in 2009, Waymo has focused on building the Waymo Driver—The World's Most Experienced Driver™—to improve access to mobility while ",
+   "hasDeadlineHint": true
+  },
+  {
+   "id": "gh-waymo-8414710",
+   "company": "Waymo",
+   "ats": "greenhouse",
+   "title": "2027 Summer Intern, PhD, Generative Sensor Simulation",
+   "location": "Mountain View, California, United States",
+   "regions": [
+    "us"
+   ],
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8414710",
+   "postedAt": "2026-11-30T12:57:27-05:00",
+   "department": "Pipeline (N/A)",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "other",
+   "industry": "tech",
+   "tags": [
+    "hardware"
+   ],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "<div class= content-intro ><p>Waymo is an autonomous driving technology company with the mission to be the world's most trusted driver. Since its start as the Google Self-Driving Car Project in 2009, Waymo has focused on building the Waymo Driver—The World's Most Experienced Driver™—to improve access to mobility while ",
+   "hasDeadlineHint": true
   },
   {
    "id": "gh-datadog-8288916",
@@ -5985,110 +6016,6 @@
    "cycle": 2027,
    "cycleSource": "posting-date",
    "excerpt": "<div class= content-intro ><p class= sc-gEkIjz cjtSrT MuiTypography-root MuiTypography-body1 sc-hoLEA >Raisin is the world’s leading platform for savings and investment products. Founded in 2012, the <strong>FinTech</strong> connects consumers with banks in the EU, the UK and the US. This gives consumers <strong>better",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-alphasights-7874762",
-   "company": "AlphaSights",
-   "ats": "greenhouse",
-   "title": "Summer Associate, Client Service, 2027",
-   "location": "San Francisco",
-   "regions": [
-    "us"
-   ],
-   "url": "https://www.alphasights.com/careers/open-roles?gh_jid=7874762",
-   "postedAt": "2026-11-30T09:39:51-05:00",
-   "department": "",
-   "kind": "internship",
-   "year": 2027,
-   "yearSource": "title",
-   "season": "summer",
-   "track": "other",
-   "industry": "consulting",
-   "tags": [
-    "expert-network"
-   ],
-   "cycle": 2027,
-   "cycleSource": "title",
-   "excerpt": "",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-alphasights-7909594",
-   "company": "AlphaSights",
-   "ats": "greenhouse",
-   "title": "Summer Associate, Client Service, Portuguese Speaker 2027",
-   "location": "San Francisco",
-   "regions": [
-    "us"
-   ],
-   "url": "https://www.alphasights.com/careers/open-roles?gh_jid=7909594",
-   "postedAt": "2026-11-30T09:39:51-05:00",
-   "department": "",
-   "kind": "internship",
-   "year": 2027,
-   "yearSource": "title",
-   "season": "summer",
-   "track": "other",
-   "industry": "consulting",
-   "tags": [
-    "expert-network"
-   ],
-   "cycle": 2027,
-   "cycleSource": "title",
-   "excerpt": "",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-alphasights-7909510",
-   "company": "AlphaSights",
-   "ats": "greenhouse",
-   "title": "Summer Associate, Client Service, Portuguese Speaker 2027",
-   "location": "New York",
-   "regions": [
-    "us"
-   ],
-   "url": "https://www.alphasights.com/careers/open-roles?gh_jid=7909510",
-   "postedAt": "2026-11-30T09:38:34-05:00",
-   "department": "",
-   "kind": "internship",
-   "year": 2027,
-   "yearSource": "title",
-   "season": "summer",
-   "track": "other",
-   "industry": "consulting",
-   "tags": [
-    "expert-network"
-   ],
-   "cycle": 2027,
-   "cycleSource": "title",
-   "excerpt": "",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-alphasights-7909518",
-   "company": "AlphaSights",
-   "ats": "greenhouse",
-   "title": "Summer Associate, Client Service, Mandarin Speaker, 2027",
-   "location": "New York",
-   "regions": [
-    "us"
-   ],
-   "url": "https://www.alphasights.com/careers/open-roles?gh_jid=7909518",
-   "postedAt": "2026-11-30T09:38:33-05:00",
-   "department": "",
-   "kind": "internship",
-   "year": 2027,
-   "yearSource": "title",
-   "season": "summer",
-   "track": "other",
-   "industry": "consulting",
-   "tags": [
-    "expert-network"
-   ],
-   "cycle": 2027,
-   "cycleSource": "title",
-   "excerpt": "",
    "hasDeadlineHint": false
   },
   {
@@ -6395,6 +6322,32 @@
    "hasDeadlineHint": false
   },
   {
+   "id": "gh-waymo-8415223",
+   "company": "Waymo",
+   "ats": "greenhouse",
+   "title": "2027 Summer Intern, PhD, Driver Understanding and Evaluation, Large Model Evaluation",
+   "location": "Mountain View, California, USA",
+   "regions": [
+    "us"
+   ],
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8415223",
+   "postedAt": "2026-11-25T12:25:05-05:00",
+   "department": "Pipeline (N/A)",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "other",
+   "industry": "tech",
+   "tags": [
+    "hardware"
+   ],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "<div class= content-intro ><p>Waymo is an autonomous driving technology company with the mission to be the world's most trusted driver. Since its start as the Google Self-Driving Car Project in 2009, Waymo has focused on building the Waymo Driver—The World's Most Experienced Driver™—to improve access to mobility while ",
+   "hasDeadlineHint": true
+  },
+  {
    "id": "gh-spacex-8962157002",
    "company": "SpaceX",
    "ats": "greenhouse",
@@ -6468,32 +6421,6 @@
    "cycle": 2027,
    "cycleSource": "title",
    "excerpt": "At Snowflake, we are powering the era of the agentic enterprise. To usher in this new era, we seek AI-native thinkers across every function who are energized by the opportunity to reinvent how they work. You don’t just use tools; you possess an innate curiosity, treating AI as a high-trust collaborator that is core to ",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-affirm-8200669003",
-   "company": "Affirm",
-   "ats": "greenhouse",
-   "title": "Compensation Analyst I, Early Career",
-   "location": "New York, New York, United States",
-   "regions": [
-    "us"
-   ],
-   "url": "https://job-boards.greenhouse.io/affirm/jobs/8200669003",
-   "postedAt": "2026-11-24T13:09:06-05:00",
-   "department": "Total Rewards & Employee Experience",
-   "kind": "early-career",
-   "year": null,
-   "yearSource": null,
-   "season": null,
-   "track": "business",
-   "industry": "tech",
-   "tags": [
-    "fintech"
-   ],
-   "cycle": 2027,
-   "cycleSource": "posting-date",
-   "excerpt": "<div class= content-intro ><p>At Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most.</p></div><h1><span style= color: #000000; ><strong>Early Career Program Compensation Analyst I</strong></span><",
    "hasDeadlineHint": false
   },
   {
@@ -6703,58 +6630,6 @@
    "hasDeadlineHint": false
   },
   {
-   "id": "gh-affirm-8206173003",
-   "company": "Affirm",
-   "ats": "greenhouse",
-   "title": "Internal Auditor I, Early Career",
-   "location": "New York, New York, United States",
-   "regions": [
-    "us"
-   ],
-   "url": "https://job-boards.greenhouse.io/affirm/jobs/8206173003",
-   "postedAt": "2026-11-19T14:48:40-05:00",
-   "department": "Internal Audit",
-   "kind": "internship",
-   "year": null,
-   "yearSource": null,
-   "season": "summer",
-   "track": "engineering",
-   "industry": "tech",
-   "tags": [
-    "fintech"
-   ],
-   "cycle": 2027,
-   "cycleSource": "posting-date",
-   "excerpt": "<div class= content-intro ><p>At Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most.</p></div><p><strong>About Affirm’s Early Career Program </strong></p> <p>Affirm’s Early Career Program (ECP) br",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-affirm-8205833003",
-   "company": "Affirm",
-   "ats": "greenhouse",
-   "title": "Capital Markets Specialist I, Early Career",
-   "location": "New York, New York, United States",
-   "regions": [
-    "us"
-   ],
-   "url": "https://job-boards.greenhouse.io/affirm/jobs/8205833003",
-   "postedAt": "2026-11-19T14:47:37-05:00",
-   "department": "Capital",
-   "kind": "internship",
-   "year": null,
-   "yearSource": null,
-   "season": "summer",
-   "track": "banking",
-   "industry": "tech",
-   "tags": [
-    "fintech"
-   ],
-   "cycle": 2027,
-   "cycleSource": "posting-date",
-   "excerpt": "<div class= content-intro ><p>At Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most.</p></div><h3><strong>About Affirm’s Early Career Program </strong></h3> <p>Affirm’s Early Career Program (ECP) ",
-   "hasDeadlineHint": false
-  },
-  {
    "id": "gh-schonfeld-8346895",
    "company": "Schonfeld",
    "ats": "greenhouse",
@@ -6852,33 +6727,6 @@
    "cycle": 2027,
    "cycleSource": "title",
    "excerpt": "<div class= content-intro ><p><span style= font-weight: 400; >Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences– all created by our global community of developers and creators. </span></p> <p><span style= font-weight: 400; ",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-airbnb-8376045",
-   "company": "Airbnb",
-   "ats": "greenhouse",
-   "title": "Brand Marketing Intern, France",
-   "location": "Paris, France",
-   "regions": [
-    "europe",
-    "paris"
-   ],
-   "url": "https://careers.airbnb.com/positions/8376045?gh_jid=8376045",
-   "postedAt": "2026-11-18T12:41:29-05:00",
-   "department": "Intern",
-   "kind": "internship",
-   "year": 2027,
-   "yearSource": "description",
-   "season": "summer",
-   "track": "business",
-   "industry": "tech",
-   "tags": [
-    "consumer"
-   ],
-   "cycle": 2027,
-   "cycleSource": "description",
-   "excerpt": "<div class= content-intro ><p><span style= font-family: helvetica, arial, sans-serif; font-size: 12pt; >Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the",
    "hasDeadlineHint": false
   },
   {
@@ -7846,114 +7694,6 @@
    "hasDeadlineHint": false
   },
   {
-   "id": "gh-airbnb-8376005",
-   "company": "Airbnb",
-   "ats": "greenhouse",
-   "title": "Communications Intern, France",
-   "location": "Paris, France",
-   "regions": [
-    "europe",
-    "paris"
-   ],
-   "url": "https://careers.airbnb.com/positions/8376005?gh_jid=8376005",
-   "postedAt": "2026-11-11T10:34:30-05:00",
-   "department": "Intern",
-   "kind": "internship",
-   "year": null,
-   "yearSource": null,
-   "season": "summer",
-   "track": "business",
-   "industry": "tech",
-   "tags": [
-    "consumer"
-   ],
-   "cycle": 2027,
-   "cycleSource": "posting-date",
-   "excerpt": "<div class= content-intro ><p><span style= font-family: helvetica, arial, sans-serif; font-size: 12pt; >Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-airbnb-8376124",
-   "company": "Airbnb",
-   "ats": "greenhouse",
-   "title": "Marketing & CRM Intern, Experiences",
-   "location": "Paris, France",
-   "regions": [
-    "europe",
-    "paris"
-   ],
-   "url": "https://careers.airbnb.com/positions/8376124?gh_jid=8376124",
-   "postedAt": "2026-11-11T10:34:20-05:00",
-   "department": "Intern",
-   "kind": "internship",
-   "year": null,
-   "yearSource": null,
-   "season": "summer",
-   "track": "business",
-   "industry": "tech",
-   "tags": [
-    "consumer"
-   ],
-   "cycle": 2027,
-   "cycleSource": "posting-date",
-   "excerpt": "<div class= content-intro ><p><span style= font-family: helvetica, arial, sans-serif; font-size: 12pt; >Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-airbnb-8372325",
-   "company": "Airbnb",
-   "ats": "greenhouse",
-   "title": "Sales Development Intern, Services, France",
-   "location": "Paris, France",
-   "regions": [
-    "europe",
-    "paris"
-   ],
-   "url": "https://careers.airbnb.com/positions/8372325?gh_jid=8372325",
-   "postedAt": "2026-11-11T10:34:18-05:00",
-   "department": "Intern",
-   "kind": "internship",
-   "year": null,
-   "yearSource": null,
-   "season": "summer",
-   "track": "business",
-   "industry": "tech",
-   "tags": [
-    "consumer"
-   ],
-   "cycle": 2027,
-   "cycleSource": "posting-date",
-   "excerpt": "<div class= content-intro ><p><span style= font-family: helvetica, arial, sans-serif; font-size: 12pt; >Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-airbnb-8372095",
-   "company": "Airbnb",
-   "ats": "greenhouse",
-   "title": "Sales Development Intern, Services, Italy",
-   "location": "Milan, Italy",
-   "regions": [
-    "europe",
-    "italy"
-   ],
-   "url": "https://careers.airbnb.com/positions/8372095?gh_jid=8372095",
-   "postedAt": "2026-11-11T10:34:15-05:00",
-   "department": "Intern",
-   "kind": "internship",
-   "year": null,
-   "yearSource": null,
-   "season": "summer",
-   "track": "business",
-   "industry": "tech",
-   "tags": [
-    "consumer"
-   ],
-   "cycle": 2027,
-   "cycleSource": "posting-date",
-   "excerpt": "<div class= content-intro ><p><span style= font-family: helvetica, arial, sans-serif; font-size: 12pt; >Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the",
-   "hasDeadlineHint": false
-  },
-  {
    "id": "gh-riotgames-8356716",
    "company": "Riot Games",
    "ats": "greenhouse",
@@ -8256,6 +7996,30 @@
    "hasDeadlineHint": false
   },
   {
+   "id": "gh-xantium-4360768009",
+   "company": "Xantium",
+   "ats": "greenhouse",
+   "title": "Quantitative Developer Intern",
+   "location": "London",
+   "regions": [
+    "uk"
+   ],
+   "url": "https://job-boards.greenhouse.io/xantium/jobs/4360768009",
+   "postedAt": "2026-11-10T13:13:32-05:00",
+   "department": "",
+   "kind": "internship",
+   "year": null,
+   "yearSource": null,
+   "season": "summer",
+   "track": "quant",
+   "industry": "tech",
+   "tags": [],
+   "cycle": 2027,
+   "cycleSource": "posting-date",
+   "excerpt": "",
+   "hasDeadlineHint": false
+  },
+  {
    "id": "gh-celonis-8198760003",
    "company": "Celonis",
    "ats": "greenhouse",
@@ -8536,6 +8300,32 @@
    "hasDeadlineHint": false
   },
   {
+   "id": "gh-waymo-8351210",
+   "company": "Waymo",
+   "ats": "greenhouse",
+   "title": "2027 Summer Intern, PhD, Machine Learning - Generative World Models & Controllable Simulation",
+   "location": "Mountain View, California, United States",
+   "regions": [
+    "us"
+   ],
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8351210",
+   "postedAt": "2026-11-06T15:59:41-05:00",
+   "department": "Pipeline (N/A)",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "ai-ml",
+   "industry": "tech",
+   "tags": [
+    "hardware"
+   ],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "<div class= content-intro ><p>Waymo is an autonomous driving technology company with the mission to be the world's most trusted driver. Since its start as the Google Self-Driving Car Project in 2009, Waymo has focused on building the Waymo Driver—The World's Most Experienced Driver™—to improve access to mobility while ",
+   "hasDeadlineHint": false
+  },
+  {
    "id": "ab-ramp-fc971889-db1d-4a20-a25e-f282f9296936",
    "company": "Ramp",
    "ats": "ashby",
@@ -8560,6 +8350,32 @@
    "cycleSource": "posting-date",
    "excerpt": "About Ramp Ramp is building the smart infrastructure for finance teams, embedded in the transaction flow of every dollar a business spends. We automate how over $275B in annualized spend flows in and out of 85,000+ companies: authorizing payments, flagging risk, categorizing spend, and closing books. The problems are h",
    "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-waymo-8358262",
+   "company": "Waymo",
+   "ats": "greenhouse",
+   "title": "2027 Summer Intern, MS/PhD, Machine Learning, Simulation Realism (World Model)",
+   "location": "Mountain View, California, United States",
+   "regions": [
+    "us"
+   ],
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8358262",
+   "postedAt": "2026-11-06T15:50:56-05:00",
+   "department": "Pipeline (N/A)",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "ai-ml",
+   "industry": "tech",
+   "tags": [
+    "hardware"
+   ],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "<div class= content-intro ><p>Waymo is an autonomous driving technology company with the mission to be the world's most trusted driver. Since its start as the Google Self-Driving Car Project in 2009, Waymo has focused on building the Waymo Driver—The World's Most Experienced Driver™—to improve access to mobility while ",
+   "hasDeadlineHint": true
   },
   {
    "id": "lv-matchgroup-72a9642b-a289-4c49-bc9b-53880c1dc870",
@@ -8666,6 +8482,32 @@
    "cycleSource": "posting-date",
    "excerpt": "<p> </p> <p><strong>A Career with Point72’s fundamental equities team </strong></p> <p>Fundamental Equities is Point72’s core strategy and its success is dependent upon our sector-based investing teams. Using fundamental research, our research analysts inform the investment strategies of our portfolio managers. Through",
    "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-waymo-8350832",
+   "company": "Waymo",
+   "ats": "greenhouse",
+   "title": "2027 Summer Intern, BS/MS, Software Engineer, Multiverse",
+   "location": "San Francisco, California, USA",
+   "regions": [
+    "us"
+   ],
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8350832",
+   "postedAt": "2026-11-06T09:21:23-05:00",
+   "department": "Pipeline (N/A)",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "engineering",
+   "industry": "tech",
+   "tags": [
+    "hardware"
+   ],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "<div class= content-intro ><p>Waymo is an autonomous driving technology company with the mission to be the world's most trusted driver. Since its start as the Google Self-Driving Car Project in 2009, Waymo has focused on building the Waymo Driver—The World's Most Experienced Driver™—to improve access to mobility while ",
+   "hasDeadlineHint": true
   },
   {
    "id": "gh-point72-8878966002",
@@ -9576,6 +9418,32 @@
    "hasDeadlineHint": false
   },
   {
+   "id": "gh-verkada-5280545007",
+   "company": "Verkada",
+   "ats": "greenhouse",
+   "title": "Backend Software Engineer - University Graduate 2027",
+   "location": "San Mateo, CA United States",
+   "regions": [
+    "us"
+   ],
+   "url": "https://job-boards.greenhouse.io/verkada/jobs/5280545007",
+   "postedAt": "2026-11-02T13:47:29-05:00",
+   "department": "Software - Early Careers",
+   "kind": "graduate",
+   "year": null,
+   "yearSource": null,
+   "season": null,
+   "track": "engineering",
+   "industry": "tech",
+   "tags": [
+    "hardware"
+   ],
+   "cycle": 2027,
+   "cycleSource": "posting-date",
+   "excerpt": "<div class= content-intro ><h3><strong>Who We Are</strong></h3> <p>Verkada is transforming how organizations protect their people and places with an integrated, privacy-sensitive AI-powered platform that includes solutions for video security, access control, air quality sensors, alarms, intercoms, and visitor managemen",
+   "hasDeadlineHint": false
+  },
+  {
    "id": "gh-databricks-8847747002",
    "company": "Databricks",
    "ats": "greenhouse",
@@ -9754,6 +9622,32 @@
    "cycleSource": "title",
    "excerpt": "About Our Internship Program Zoox's internship program offers hands-on experience with cutting-edge technology, mentorship from some of the industry's brightest minds, and the opportunity to make meaningful contributions to real projects. We seek interns who demonstrate strong academic performance, engagement beyond th",
    "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-waymo-8337719",
+   "company": "Waymo",
+   "ats": "greenhouse",
+   "title": "2027 Summer Intern, PhD, Research Scientist",
+   "location": "Mountain View, CA, USA",
+   "regions": [
+    "us"
+   ],
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8337719",
+   "postedAt": "2026-10-30T16:19:59-04:00",
+   "department": "Pipeline (N/A)",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "ai-ml",
+   "industry": "tech",
+   "tags": [
+    "hardware"
+   ],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "<div class= content-intro ><p>Waymo is an autonomous driving technology company with the mission to be the world's most trusted driver. Since its start as the Google Self-Driving Car Project in 2009, Waymo has focused on building the Waymo Driver—The World's Most Experienced Driver™—to improve access to mobility while ",
+   "hasDeadlineHint": true
   },
   {
    "id": "gh-stripe-8328662",
@@ -10198,6 +10092,32 @@
    "hasDeadlineHint": false
   },
   {
+   "id": "gh-waymo-8319171",
+   "company": "Waymo",
+   "ats": "greenhouse",
+   "title": "2027 Summer Intern, MS/PhD, Sensor Performance Engineer",
+   "location": "Mountain View, CA, USA",
+   "regions": [
+    "us"
+   ],
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8319171",
+   "postedAt": "2026-10-27T12:19:18-04:00",
+   "department": "Pipeline (N/A)",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "engineering",
+   "industry": "tech",
+   "tags": [
+    "hardware"
+   ],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "<div class= content-intro ><p>Waymo is an autonomous driving technology company with the mission to be the world's most trusted driver. Since its start as the Google Self-Driving Car Project in 2009, Waymo has focused on building the Waymo Driver—The World's Most Experienced Driver™—to improve access to mobility while ",
+   "hasDeadlineHint": true
+  },
+  {
    "id": "gh-samsara-8325360",
    "company": "Samsara",
    "ats": "greenhouse",
@@ -10328,6 +10248,58 @@
    "hasDeadlineHint": false
   },
   {
+   "id": "gh-waymo-8304574",
+   "company": "Waymo",
+   "ats": "greenhouse",
+   "title": "2027 Summer Intern, MS/PhD, Machine Learning, Driver Refinement Foundations",
+   "location": "San Francisco, CA, USA",
+   "regions": [
+    "us"
+   ],
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8304574",
+   "postedAt": "2026-10-23T20:36:01-04:00",
+   "department": "Pipeline (N/A)",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "ai-ml",
+   "industry": "tech",
+   "tags": [
+    "hardware"
+   ],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "<div class= content-intro ><p>Waymo is an autonomous driving technology company with the mission to be the world's most trusted driver. Since its start as the Google Self-Driving Car Project in 2009, Waymo has focused on building the Waymo Driver—The World's Most Experienced Driver™—to improve access to mobility while ",
+   "hasDeadlineHint": true
+  },
+  {
+   "id": "gh-waymo-8287385",
+   "company": "Waymo",
+   "ats": "greenhouse",
+   "title": "2027 Summer Intern, MS/PhD, Software Engineer, ML Frameworks and Efficiency",
+   "location": "Mountain View, CA, USA",
+   "regions": [
+    "us"
+   ],
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8287385",
+   "postedAt": "2026-10-23T15:55:17-04:00",
+   "department": "Pipeline (N/A)",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "ai-ml",
+   "industry": "tech",
+   "tags": [
+    "hardware"
+   ],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "<div class= content-intro ><p>Waymo is an autonomous driving technology company with the mission to be the world's most trusted driver. Since its start as the Google Self-Driving Car Project in 2009, Waymo has focused on building the Waymo Driver—The World's Most Experienced Driver™—to improve access to mobility while ",
+   "hasDeadlineHint": true
+  },
+  {
    "id": "gh-mongodb-8267099",
    "company": "MongoDB",
    "ats": "greenhouse",
@@ -10430,29 +10402,105 @@
    "hasDeadlineHint": false
   },
   {
-   "id": "gh-affirm-8039471003",
-   "company": "Affirm",
+   "id": "gh-waymo-8306779",
+   "company": "Waymo",
    "ats": "greenhouse",
-   "title": "Analyst, Early Career (Full Stack)",
-   "location": "New York, New York, United States; San Francisco, California, United States",
+   "title": "2027 Summer Intern, PhD, Research, RSI for Autonomous Driving",
+   "location": "Mountain View, CA, USA",
    "regions": [
     "us"
    ],
-   "url": "https://job-boards.greenhouse.io/affirm/jobs/8039471003",
-   "postedAt": "2026-10-21T17:16:19-04:00",
-   "department": "Consumer Analytics",
-   "kind": "early-career",
-   "year": null,
-   "yearSource": null,
-   "season": null,
-   "track": "business",
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8306779",
+   "postedAt": "2026-10-22T16:34:46-04:00",
+   "department": "Pipeline (N/A)",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "other",
    "industry": "tech",
    "tags": [
-    "fintech"
+    "hardware"
    ],
    "cycle": 2027,
-   "cycleSource": "posting-date",
-   "excerpt": "<div class= content-intro ><p>At Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most.</p></div><p data-pm-slice= 1 1 [] >In our hybrid early career program, you’ll be paired with a tenured Affirmer",
+   "cycleSource": "title",
+   "excerpt": "<div class= content-intro ><p>Waymo is an autonomous driving technology company with the mission to be the world's most trusted driver. Since its start as the Google Self-Driving Car Project in 2009, Waymo has focused on building the Waymo Driver—The World's Most Experienced Driver™—to improve access to mobility while ",
+   "hasDeadlineHint": true
+  },
+  {
+   "id": "gh-waymo-8306867",
+   "company": "Waymo",
+   "ats": "greenhouse",
+   "title": "2027 Summer Intern, PhD, Research, Multimodal Foundation Models",
+   "location": "Mountain View, CA, USA",
+   "regions": [
+    "us"
+   ],
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8306867",
+   "postedAt": "2026-10-22T16:33:13-04:00",
+   "department": "Pipeline (N/A)",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "other",
+   "industry": "tech",
+   "tags": [
+    "hardware"
+   ],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "<div class= content-intro ><p>Waymo is an autonomous driving technology company with the mission to be the world's most trusted driver. Since its start as the Google Self-Driving Car Project in 2009, Waymo has focused on building the Waymo Driver—The World's Most Experienced Driver™—to improve access to mobility while ",
+   "hasDeadlineHint": true
+  },
+  {
+   "id": "gh-waymo-8306841",
+   "company": "Waymo",
+   "ats": "greenhouse",
+   "title": "2027 Summer Intern, PhD, AI Foundations - Recipes",
+   "location": "Mountain View, CA, USA",
+   "regions": [
+    "us"
+   ],
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8306841",
+   "postedAt": "2026-10-22T16:30:33-04:00",
+   "department": "Pipeline (N/A)",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "ai-ml",
+   "industry": "tech",
+   "tags": [
+    "hardware"
+   ],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "<div class= content-intro ><p>Waymo is an autonomous driving technology company with the mission to be the world's most trusted driver. Since its start as the Google Self-Driving Car Project in 2009, Waymo has focused on building the Waymo Driver—The World's Most Experienced Driver™—to improve access to mobility while ",
+   "hasDeadlineHint": true
+  },
+  {
+   "id": "gh-twitch-8886605002",
+   "company": "Twitch",
+   "ats": "greenhouse",
+   "title": "Undergrad Software Engineering Intern (Grad Year: Winter 2027)",
+   "location": "San Francisco, CA",
+   "regions": [
+    "us"
+   ],
+   "url": "https://job-boards.greenhouse.io/twitch/jobs/8886605002",
+   "postedAt": "2026-10-22T15:18:02-04:00",
+   "department": "Early Careers",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "winter",
+   "track": "engineering",
+   "industry": "tech",
+   "tags": [],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "<p><em>Please apply to this job with your personal email address (not your University or Program account) to avoid important Twitch emails hitting your spam inbox.</em></p> <p><strong>About Us:</strong></p> <p>Launched in 2011, Twitch is a global community that comes together each day to create multiplayer entertainmen",
    "hasDeadlineHint": false
   },
   {
@@ -10715,6 +10763,32 @@
    "hasDeadlineHint": false
   },
   {
+   "id": "gh-waymo-8283558",
+   "company": "Waymo",
+   "ats": "greenhouse",
+   "title": "2027 Summer Intern, PhD, Machine Learning - World Models and RL Post-Training",
+   "location": "Mountain View, California, United States",
+   "regions": [
+    "us"
+   ],
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8283558",
+   "postedAt": "2026-10-19T16:24:47-04:00",
+   "department": "Pipeline (N/A)",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "ai-ml",
+   "industry": "tech",
+   "tags": [
+    "hardware"
+   ],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "<div class= content-intro ><p>Waymo is an autonomous driving technology company with the mission to be the world's most trusted driver. Since its start as the Google Self-Driving Car Project in 2009, Waymo has focused on building the Waymo Driver—The World's Most Experienced Driver™—to improve access to mobility while ",
+   "hasDeadlineHint": false
+  },
+  {
    "id": "gh-scaleai-4735665005",
    "company": "Scale AI",
    "ats": "greenhouse",
@@ -10739,6 +10813,58 @@
    "cycleSource": "title",
    "excerpt": "<p>At <strong>Scale</strong>, our mission is to develop reliable AI systems for the world's most important decisions. Our products provide the high-quality data and full-stack technologies that power the world's leading models, and help enterprises and governments build, deploy, and oversee AI applications that deliver",
    "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-waymo-8292367",
+   "company": "Waymo",
+   "ats": "greenhouse",
+   "title": "2027 Summer Intern, PhD, Research Scientist, Visual Reasoning",
+   "location": "Mountain View, CA, USA",
+   "regions": [
+    "us"
+   ],
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8292367",
+   "postedAt": "2026-10-19T11:58:23-04:00",
+   "department": "Pipeline (N/A)",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "ai-ml",
+   "industry": "tech",
+   "tags": [
+    "hardware"
+   ],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "<div class= content-intro ><p>Waymo is an autonomous driving technology company with the mission to be the world's most trusted driver. Since its start as the Google Self-Driving Car Project in 2009, Waymo has focused on building the Waymo Driver—The World's Most Experienced Driver™—to improve access to mobility while ",
+   "hasDeadlineHint": true
+  },
+  {
+   "id": "gh-waymo-8289816",
+   "company": "Waymo",
+   "ats": "greenhouse",
+   "title": "2027 Summer Intern, PhD, Research, Behavior Post-training",
+   "location": "Mountain View, CA, USA; San Francisco, CA, USA",
+   "regions": [
+    "us"
+   ],
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8289816",
+   "postedAt": "2026-10-19T11:56:12-04:00",
+   "department": "Pipeline (N/A)",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "other",
+   "industry": "tech",
+   "tags": [
+    "hardware"
+   ],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "<div class= content-intro ><p>Waymo is an autonomous driving technology company with the mission to be the world's most trusted driver. Since its start as the Google Self-Driving Car Project in 2009, Waymo has focused on building the Waymo Driver—The World's Most Experienced Driver™—to improve access to mobility while ",
+   "hasDeadlineHint": true
   },
   {
    "id": "gh-towerresearchcapital-8299894",
@@ -10844,6 +10970,32 @@
    "cycle": 2027,
    "cycleSource": "posting-date",
    "excerpt": "<p>Tower Research Capital est une société renommée de négociation quantitative fondée en 1998. Tower a fondé ses affaires en se basant sur une plateforme à haute performance et sur des équipes de négociation indépendantes. Nous avons plus de 25 ans d’expérience en innovation et une réputation de découvrir des occasions",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-waymo-8244128",
+   "company": "Waymo",
+   "ats": "greenhouse",
+   "title": "2027 Summer Intern, MS/PhD, Semantics",
+   "location": "Mountain View, California, USA",
+   "regions": [
+    "us"
+   ],
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8244128",
+   "postedAt": "2026-10-15T12:20:24-04:00",
+   "department": "Driver Intelligence (7LT)",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "other",
+   "industry": "tech",
+   "tags": [
+    "hardware"
+   ],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "<div class= content-intro ><p>Waymo is an autonomous driving technology company with the mission to be the world's most trusted driver. Since its start as the Google Self-Driving Car Project in 2009, Waymo has focused on building the Waymo Driver—The World's Most Experienced Driver™—to improve access to mobility while ",
    "hasDeadlineHint": false
   },
   {
@@ -11035,6 +11187,32 @@
    "hasDeadlineHint": false
   },
   {
+   "id": "gh-waymo-8279620",
+   "company": "Waymo",
+   "ats": "greenhouse",
+   "title": "2027 Summer Intern, MS/PhD, Machine Learning, Planning/Prediction",
+   "location": "Mountain View, CA, USA",
+   "regions": [
+    "us"
+   ],
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8279620",
+   "postedAt": "2026-10-13T17:16:06-04:00",
+   "department": "Pipeline (N/A)",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "ai-ml",
+   "industry": "tech",
+   "tags": [
+    "hardware"
+   ],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "<div class= content-intro ><p>Waymo is an autonomous driving technology company with the mission to be the world's most trusted driver. Since its start as the Google Self-Driving Car Project in 2009, Waymo has focused on building the Waymo Driver—The World's Most Experienced Driver™—to improve access to mobility while ",
+   "hasDeadlineHint": true
+  },
+  {
    "id": "gh-bitpanda-4999438101",
    "company": "Bitpanda",
    "ats": "greenhouse",
@@ -11165,6 +11343,32 @@
    "hasDeadlineHint": false
   },
   {
+   "id": "gh-waymo-8257006",
+   "company": "Waymo",
+   "ats": "greenhouse",
+   "title": "2027 Summer Intern, PhD, Research, Post Training",
+   "location": "Mountain View, CA, USA; San Francisco, CA, USA",
+   "regions": [
+    "us"
+   ],
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8257006",
+   "postedAt": "2026-10-09T19:25:21-04:00",
+   "department": "Pipeline (N/A)",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "other",
+   "industry": "tech",
+   "tags": [
+    "hardware"
+   ],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "<div class= content-intro ><p>Waymo is an autonomous driving technology company with the mission to be the world's most trusted driver. Since its start as the Google Self-Driving Car Project in 2009, Waymo has focused on building the Waymo Driver—The World's Most Experienced Driver™—to improve access to mobility while ",
+   "hasDeadlineHint": true
+  },
+  {
    "id": "gh-databricks-8843577002",
    "company": "Databricks",
    "ats": "greenhouse",
@@ -11214,32 +11418,6 @@
    "cycle": 2027,
    "cycleSource": "title",
    "excerpt": "<p>(P-1594)</p> <p>At Databricks, we are passionate about helping data teams solve the world's toughest problems — from making the next mode of transportation a reality to accelerating the development of medical breakthroughs. We do this by building and running the world's best data and AI infrastructure platform so ou",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-affirm-8011375003",
-   "company": "Affirm",
-   "ats": "greenhouse",
-   "title": "IT Engineer Intern (Summer 2027), Early Career",
-   "location": "San Francisco, California, United States",
-   "regions": [
-    "us"
-   ],
-   "url": "https://job-boards.greenhouse.io/affirm/jobs/8011375003",
-   "postedAt": "2026-10-09T17:47:29-04:00",
-   "department": "Information Security",
-   "kind": "internship",
-   "year": 2027,
-   "yearSource": "title",
-   "season": "summer",
-   "track": "engineering",
-   "industry": "tech",
-   "tags": [
-    "fintech"
-   ],
-   "cycle": 2027,
-   "cycleSource": "title",
-   "excerpt": "<div class= content-intro ><p>At Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most.</p></div><p>As an intern at Affirm, you will be a contributing member of our outstanding engineering team, and ",
    "hasDeadlineHint": false
   },
   {
@@ -11321,6 +11499,32 @@
    "cycleSource": "posting-date",
    "excerpt": "<p>Flow Traders is looking for a PhD Graduate Quantitative Researcher to join the quantitative trading team at our Amsterdam office. This is a unique opportunity to join a leading proprietary trading firm, working alongside some of the brightest minds in the industry. As a firm, we are committed to leveraging advances ",
    "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-waymo-8262154",
+   "company": "Waymo",
+   "ats": "greenhouse",
+   "title": "2027 Summer Intern, PhD, Machine Learning, Planning/Prediction",
+   "location": "Mountain View, CA, USA",
+   "regions": [
+    "us"
+   ],
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8262154",
+   "postedAt": "2026-10-08T14:41:58-04:00",
+   "department": "Pipeline (N/A)",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "ai-ml",
+   "industry": "tech",
+   "tags": [
+    "hardware"
+   ],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "<div class= content-intro ><p>Waymo is an autonomous driving technology company with the mission to be the world's most trusted driver. Since its start as the Google Self-Driving Car Project in 2009, Waymo has focused on building the Waymo Driver—The World's Most Experienced Driver™—to improve access to mobility while ",
+   "hasDeadlineHint": true
   },
   {
    "id": "gh-imc-4962456101",
@@ -11608,30 +11812,30 @@
    "hasDeadlineHint": false
   },
   {
-   "id": "gh-thirdbridge-4926968101",
-   "company": "Third Bridge",
+   "id": "gh-waymo-8257801",
+   "company": "Waymo",
    "ats": "greenhouse",
-   "title": "Associate Intern, Korean Speaker (2027년 졸업 예정자)",
-   "location": "Seoul",
+   "title": "2027 Summer Intern, MS/PhD,  Research, Perception Foundation Models",
+   "location": "Mountain View, CA, USA",
    "regions": [
-    "apac"
+    "us"
    ],
-   "url": "https://job-boards.eu.greenhouse.io/thirdbridge/jobs/4926968101?gh_jid=4926968101",
-   "postedAt": "2026-10-06T21:34:11-04:00",
-   "department": "Client Services Asia",
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8257801",
+   "postedAt": "2026-10-07T00:37:15-04:00",
+   "department": "Pipeline (N/A)",
    "kind": "internship",
    "year": 2027,
    "yearSource": "title",
    "season": "summer",
-   "track": "ai-ml",
-   "industry": "consulting",
+   "track": "other",
+   "industry": "tech",
    "tags": [
-    "research"
+    "hardware"
    ],
    "cycle": 2027,
    "cycleSource": "title",
-   "excerpt": "<div class= content-intro ><p><strong>Third Bridge </strong>is a leading global provider of expert insights, <strong>delivering the human intelligence top investment funds and Fortune 500s need to make high-stakes decisions</strong> with conviction.</p> <p>Founded in 2007 and powered by 1,500+ people worldwide, we <str",
-   "hasDeadlineHint": false
+   "excerpt": "<div class= content-intro ><p>Waymo is an autonomous driving technology company with the mission to be the world's most trusted driver. Since its start as the Google Self-Driving Car Project in 2009, Waymo has focused on building the Waymo Driver—The World's Most Experienced Driver™—to improve access to mobility while ",
+   "hasDeadlineHint": true
   },
   {
    "id": "gh-lyft-8817974002",
@@ -11657,58 +11861,6 @@
    "cycle": 2027,
    "cycleSource": "title",
    "excerpt": "<p>At Lyft, our purpose is to serve and connect. We aim to achieve this by cultivating a work environment where all team members belong and have the opportunity to thrive.</p> <p>With over half a billion rides and counting, Lyft is solving hard problems in a flourishing domain with a lot of data and creative solutions ",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-affirm-8010617003",
-   "company": "Affirm",
-   "ats": "greenhouse",
-   "title": "Software Engineer, Early Career (SF)",
-   "location": "San Francisco, California, United States",
-   "regions": [
-    "us"
-   ],
-   "url": "https://job-boards.greenhouse.io/affirm/jobs/8010617003",
-   "postedAt": "2026-10-06T15:57:18-04:00",
-   "department": "Checkout",
-   "kind": "early-career",
-   "year": null,
-   "yearSource": null,
-   "season": null,
-   "track": "engineering",
-   "industry": "tech",
-   "tags": [
-    "fintech"
-   ],
-   "cycle": 2027,
-   "cycleSource": "posting-date",
-   "excerpt": "<div class= content-intro ><p>At Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most.</p></div><p data-pm-slice= 1 1 [] >In our hybrid early career program, you’ll be paired with a tenured Affirmer",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-affirm-8008649003",
-   "company": "Affirm",
-   "ats": "greenhouse",
-   "title": "Software Engineer, Early Career (NYC)",
-   "location": "New York, New York, United States",
-   "regions": [
-    "us"
-   ],
-   "url": "https://job-boards.greenhouse.io/affirm/jobs/8008649003",
-   "postedAt": "2026-10-06T15:02:34-04:00",
-   "department": "Financial Platforms - Engineering",
-   "kind": "early-career",
-   "year": null,
-   "yearSource": null,
-   "season": null,
-   "track": "engineering",
-   "industry": "tech",
-   "tags": [
-    "fintech"
-   ],
-   "cycle": 2027,
-   "cycleSource": "posting-date",
-   "excerpt": "<div class= content-intro ><p>At Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most.</p></div><p data-pm-slice= 1 1 [] >In our hybrid early career program, you’ll be paired with a tenured Affirmer",
    "hasDeadlineHint": false
   },
   {
@@ -11791,6 +11943,32 @@
    "hasDeadlineHint": false
   },
   {
+   "id": "gh-waymo-8257205",
+   "company": "Waymo",
+   "ats": "greenhouse",
+   "title": "2027 Summer Intern, BS/MS/PhD, Software Engineer, Eval Data Infra",
+   "location": "Mountain View, CA, USA",
+   "regions": [
+    "us"
+   ],
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8257205",
+   "postedAt": "2026-10-05T15:44:22-04:00",
+   "department": "Pipeline (N/A)",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "engineering",
+   "industry": "tech",
+   "tags": [
+    "hardware"
+   ],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "<div class= content-intro ><p>Waymo is an autonomous driving technology company with the mission to be the world's most trusted driver. Since its start as the Google Self-Driving Car Project in 2009, Waymo has focused on building the Waymo Driver—The World's Most Experienced Driver™—to improve access to mobility while ",
+   "hasDeadlineHint": true
+  },
+  {
    "id": "gh-figma-6207801004",
    "company": "Figma",
    "ats": "greenhouse",
@@ -11867,32 +12045,6 @@
    "cycle": 2027,
    "cycleSource": "title",
    "excerpt": "<div class= content-intro ><p>Lincoln International, Inc. (NYSE: LCLN) is a trusted investment banking advisor to business owners and senior executives of leading private equity firms and their portfolio companies and to public and privately held companies. Our services include mergers and acquisitions advisory, privat",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-affirm-8011590003",
-   "company": "Affirm",
-   "ats": "greenhouse",
-   "title": "Software Engineer Intern (Summer 2027), Early Career",
-   "location": "San Francisco, California, United States",
-   "regions": [
-    "us"
-   ],
-   "url": "https://job-boards.greenhouse.io/affirm/jobs/8011590003",
-   "postedAt": "2026-10-02T17:54:11-04:00",
-   "department": "Consumer Engineering",
-   "kind": "internship",
-   "year": 2027,
-   "yearSource": "title",
-   "season": "summer",
-   "track": "engineering",
-   "industry": "tech",
-   "tags": [
-    "fintech"
-   ],
-   "cycle": 2027,
-   "cycleSource": "title",
-   "excerpt": "<div class= content-intro ><p>At Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most.</p></div><p data-pm-slice= 1 1 [] >Affirm is reinventing credit to make it more honest and friendly, giving con",
    "hasDeadlineHint": false
   },
   {
@@ -12261,6 +12413,32 @@
    "hasDeadlineHint": false
   },
   {
+   "id": "gh-waymo-8243556",
+   "company": "Waymo",
+   "ats": "greenhouse",
+   "title": "2027 Summer Intern, MS/PhD, Machine Learning, Driver Refinement Foundations",
+   "location": "Mountain View, CA, USA",
+   "regions": [
+    "us"
+   ],
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8243556",
+   "postedAt": "2026-10-01T11:38:02-04:00",
+   "department": "Pipeline (N/A)",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "ai-ml",
+   "industry": "tech",
+   "tags": [
+    "hardware"
+   ],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "<div class= content-intro ><p>Waymo is an autonomous driving technology company with the mission to be the world's most trusted driver. Since its start as the Google Self-Driving Car Project in 2009, Waymo has focused on building the Waymo Driver—The World's Most Experienced Driver™—to improve access to mobility while ",
+   "hasDeadlineHint": true
+  },
+  {
    "id": "gh-stripe-8194287",
    "company": "Stripe",
    "ats": "greenhouse",
@@ -12417,6 +12595,32 @@
    "cycleSource": "posting-date",
    "excerpt": "<p><strong>Please note: This role requires 3-5 years of full-time, post-graduation work experience. Students and recent grads should apply to our 2027 Graduate Software Engineer role.</strong></p> <p>Having the best technology drives our business. As a Software Engineer at IMC, you will drive the development of our cut",
    "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-waymo-8240198",
+   "company": "Waymo",
+   "ats": "greenhouse",
+   "title": "2027 Summer Intern, MS/PhD, Software Engineer, Onboard Developer Platform",
+   "location": "Mountain View, CA, USA",
+   "regions": [
+    "us"
+   ],
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8240198",
+   "postedAt": "2026-09-30T14:03:17-04:00",
+   "department": "Pipeline (N/A)",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "engineering",
+   "industry": "tech",
+   "tags": [
+    "hardware"
+   ],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "<div class= content-intro ><p>Waymo is an autonomous driving technology company with the mission to be the world's most trusted driver. Since its start as the Google Self-Driving Car Project in 2009, Waymo has focused on building the Waymo Driver—The World's Most Experienced Driver™—to improve access to mobility while ",
+   "hasDeadlineHint": true
   },
   {
    "id": "gh-stripe-8241260",
@@ -12759,6 +12963,84 @@
    "cycle": 2027,
    "cycleSource": "title",
    "excerpt": "<p>At Lyft, our purpose is to serve and connect. We aim to achieve this by cultivating a work environment where all team members belong and have the opportunity to thrive.</p> <div> <p>We are seeking a motivated, technical student to join our Corporate FinTech team as a Business Systems Engineer Intern. This internship",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-waymo-8237997",
+   "company": "Waymo",
+   "ats": "greenhouse",
+   "title": "2027 Summer Intern, PhD, Machine Learning Research, Planning/Prediction",
+   "location": "Mountain View, CA, USA",
+   "regions": [
+    "us"
+   ],
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8237997",
+   "postedAt": "2026-09-28T17:05:14-04:00",
+   "department": "Pipeline (N/A)",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "ai-ml",
+   "industry": "tech",
+   "tags": [
+    "hardware"
+   ],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "<div class= content-intro ><p>Waymo is an autonomous driving technology company with the mission to be the world's most trusted driver. Since its start as the Google Self-Driving Car Project in 2009, Waymo has focused on building the Waymo Driver—The World's Most Experienced Driver™—to improve access to mobility while ",
+   "hasDeadlineHint": true
+  },
+  {
+   "id": "gh-waymo-8234161",
+   "company": "Waymo",
+   "ats": "greenhouse",
+   "title": "2027 Summer Intern, MS/PhD, Software Engineering, Onboard Software Integrity",
+   "location": "Mountain View, CA, USA",
+   "regions": [
+    "us"
+   ],
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8234161",
+   "postedAt": "2026-09-25T17:55:21-04:00",
+   "department": "Pipeline (N/A)",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "engineering",
+   "industry": "tech",
+   "tags": [
+    "hardware"
+   ],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "<div class= content-intro ><p>Waymo is an autonomous driving technology company with the mission to be the world's most trusted driver. Since its start as the Google Self-Driving Car Project in 2009, Waymo has focused on building the Waymo Driver—The World's Most Experienced Driver™—to improve access to mobility while ",
+   "hasDeadlineHint": true
+  },
+  {
+   "id": "gh-waymo-8233746",
+   "company": "Waymo",
+   "ats": "greenhouse",
+   "title": "2027 Summer Intern, MS/PhD, Software Engineer, Sys Intel & Machine Learning",
+   "location": "Mountain View, CA, USA",
+   "regions": [
+    "us"
+   ],
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8233746",
+   "postedAt": "2026-09-25T17:01:50-04:00",
+   "department": "Pipeline (N/A)",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "ai-ml",
+   "industry": "tech",
+   "tags": [
+    "hardware"
+   ],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "<div class= content-intro ><p>Waymo is an autonomous driving technology company with the mission to be the world's most trusted driver. Since its start as the Google Self-Driving Car Project in 2009, Waymo has focused on building the Waymo Driver—The World's Most Experienced Driver™—to improve access to mobility while ",
    "hasDeadlineHint": false
   },
   {
@@ -13131,6 +13413,32 @@
    "hasDeadlineHint": false
   },
   {
+   "id": "gh-waymo-8221956",
+   "company": "Waymo",
+   "ats": "greenhouse",
+   "title": "2027 Summer Intern, PhD, Data Science",
+   "location": "Mountain View, CA, USA; San Francisco, CA, USA",
+   "regions": [
+    "us"
+   ],
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8221956",
+   "postedAt": "2026-09-22T18:02:12-04:00",
+   "department": "Pipeline (N/A)",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "other",
+   "industry": "tech",
+   "tags": [
+    "hardware"
+   ],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "<div class= content-intro ><p>Waymo is an autonomous driving technology company with the mission to be the world's most trusted driver. Since its start as the Google Self-Driving Car Project in 2009, Waymo has focused on building the Waymo Driver—The World's Most Experienced Driver™—to improve access to mobility while ",
+   "hasDeadlineHint": false
+  },
+  {
    "id": "gh-dvtrading-4736603005",
    "company": "DV Trading",
    "ats": "greenhouse",
@@ -13264,6 +13572,32 @@
    "cycleSource": "description",
    "excerpt": "<div class= content-intro ><p>Ready to do the most impactful work of your career? <a href= https://www.coinbase.com/?utm_campaign=mt_o_m_w_m_m__coi_0_jd-onchain utm_source=coinbase target= _blank >Coinbase</a> is building the future of finance for people, institutions and their agents, with one place to trade crypto, e",
    "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-waymo-8221851",
+   "company": "Waymo",
+   "ats": "greenhouse",
+   "title": "2027 Summer Intern, MS/PhD, Software/ML Engineer, Simulation",
+   "location": "Mountain View, California, USA",
+   "regions": [
+    "us"
+   ],
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8221851",
+   "postedAt": "2026-09-21T17:40:43-04:00",
+   "department": "Pipeline (N/A)",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "ai-ml",
+   "industry": "tech",
+   "tags": [
+    "hardware"
+   ],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "<div class= content-intro ><p>Waymo is an autonomous driving technology company with the mission to be the world's most trusted driver. Since its start as the Google Self-Driving Car Project in 2009, Waymo has focused on building the Waymo Driver—The World's Most Experienced Driver™—to improve access to mobility while ",
+   "hasDeadlineHint": true
   },
   {
    "id": "gh-figma-6200626004",
@@ -13451,6 +13785,32 @@
    "hasDeadlineHint": false
   },
   {
+   "id": "gh-waymo-8210138",
+   "company": "Waymo",
+   "ats": "greenhouse",
+   "title": "2027 Summer Intern, MS/PhD, Conflict Behavior",
+   "location": "Mountain View, California",
+   "regions": [
+    "us"
+   ],
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8210138",
+   "postedAt": "2026-09-17T14:43:59-04:00",
+   "department": "Pipeline (N/A)",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "other",
+   "industry": "tech",
+   "tags": [
+    "hardware"
+   ],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "<div class= content-intro ><p>Waymo is an autonomous driving technology company with the mission to be the world's most trusted driver. Since its start as the Google Self-Driving Car Project in 2009, Waymo has focused on building the Waymo Driver—The World's Most Experienced Driver™—to improve access to mobility while ",
+   "hasDeadlineHint": true
+  },
+  {
    "id": "gh-cloudflare-8199958",
    "company": "Cloudflare",
    "ats": "greenhouse",
@@ -13586,6 +13946,32 @@
    "hasDeadlineHint": false
   },
   {
+   "id": "gh-waymo-8198582",
+   "company": "Waymo",
+   "ats": "greenhouse",
+   "title": "2027 Summer Intern, MBA, Salesforce Product Owner",
+   "location": "Los Angeles, California, United States",
+   "regions": [
+    "us"
+   ],
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8198582",
+   "postedAt": "2026-09-15T14:51:38-04:00",
+   "department": "Pipeline (N/A)",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "other",
+   "industry": "tech",
+   "tags": [
+    "hardware"
+   ],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "<div class= content-intro ><p>Waymo is an autonomous driving technology company with the mission to be the world's most trusted driver. Since its start as the Google Self-Driving Car Project in 2009, Waymo has focused on building the Waymo Driver—The World's Most Experienced Driver™—to improve access to mobility while ",
+   "hasDeadlineHint": true
+  },
+  {
    "id": "gh-datadog-8203657",
    "company": "Datadog",
    "ats": "greenhouse",
@@ -13714,6 +14100,32 @@
    "cycleSource": "description",
    "excerpt": "<div class= content-intro ><h2>WHAT MAKES US EPIC?</h2> <p>At the core of Epic’s success are talented, passionate people. Epic prides itself on creating a collaborative, welcoming, and creative environment. Whether it’s building award-winning games or crafting engine technology that enables others to make visually stun",
    "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-waymo-8197014",
+   "company": "Waymo",
+   "ats": "greenhouse",
+   "title": "2027 Summer Intern, MBA, Strategic Finance",
+   "location": "San Francisco, California, United States",
+   "regions": [
+    "us"
+   ],
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8197014",
+   "postedAt": "2026-09-14T18:08:49-04:00",
+   "department": "Pipeline (N/A)",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "business",
+   "industry": "tech",
+   "tags": [
+    "hardware"
+   ],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "<div class= content-intro ><p>Waymo is an autonomous driving technology company with the mission to be the world's most trusted driver. Since its start as the Google Self-Driving Car Project in 2009, Waymo has focused on building the Waymo Driver—The World's Most Experienced Driver™—to improve access to mobility while ",
+   "hasDeadlineHint": true
   },
   {
    "id": "gh-fiveringsllc-5414190008",
@@ -14372,84 +14784,6 @@
    "hasDeadlineHint": false
   },
   {
-   "id": "gh-thirdbridge-4974650101",
-   "company": "Third Bridge",
-   "ats": "greenhouse",
-   "title": "Graduate Associate, Client Services (January 2027 Start)",
-   "location": "London",
-   "regions": [
-    "uk"
-   ],
-   "url": "https://job-boards.eu.greenhouse.io/thirdbridge/jobs/4974650101?gh_jid=4974650101",
-   "postedAt": "2026-09-11T10:13:27-04:00",
-   "department": "Client Services",
-   "kind": "graduate",
-   "year": 2027,
-   "yearSource": "title",
-   "season": null,
-   "track": "ai-ml",
-   "industry": "consulting",
-   "tags": [
-    "research"
-   ],
-   "cycle": 2027,
-   "cycleSource": "title",
-   "excerpt": "<div class= content-intro ><p><strong>Third Bridge </strong>is a leading global provider of expert insights, <strong>delivering the human intelligence top investment funds and Fortune 500s need to make high-stakes decisions</strong> with conviction.</p> <p>Founded in 2007 and powered by 1,500+ people worldwide, we <str",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-thirdbridge-4974644101",
-   "company": "Third Bridge",
-   "ats": "greenhouse",
-   "title": "Graduate Associate, Client Services - Italian Speaker (2027 Start)",
-   "location": "London",
-   "regions": [
-    "uk"
-   ],
-   "url": "https://job-boards.eu.greenhouse.io/thirdbridge/jobs/4974644101?gh_jid=4974644101",
-   "postedAt": "2026-09-11T10:11:49-04:00",
-   "department": "Client Services",
-   "kind": "graduate",
-   "year": 2027,
-   "yearSource": "title",
-   "season": null,
-   "track": "ai-ml",
-   "industry": "consulting",
-   "tags": [
-    "research"
-   ],
-   "cycle": 2027,
-   "cycleSource": "title",
-   "excerpt": "<div class= content-intro ><p><strong>Third Bridge </strong>is a leading global provider of expert insights, <strong>delivering the human intelligence top investment funds and Fortune 500s need to make high-stakes decisions</strong> with conviction.</p> <p>Founded in 2007 and powered by 1,500+ people worldwide, we <str",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-thirdbridge-4974641101",
-   "company": "Third Bridge",
-   "ats": "greenhouse",
-   "title": "Graduate Associate, Client Services - French Speaker (January Start)",
-   "location": "London",
-   "regions": [
-    "uk"
-   ],
-   "url": "https://job-boards.eu.greenhouse.io/thirdbridge/jobs/4974641101?gh_jid=4974641101",
-   "postedAt": "2026-09-11T10:10:42-04:00",
-   "department": "Client Services",
-   "kind": "graduate",
-   "year": null,
-   "yearSource": null,
-   "season": null,
-   "track": "ai-ml",
-   "industry": "consulting",
-   "tags": [
-    "research"
-   ],
-   "cycle": 2027,
-   "cycleSource": "posting-date",
-   "excerpt": "<div class= content-intro ><p><strong>Third Bridge </strong>is a leading global provider of expert insights, <strong>delivering the human intelligence top investment funds and Fortune 500s need to make high-stakes decisions</strong> with conviction.</p> <p>Founded in 2007 and powered by 1,500+ people worldwide, we <str",
-   "hasDeadlineHint": false
-  },
-  {
    "id": "gh-spacex-8766964002",
    "company": "SpaceX",
    "ats": "greenhouse",
@@ -14608,6 +14942,32 @@
    "cycle": 2027,
    "cycleSource": "description",
    "excerpt": "<div class= content-intro ><p>Ready to do the most impactful work of your career? <a href= https://www.coinbase.com/?utm_campaign=mt_o_m_w_m_m__coi_0_jd-onchain utm_source=coinbase target= _blank >Coinbase</a> is building the future of finance for people, institutions and their agents, with one place to trade crypto, e",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-verkada-5121488007",
+   "company": "Verkada",
+   "ats": "greenhouse",
+   "title": "Technical Support Engineer - University Graduate 2027",
+   "location": "San Mateo, CA United States",
+   "regions": [
+    "us"
+   ],
+   "url": "https://job-boards.greenhouse.io/verkada/jobs/5121488007",
+   "postedAt": "2026-09-08T19:51:01-04:00",
+   "department": "Technical Support Engineering",
+   "kind": "graduate",
+   "year": null,
+   "yearSource": null,
+   "season": null,
+   "track": "engineering",
+   "industry": "tech",
+   "tags": [
+    "hardware"
+   ],
+   "cycle": 2027,
+   "cycleSource": "posting-date",
+   "excerpt": "<div class= content-intro ><h3><strong>Who We Are</strong></h3> <p>Verkada is transforming how organizations protect their people and places with an integrated, privacy-sensitive AI-powered platform that includes solutions for video security, access control, air quality sensors, alarms, intercoms, and visitor managemen",
    "hasDeadlineHint": false
   },
   {
@@ -14854,6 +15214,32 @@
    "hasDeadlineHint": false
   },
   {
+   "id": "gh-verkada-5056164007",
+   "company": "Verkada",
+   "ats": "greenhouse",
+   "title": "Technical Support Engineering Intern - Spring 2027",
+   "location": "San Mateo, CA United States",
+   "regions": [
+    "us"
+   ],
+   "url": "https://job-boards.greenhouse.io/verkada/jobs/5056164007",
+   "postedAt": "2026-09-08T17:55:09-04:00",
+   "department": "Technical Support Engineering",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "spring",
+   "track": "engineering",
+   "industry": "tech",
+   "tags": [
+    "hardware"
+   ],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "<div class= content-intro ><h3><strong>Who We Are</strong></h3> <p>Verkada is transforming how organizations protect their people and places with an integrated, privacy-sensitive AI-powered platform that includes solutions for video security, access control, air quality sensors, alarms, intercoms, and visitor managemen",
+   "hasDeadlineHint": false
+  },
+  {
    "id": "gh-spacex-8743362002",
    "company": "SpaceX",
    "ats": "greenhouse",
@@ -14877,136 +15263,6 @@
    "cycle": 2027,
    "cycleSource": "posting-date",
    "excerpt": "<div class= content-intro ><p>SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.</p></div>",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-thirdbridge-4971073101",
-   "company": "Third Bridge",
-   "ats": "greenhouse",
-   "title": "Graduate Associate, Client Services - Polish Speaker",
-   "location": "London",
-   "regions": [
-    "uk"
-   ],
-   "url": "https://job-boards.eu.greenhouse.io/thirdbridge/jobs/4971073101?gh_jid=4971073101",
-   "postedAt": "2026-09-08T11:33:27-04:00",
-   "department": "Client Services",
-   "kind": "graduate",
-   "year": null,
-   "yearSource": null,
-   "season": null,
-   "track": "ai-ml",
-   "industry": "consulting",
-   "tags": [
-    "research"
-   ],
-   "cycle": 2027,
-   "cycleSource": "posting-date",
-   "excerpt": "<div class= content-intro ><p><strong>Third Bridge </strong>is a leading global provider of expert insights, <strong>delivering the human intelligence top investment funds and Fortune 500s need to make high-stakes decisions</strong> with conviction.</p> <p>Founded in 2007 and powered by 1,500+ people worldwide, we <str",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-thirdbridge-4971060101",
-   "company": "Third Bridge",
-   "ats": "greenhouse",
-   "title": "Graduate Associate, Client Services - Italian Speaker (January 2027 Start)",
-   "location": "London",
-   "regions": [
-    "uk"
-   ],
-   "url": "https://job-boards.eu.greenhouse.io/thirdbridge/jobs/4971060101?gh_jid=4971060101",
-   "postedAt": "2026-09-08T11:29:30-04:00",
-   "department": "Client Services",
-   "kind": "graduate",
-   "year": 2027,
-   "yearSource": "title",
-   "season": null,
-   "track": "ai-ml",
-   "industry": "consulting",
-   "tags": [
-    "research"
-   ],
-   "cycle": 2027,
-   "cycleSource": "title",
-   "excerpt": "<div class= content-intro ><p><strong>Third Bridge </strong>is a leading global provider of expert insights, <strong>delivering the human intelligence top investment funds and Fortune 500s need to make high-stakes decisions</strong> with conviction.</p> <p>Founded in 2007 and powered by 1,500+ people worldwide, we <str",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-thirdbridge-4971064101",
-   "company": "Third Bridge",
-   "ats": "greenhouse",
-   "title": "Graduate Associate, Client Services - Italian Speaker",
-   "location": "London",
-   "regions": [
-    "uk"
-   ],
-   "url": "https://job-boards.eu.greenhouse.io/thirdbridge/jobs/4971064101?gh_jid=4971064101",
-   "postedAt": "2026-09-08T11:29:28-04:00",
-   "department": "Client Services",
-   "kind": "graduate",
-   "year": null,
-   "yearSource": null,
-   "season": null,
-   "track": "ai-ml",
-   "industry": "consulting",
-   "tags": [
-    "research"
-   ],
-   "cycle": 2027,
-   "cycleSource": "posting-date",
-   "excerpt": "<div class= content-intro ><p><strong>Third Bridge </strong>is a leading global provider of expert insights, <strong>delivering the human intelligence top investment funds and Fortune 500s need to make high-stakes decisions</strong> with conviction.</p> <p>Founded in 2007 and powered by 1,500+ people worldwide, we <str",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-thirdbridge-4971054101",
-   "company": "Third Bridge",
-   "ats": "greenhouse",
-   "title": "Graduate Associate, Client Services - German Speaker",
-   "location": "London",
-   "regions": [
-    "uk"
-   ],
-   "url": "https://job-boards.eu.greenhouse.io/thirdbridge/jobs/4971054101?gh_jid=4971054101",
-   "postedAt": "2026-09-08T11:27:23-04:00",
-   "department": "Client Services",
-   "kind": "graduate",
-   "year": null,
-   "yearSource": null,
-   "season": null,
-   "track": "ai-ml",
-   "industry": "consulting",
-   "tags": [
-    "research"
-   ],
-   "cycle": 2027,
-   "cycleSource": "posting-date",
-   "excerpt": "<div class= content-intro ><p><strong>Third Bridge </strong>is a leading global provider of expert insights, <strong>delivering the human intelligence top investment funds and Fortune 500s need to make high-stakes decisions</strong> with conviction.</p> <p>Founded in 2007 and powered by 1,500+ people worldwide, we <str",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-thirdbridge-4971031101",
-   "company": "Third Bridge",
-   "ats": "greenhouse",
-   "title": "Graduate Associate, Client Services - French Speaker",
-   "location": "London",
-   "regions": [
-    "uk"
-   ],
-   "url": "https://job-boards.eu.greenhouse.io/thirdbridge/jobs/4971031101?gh_jid=4971031101",
-   "postedAt": "2026-09-08T11:19:46-04:00",
-   "department": "Client Services",
-   "kind": "graduate",
-   "year": null,
-   "yearSource": null,
-   "season": null,
-   "track": "ai-ml",
-   "industry": "consulting",
-   "tags": [
-    "research"
-   ],
-   "cycle": 2027,
-   "cycleSource": "posting-date",
-   "excerpt": "<div class= content-intro ><p><strong>Third Bridge </strong>is a leading global provider of expert insights, <strong>delivering the human intelligence top investment funds and Fortune 500s need to make high-stakes decisions</strong> with conviction.</p> <p>Founded in 2007 and powered by 1,500+ people worldwide, we <str",
    "hasDeadlineHint": false
   },
   {
@@ -15527,6 +15783,32 @@
    "cycleSource": "posting-date",
    "excerpt": "About BlaBlaCar BlaBlaCar is the world’s leading community-based travel app enabling 40 million active members to share rides across 41 countries each year. Its technology matches drivers with empty seats with passengers heading the same way, so they can share the cost of the trip. BlaBlaCar’s mission is to be the go-t",
    "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-waymo-8165014",
+   "company": "Waymo",
+   "ats": "greenhouse",
+   "title": "2027 Summer Intern, MBA, Operations Planning",
+   "location": "San Francisco, California, United States",
+   "regions": [
+    "us"
+   ],
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8165014",
+   "postedAt": "2026-09-01T12:19:08-04:00",
+   "department": "Pipeline (N/A)",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "business",
+   "industry": "tech",
+   "tags": [
+    "hardware"
+   ],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "<div class= content-intro ><p>Waymo is an autonomous driving technology company with the mission to be the world's most trusted driver. Since its start as the Google Self-Driving Car Project in 2009, Waymo has focused on building the Waymo Driver—The World's Most Experienced Driver™—to improve access to mobility while ",
+   "hasDeadlineHint": true
   },
   {
    "id": "gh-towerresearchcapital-8168750",
@@ -16077,6 +16359,136 @@
    "hasDeadlineHint": false
   },
   {
+   "id": "gh-verkada-5219131007",
+   "company": "Verkada",
+   "ats": "greenhouse",
+   "title": "Mobile Software Engineering Intern 2027",
+   "location": "San Mateo, CA United States",
+   "regions": [
+    "us"
+   ],
+   "url": "https://job-boards.greenhouse.io/verkada/jobs/5219131007",
+   "postedAt": "2026-08-25T14:12:17-04:00",
+   "department": "Software - Early Careers",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "engineering",
+   "industry": "tech",
+   "tags": [
+    "hardware"
+   ],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "<div class= content-intro ><h3><strong>Who We Are</strong></h3> <p>Verkada is transforming how organizations protect their people and places with an integrated, privacy-sensitive AI-powered platform that includes solutions for video security, access control, air quality sensors, alarms, intercoms, and visitor managemen",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-verkada-5213881007",
+   "company": "Verkada",
+   "ats": "greenhouse",
+   "title": "Security Software Engineering Intern 2027",
+   "location": "San Mateo, CA United States",
+   "regions": [
+    "us"
+   ],
+   "url": "https://job-boards.greenhouse.io/verkada/jobs/5213881007",
+   "postedAt": "2026-08-25T14:12:08-04:00",
+   "department": "Software - Early Careers",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "engineering",
+   "industry": "tech",
+   "tags": [
+    "hardware"
+   ],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "<div class= content-intro ><h3><strong>Who We Are</strong></h3> <p>Verkada is transforming how organizations protect their people and places with an integrated, privacy-sensitive AI-powered platform that includes solutions for video security, access control, air quality sensors, alarms, intercoms, and visitor managemen",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-verkada-5210942007",
+   "company": "Verkada",
+   "ats": "greenhouse",
+   "title": "Frontend Software Engineering Intern 2027",
+   "location": "San Mateo, CA United States",
+   "regions": [
+    "us"
+   ],
+   "url": "https://job-boards.greenhouse.io/verkada/jobs/5210942007",
+   "postedAt": "2026-08-25T14:12:05-04:00",
+   "department": "Software - Early Careers",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "engineering",
+   "industry": "tech",
+   "tags": [
+    "hardware"
+   ],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "<div class= content-intro ><h3><strong>Who We Are</strong></h3> <p>Verkada is transforming how organizations protect their people and places with an integrated, privacy-sensitive AI-powered platform that includes solutions for video security, access control, air quality sensors, alarms, intercoms, and visitor managemen",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-verkada-5211595007",
+   "company": "Verkada",
+   "ats": "greenhouse",
+   "title": "Embedded Software Engineering Intern 2027",
+   "location": "San Mateo, CA United States",
+   "regions": [
+    "us"
+   ],
+   "url": "https://job-boards.greenhouse.io/verkada/jobs/5211595007",
+   "postedAt": "2026-08-25T14:12:01-04:00",
+   "department": "Software - Early Careers",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "engineering",
+   "industry": "tech",
+   "tags": [
+    "hardware"
+   ],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "<div class= content-intro ><h3><strong>Who We Are</strong></h3> <p>Verkada is transforming how organizations protect their people and places with an integrated, privacy-sensitive AI-powered platform that includes solutions for video security, access control, air quality sensors, alarms, intercoms, and visitor managemen",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-verkada-5210813007",
+   "company": "Verkada",
+   "ats": "greenhouse",
+   "title": "Backend Software Engineering Intern 2027",
+   "location": "San Mateo, CA United States",
+   "regions": [
+    "us"
+   ],
+   "url": "https://job-boards.greenhouse.io/verkada/jobs/5210813007",
+   "postedAt": "2026-08-25T14:11:57-04:00",
+   "department": "Software - Early Careers",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "engineering",
+   "industry": "tech",
+   "tags": [
+    "hardware"
+   ],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "<div class= content-intro ><h3><strong>Who We Are</strong></h3> <p>Verkada is transforming how organizations protect their people and places with an integrated, privacy-sensitive AI-powered platform that includes solutions for video security, access control, air quality sensors, alarms, intercoms, and visitor managemen",
+   "hasDeadlineHint": false
+  },
+  {
    "id": "gh-flowtraders-8156203",
    "company": "Flow Traders",
    "ats": "greenhouse",
@@ -16127,6 +16539,32 @@
    "cycle": 2027,
    "cycleSource": "title",
    "excerpt": "<p><strong>ROLE OVERVIEW</strong></p> <p>Our Machine Learning Internship is designed for curious, ambitious researchers who want to apply machine learning to complex, real-world problems. Over 10–12 weeks, you'll work alongside experienced researchers and mentors to develop models, analyze large-scale datasets, and con",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-alphasights-8152244",
+   "company": "AlphaSights",
+   "ats": "greenhouse",
+   "title": "Summer Internship Program, Client Service (2027 Start)",
+   "location": "Hong Kong",
+   "regions": [
+    "apac"
+   ],
+   "url": "https://www.alphasights.com/careers/open-roles?gh_jid=8152244",
+   "postedAt": "2026-08-24T05:52:39-04:00",
+   "department": "Client Service",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "banking",
+   "industry": "consulting",
+   "tags": [
+    "expert-network"
+   ],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "<p>Looking for an internship with commercial frontline responsibility and the opportunity to work on live client projects? Do you seek to have immediate personal impact? If so, our Summer Associate program is the right choice for you.</p> <p> </p> <p><strong>Program</strong> <strong>Duration</strong>: 10 weeks (June 14",
    "hasDeadlineHint": false
   },
   {
@@ -18962,268 +19400,6 @@
    "hasDeadlineHint": false
   },
   {
-   "id": "gh-thirdbridge-4921782101",
-   "company": "Third Bridge",
-   "ats": "greenhouse",
-   "title": "Graduate Associate, Client Services (m/w/d) - 2027 Startdaten",
-   "location": "Munich",
-   "regions": [
-    "europe",
-    "germany"
-   ],
-   "url": "https://job-boards.eu.greenhouse.io/thirdbridge/jobs/4921782101?gh_jid=4921782101",
-   "postedAt": "2026-07-07T12:15:13-04:00",
-   "department": "Client Services",
-   "kind": "graduate",
-   "year": 2027,
-   "yearSource": "title",
-   "season": null,
-   "track": "ai-ml",
-   "industry": "consulting",
-   "tags": [
-    "research"
-   ],
-   "cycle": 2027,
-   "cycleSource": "title",
-   "excerpt": "<div class= content-intro ><p><strong>Third Bridge </strong>is a leading global provider of expert insights, <strong>delivering the human intelligence top investment funds and Fortune 500s need to make high-stakes decisions</strong> with conviction.</p> <p>Founded in 2007 and powered by 1,500+ people worldwide, we <str",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-thirdbridge-4921781101",
-   "company": "Third Bridge",
-   "ats": "greenhouse",
-   "title": "Graduate Associate, Client Services (m/f/d) - 2027 Start",
-   "location": "Munich",
-   "regions": [
-    "europe",
-    "germany"
-   ],
-   "url": "https://job-boards.eu.greenhouse.io/thirdbridge/jobs/4921781101?gh_jid=4921781101",
-   "postedAt": "2026-07-07T12:14:47-04:00",
-   "department": "Client Services",
-   "kind": "graduate",
-   "year": 2027,
-   "yearSource": "title",
-   "season": null,
-   "track": "ai-ml",
-   "industry": "consulting",
-   "tags": [
-    "research"
-   ],
-   "cycle": 2027,
-   "cycleSource": "title",
-   "excerpt": "<div class= content-intro ><p><strong>Third Bridge </strong>is a leading global provider of expert insights, <strong>delivering the human intelligence top investment funds and Fortune 500s need to make high-stakes decisions</strong> with conviction.</p> <p>Founded in 2007 and powered by 1,500+ people worldwide, we <str",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-thirdbridge-4921767101",
-   "company": "Third Bridge",
-   "ats": "greenhouse",
-   "title": "Graduate Associate, Client Services - Polish Speaker (2027 Start)",
-   "location": "London",
-   "regions": [
-    "uk"
-   ],
-   "url": "https://job-boards.eu.greenhouse.io/thirdbridge/jobs/4921767101?gh_jid=4921767101",
-   "postedAt": "2026-07-07T12:10:25-04:00",
-   "department": "Client Services",
-   "kind": "graduate",
-   "year": 2027,
-   "yearSource": "title",
-   "season": null,
-   "track": "ai-ml",
-   "industry": "consulting",
-   "tags": [
-    "research"
-   ],
-   "cycle": 2027,
-   "cycleSource": "title",
-   "excerpt": "<div class= content-intro ><p><strong>Third Bridge </strong>is a leading global provider of expert insights, <strong>delivering the human intelligence top investment funds and Fortune 500s need to make high-stakes decisions</strong> with conviction.</p> <p>Founded in 2007 and powered by 1,500+ people worldwide, we <str",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-thirdbridge-4921766101",
-   "company": "Third Bridge",
-   "ats": "greenhouse",
-   "title": "Graduate Associate, Client Services - Swedish Speaker (2027 Start)",
-   "location": "London",
-   "regions": [
-    "uk"
-   ],
-   "url": "https://job-boards.eu.greenhouse.io/thirdbridge/jobs/4921766101?gh_jid=4921766101",
-   "postedAt": "2026-07-07T12:09:53-04:00",
-   "department": "Client Services",
-   "kind": "graduate",
-   "year": 2027,
-   "yearSource": "title",
-   "season": null,
-   "track": "ai-ml",
-   "industry": "consulting",
-   "tags": [
-    "research"
-   ],
-   "cycle": 2027,
-   "cycleSource": "title",
-   "excerpt": "<div class= content-intro ><p><strong>Third Bridge </strong>is a leading global provider of expert insights, <strong>delivering the human intelligence top investment funds and Fortune 500s need to make high-stakes decisions</strong> with conviction.</p> <p>Founded in 2007 and powered by 1,500+ people worldwide, we <str",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-thirdbridge-4921765101",
-   "company": "Third Bridge",
-   "ats": "greenhouse",
-   "title": "Graduate Associate, Client Services - Norwegian Speaker (2027 Start)",
-   "location": "London",
-   "regions": [
-    "uk"
-   ],
-   "url": "https://job-boards.eu.greenhouse.io/thirdbridge/jobs/4921765101?gh_jid=4921765101",
-   "postedAt": "2026-07-07T12:09:52-04:00",
-   "department": "Client Services",
-   "kind": "graduate",
-   "year": 2027,
-   "yearSource": "title",
-   "season": null,
-   "track": "ai-ml",
-   "industry": "consulting",
-   "tags": [
-    "research"
-   ],
-   "cycle": 2027,
-   "cycleSource": "title",
-   "excerpt": "<div class= content-intro ><p><strong>Third Bridge </strong>is a leading global provider of expert insights, <strong>delivering the human intelligence top investment funds and Fortune 500s need to make high-stakes decisions</strong> with conviction.</p> <p>Founded in 2007 and powered by 1,500+ people worldwide, we <str",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-thirdbridge-4921763101",
-   "company": "Third Bridge",
-   "ats": "greenhouse",
-   "title": "Graduate Associate, Client Services - Nordic Languages Speaker (2027 Start)",
-   "location": "London",
-   "regions": [
-    "uk"
-   ],
-   "url": "https://job-boards.eu.greenhouse.io/thirdbridge/jobs/4921763101?gh_jid=4921763101",
-   "postedAt": "2026-07-07T12:09:51-04:00",
-   "department": "Client Services",
-   "kind": "graduate",
-   "year": 2027,
-   "yearSource": "title",
-   "season": null,
-   "track": "ai-ml",
-   "industry": "consulting",
-   "tags": [
-    "research"
-   ],
-   "cycle": 2027,
-   "cycleSource": "title",
-   "excerpt": "<div class= content-intro ><p><strong>Third Bridge </strong>is a leading global provider of expert insights, <strong>delivering the human intelligence top investment funds and Fortune 500s need to make high-stakes decisions</strong> with conviction.</p> <p>Founded in 2007 and powered by 1,500+ people worldwide, we <str",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-thirdbridge-4921762101",
-   "company": "Third Bridge",
-   "ats": "greenhouse",
-   "title": "Graduate Associate, Client Services - Danish Speaker (2027 Start)",
-   "location": "London",
-   "regions": [
-    "uk"
-   ],
-   "url": "https://job-boards.eu.greenhouse.io/thirdbridge/jobs/4921762101?gh_jid=4921762101",
-   "postedAt": "2026-07-07T12:09:50-04:00",
-   "department": "Client Services",
-   "kind": "graduate",
-   "year": 2027,
-   "yearSource": "title",
-   "season": null,
-   "track": "ai-ml",
-   "industry": "consulting",
-   "tags": [
-    "research"
-   ],
-   "cycle": 2027,
-   "cycleSource": "title",
-   "excerpt": "<div class= content-intro ><p><strong>Third Bridge </strong>is a leading global provider of expert insights, <strong>delivering the human intelligence top investment funds and Fortune 500s need to make high-stakes decisions</strong> with conviction.</p> <p>Founded in 2007 and powered by 1,500+ people worldwide, we <str",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-thirdbridge-4921757101",
-   "company": "Third Bridge",
-   "ats": "greenhouse",
-   "title": "Graduate Associate, Client Services (2027 Start)",
-   "location": "London",
-   "regions": [
-    "uk"
-   ],
-   "url": "https://job-boards.eu.greenhouse.io/thirdbridge/jobs/4921757101?gh_jid=4921757101",
-   "postedAt": "2026-07-07T12:07:44-04:00",
-   "department": "Client Services",
-   "kind": "graduate",
-   "year": 2027,
-   "yearSource": "title",
-   "season": null,
-   "track": "ai-ml",
-   "industry": "consulting",
-   "tags": [
-    "research"
-   ],
-   "cycle": 2027,
-   "cycleSource": "title",
-   "excerpt": "<div class= content-intro ><p><strong>Third Bridge </strong>is a leading global provider of expert insights, <strong>delivering the human intelligence top investment funds and Fortune 500s need to make high-stakes decisions</strong> with conviction.</p> <p>Founded in 2007 and powered by 1,500+ people worldwide, we <str",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-thirdbridge-4921748101",
-   "company": "Third Bridge",
-   "ats": "greenhouse",
-   "title": "Graduate Associate, Client Services - German Speaker (2027 Start)",
-   "location": "London",
-   "regions": [
-    "uk"
-   ],
-   "url": "https://job-boards.eu.greenhouse.io/thirdbridge/jobs/4921748101?gh_jid=4921748101",
-   "postedAt": "2026-07-07T12:06:05-04:00",
-   "department": "Client Services",
-   "kind": "graduate",
-   "year": 2027,
-   "yearSource": "title",
-   "season": null,
-   "track": "ai-ml",
-   "industry": "consulting",
-   "tags": [
-    "research"
-   ],
-   "cycle": 2027,
-   "cycleSource": "title",
-   "excerpt": "<div class= content-intro ><p><strong>Third Bridge </strong>is a leading global provider of expert insights, <strong>delivering the human intelligence top investment funds and Fortune 500s need to make high-stakes decisions</strong> with conviction.</p> <p>Founded in 2007 and powered by 1,500+ people worldwide, we <str",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-thirdbridge-4921747101",
-   "company": "Third Bridge",
-   "ats": "greenhouse",
-   "title": "Graduate Associate, Client Services - French Speaker (2027 Start)",
-   "location": "London",
-   "regions": [
-    "uk"
-   ],
-   "url": "https://job-boards.eu.greenhouse.io/thirdbridge/jobs/4921747101?gh_jid=4921747101",
-   "postedAt": "2026-07-07T12:05:29-04:00",
-   "department": "Client Services",
-   "kind": "graduate",
-   "year": 2027,
-   "yearSource": "title",
-   "season": null,
-   "track": "ai-ml",
-   "industry": "consulting",
-   "tags": [
-    "research"
-   ],
-   "cycle": 2027,
-   "cycleSource": "title",
-   "excerpt": "<div class= content-intro ><p><strong>Third Bridge </strong>is a leading global provider of expert insights, <strong>delivering the human intelligence top investment funds and Fortune 500s need to make high-stakes decisions</strong> with conviction.</p> <p>Founded in 2007 and powered by 1,500+ people worldwide, we <str",
-   "hasDeadlineHint": false
-  },
-  {
    "id": "gh-spacex-8622574002",
    "company": "SpaceX",
    "ats": "greenhouse",
@@ -19730,58 +19906,6 @@
    "hasDeadlineHint": false
   },
   {
-   "id": "gh-thirdbridge-4905492101",
-   "company": "Third Bridge",
-   "ats": "greenhouse",
-   "title": "Client Services Intern, Japan Team (Shanghai Based)",
-   "location": "Shanghai",
-   "regions": [
-    "apac"
-   ],
-   "url": "https://job-boards.eu.greenhouse.io/thirdbridge/jobs/4905492101?gh_jid=4905492101",
-   "postedAt": "2026-06-28T21:00:18-04:00",
-   "department": "Client Services Asia",
-   "kind": "internship",
-   "year": null,
-   "yearSource": null,
-   "season": "summer",
-   "track": "ai-ml",
-   "industry": "consulting",
-   "tags": [
-    "research"
-   ],
-   "cycle": 2027,
-   "cycleSource": "posting-date",
-   "excerpt": "<div class= content-intro ><p><strong>Third Bridge </strong>is a leading global provider of expert insights, <strong>delivering the human intelligence top investment funds and Fortune 500s need to make high-stakes decisions</strong> with conviction.</p> <p>Founded in 2007 and powered by 1,500+ people worldwide, we <str",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-thirdbridge-4908859101",
-   "company": "Third Bridge",
-   "ats": "greenhouse",
-   "title": "Associate Intern, Client Services- Japanese Speaker (2028 Graduate)",
-   "location": "Tokyo",
-   "regions": [
-    "apac"
-   ],
-   "url": "https://job-boards.eu.greenhouse.io/thirdbridge/jobs/4908859101?gh_jid=4908859101",
-   "postedAt": "2026-06-26T02:28:31-04:00",
-   "department": "Client Services Asia",
-   "kind": "internship",
-   "year": 2027,
-   "yearSource": "description",
-   "season": "summer",
-   "track": "ai-ml",
-   "industry": "consulting",
-   "tags": [
-    "research"
-   ],
-   "cycle": 2027,
-   "cycleSource": "description",
-   "excerpt": "<div class= content-intro ><p><strong>Third Bridge </strong>is a leading global provider of expert insights, <strong>delivering the human intelligence top investment funds and Fortune 500s need to make high-stakes decisions</strong> with conviction.</p> <p>Founded in 2007 and powered by 1,500+ people worldwide, we <str",
-   "hasDeadlineHint": false
-  },
-  {
    "id": "lv-palantir-95e0d2b0-437a-4096-a5c6-0f247f426c90",
    "company": "Palantir",
    "ats": "lever",
@@ -19937,6 +20061,32 @@
    "cycle": 2027,
    "cycleSource": "posting-date",
    "excerpt": "A World-Changing Company Palantir builds the world’s leading software for data-driven decisions and operations. By bringing the right data to the people who need it, our platforms empower our partners to develop lifesaving drugs, forecast supply chain disruptions, locate missing children, and more. The Role Forward Dep",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-verkada-5162206007",
+   "company": "Verkada",
+   "ats": "greenhouse",
+   "title": "Technical Support Engineer - Industrial Placement 2027 (12-months)",
+   "location": "London",
+   "regions": [
+    "uk"
+   ],
+   "url": "https://job-boards.greenhouse.io/verkada/jobs/5162206007",
+   "postedAt": "2026-06-15T06:33:21-04:00",
+   "department": "Technical Support Engineering",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "engineering",
+   "industry": "tech",
+   "tags": [
+    "hardware"
+   ],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "<div class= content-intro ><h3><strong>Who We Are</strong></h3> <p>Verkada is transforming how organizations protect their people and places with an integrated, privacy-sensitive AI-powered platform that includes solutions for video security, access control, air quality sensors, alarms, intercoms, and visitor managemen",
    "hasDeadlineHint": false
   },
   {
@@ -20150,6 +20300,84 @@
    "hasDeadlineHint": true
   },
   {
+   "id": "gh-alphasights-7909594",
+   "company": "AlphaSights",
+   "ats": "greenhouse",
+   "title": "Summer Associate, Client Service, Portuguese Speaker 2027",
+   "location": "San Francisco",
+   "regions": [
+    "us"
+   ],
+   "url": "https://www.alphasights.com/careers/open-roles?gh_jid=7909594",
+   "postedAt": "2026-05-15T12:16:57-04:00",
+   "department": "Client Service",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "banking",
+   "industry": "consulting",
+   "tags": [
+    "expert-network"
+   ],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "<p><strong>Location: </strong>San Francisco</p> <p><strong>Start date:</strong> June 7, 2027</p> <p><strong>End date:</strong> August 13, 2027</p> <p><strong>Duration:</strong> 10 weeks</p> <p>Looking for an internship with commercial frontline responsibility and the opportunity to work on live client projects? Do you ",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-alphasights-7909518",
+   "company": "AlphaSights",
+   "ats": "greenhouse",
+   "title": "Summer Associate, Client Service, Mandarin Speaker, 2027",
+   "location": "New York",
+   "regions": [
+    "us"
+   ],
+   "url": "https://www.alphasights.com/careers/open-roles?gh_jid=7909518",
+   "postedAt": "2026-05-15T12:15:48-04:00",
+   "department": "Client Service",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "banking",
+   "industry": "consulting",
+   "tags": [
+    "expert-network"
+   ],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "<p><strong>Location:</strong> New York</p> <p><strong>Start date:</strong> June 7, 2027</p> <p><strong>End date:</strong> August 13, 2027</p> <p><strong>Duration:</strong> 10 weeks</p> <p>Looking for an internship with commercial frontline responsibility and the opportunity to work on live client projects? Do you seek ",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-alphasights-7909510",
+   "company": "AlphaSights",
+   "ats": "greenhouse",
+   "title": "Summer Associate, Client Service, Portuguese Speaker 2027",
+   "location": "New York",
+   "regions": [
+    "us"
+   ],
+   "url": "https://www.alphasights.com/careers/open-roles?gh_jid=7909510",
+   "postedAt": "2026-05-15T12:15:35-04:00",
+   "department": "Client Service",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "banking",
+   "industry": "consulting",
+   "tags": [
+    "expert-network"
+   ],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "<p><strong>Location:</strong> New York</p> <p><strong>Start date:</strong> June 7, 2027</p> <p><strong>End date:</strong> August 13, 2027</p> <p><strong>Duration:</strong> 10 weeks</p> <p>Looking for an internship with commercial frontline responsibility and the opportunity to work on live client projects? Do you seek ",
+   "hasDeadlineHint": false
+  },
+  {
    "id": "gh-squarepointcapital-7905463",
    "company": "Squarepoint Capital",
    "ats": "greenhouse",
@@ -20204,6 +20432,32 @@
    "hasDeadlineHint": false
   },
   {
+   "id": "gh-alphasights-7874762",
+   "company": "AlphaSights",
+   "ats": "greenhouse",
+   "title": "Summer Associate, Client Service, 2027",
+   "location": "San Francisco",
+   "regions": [
+    "us"
+   ],
+   "url": "https://www.alphasights.com/careers/open-roles?gh_jid=7874762",
+   "postedAt": "2026-05-01T12:23:07-04:00",
+   "department": "Client Service",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "banking",
+   "industry": "consulting",
+   "tags": [
+    "expert-network"
+   ],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "<p><strong>Location: </strong>San Francisco</p> <p><strong>Start date:</strong> June 7, 2027</p> <p><strong>End date:</strong> August 13, 2027</p> <p><strong>Duration:</strong> 10 weeks</p> <p>Looking for an internship with commercial frontline responsibility and the opportunity to work on live client projects? Do you ",
+   "hasDeadlineHint": false
+  },
+  {
    "id": "gh-alphasights-7872333",
    "company": "AlphaSights",
    "ats": "greenhouse",
@@ -20227,6 +20481,32 @@
    "cycle": 2027,
    "cycleSource": "title",
    "excerpt": "<p><strong>Location:</strong> New York</p> <p><strong>Start date:</strong> June 7, 2027</p> <p><strong>End date:</strong> August 13, 2027</p> <p><strong>Duration:</strong> 10 weeks</p> <p>Looking for an internship with commercial frontline responsibility and the opportunity to work on live client projects? Do you seek ",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-alphasights-7779679",
+   "company": "AlphaSights",
+   "ats": "greenhouse",
+   "title": "Summer Associate, Client Service, Japanese Speaker, 2027",
+   "location": "Tokyo",
+   "regions": [
+    "apac"
+   ],
+   "url": "https://www.alphasights.com/careers/open-roles?gh_jid=7779679",
+   "postedAt": "2026-04-13T03:50:39-04:00",
+   "department": "Client Service",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "business",
+   "industry": "consulting",
+   "tags": [
+    "expert-network"
+   ],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "<p><strong>Program Dates: June 14 to August 6, 2027 (8 weeks) </strong></p> <p><span style= text-decoration: underline; >This is a 2027 summer internship program for students graduating in 2028.</span></p> <p> </p> <p>Looking for an internship with commercial frontline responsibility and the opportunity to work on live",
    "hasDeadlineHint": false
   },
   {
@@ -20870,30 +21150,6 @@
    "hasDeadlineHint": false
   },
   {
-   "id": "wd-nationwide-New Jersey - Rockaway, 100 Enterprise Drive",
-   "company": "Nationwide",
-   "ats": "workday",
-   "title": "Summer 2027 E-Risk Cyber Underwriting Intern",
-   "location": "Non précisé",
-   "regions": [
-    "other"
-   ],
-   "url": "https://nationwide.wd1.myworkdayjobs.com/Nationwide_Career/job/New-Jersey---Rockaway-100-Enterprise-Drive/Summer-2027-E-Risk-Cyber-Underwriting-Intern_101777",
-   "postedAt": null,
-   "department": "",
-   "kind": "internship",
-   "year": 2027,
-   "yearSource": "title",
-   "season": "summer",
-   "track": "banking",
-   "industry": "finance",
-   "tags": [],
-   "cycle": 2027,
-   "cycleSource": "title",
-   "excerpt": "",
-   "hasDeadlineHint": false
-  },
-  {
    "id": "manual-0-ch-jobs/jobs/businessanalystintern-15275",
    "company": "McKinsey & Company",
    "ats": "manual",
@@ -21468,17 +21724,17 @@
    "hasDeadlineHint": false
   },
   {
-   "id": "gh-atlassp-5303444007",
-   "company": "ATLAS SP Partners",
+   "id": "gh-uvimco-5486467008",
+   "company": "UVIMCO",
    "ats": "greenhouse",
-   "title": "Summer 2028 ASPire Origination Internship",
-   "location": "New York, New York, United States",
+   "title": "2028 Summer Investment Intern",
+   "location": "Charlottesville, Virginia, United States",
    "regions": [
     "us"
    ],
-   "url": "https://job-boards.greenhouse.io/atlassp/jobs/5303444007",
-   "postedAt": "2026-11-30T08:51:05-05:00",
-   "department": "ASPire Interns & Analysts",
+   "url": "https://job-boards.greenhouse.io/uvimco/jobs/5486467008",
+   "postedAt": "2026-11-18T09:16:59-05:00",
+   "department": "Investment Interns",
    "kind": "internship",
    "year": 2028,
    "yearSource": "title",
@@ -21488,7 +21744,7 @@
    "tags": [],
    "cycle": 2028,
    "cycleSource": "title",
-   "excerpt": "<div class= content-intro ><p><strong>About ATLAS SP Partners</strong></p> <p>ATLAS SP Partners is a global investment firm providing stable funding, financing, advisory and institutional products to market participants seeking innovative and bespoke structured credit and asset-backed solutions. Our experienced team wo",
+   "excerpt": "<p><strong>Investment Intern (Summer 2028) – Charlottesville, VA</strong></p> <p>University of Virginia Investment Management Company (UVIMCO) provides investment management services to UVA and its associated organizations. We are responsible for evaluating, selecting, and monitoring investment strategies for a $18 bil",
    "hasDeadlineHint": false
   },
   {
@@ -21615,6 +21871,30 @@
    "cycle": 2028,
    "cycleSource": "title",
    "excerpt": "<div class= content-intro ><p>Lincoln International, Inc. (NYSE: LCLN) is a trusted investment banking advisor to business owners and senior executives of leading private equity firms and their portfolio companies and to public and privately held companies. Our services include mergers and acquisitions advisory, privat",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-twitch-8886748002",
+   "company": "Twitch",
+   "ats": "greenhouse",
+   "title": "Undergrad Software Engineering Intern (Grad Year: Spring 2028)",
+   "location": "San Francisco, CA",
+   "regions": [
+    "us"
+   ],
+   "url": "https://job-boards.greenhouse.io/twitch/jobs/8886748002",
+   "postedAt": "2026-10-22T15:17:18-04:00",
+   "department": "Early Careers",
+   "kind": "internship",
+   "year": 2028,
+   "yearSource": "title",
+   "season": "spring",
+   "track": "engineering",
+   "industry": "tech",
+   "tags": [],
+   "cycle": 2028,
+   "cycleSource": "title",
+   "excerpt": "<p><em>Please apply to this job with your personal email address (not your University or Program account) to avoid important Twitch emails hitting your spam inbox.</em></p> <p><strong>About Us:</strong></p> <p>Launched in 2011, Twitch is a global community that comes together each day to create multiplayer entertainmen",
    "hasDeadlineHint": false
   },
   {
@@ -22319,32 +22599,6 @@
    "cycle": null,
    "cycleSource": null,
    "excerpt": "<p><span style= font-size: 12pt; ><strong>About Us:</strong></span><span style= font-size: 12pt; ><br></span></p> <p><span style= font-size: 12pt; >Founded two decades ago and headquartered in Chicago, the DV Group of financial services firms has grown to more than 600 people across North America, Europe and Asia. Sinc",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-thirdbridge-4857124101",
-   "company": "Third Bridge",
-   "ats": "greenhouse",
-   "title": "Associate Intern, Korean Speaker (2026년 졸업 예정자)",
-   "location": "Seoul",
-   "regions": [
-    "apac"
-   ],
-   "url": "https://job-boards.eu.greenhouse.io/thirdbridge/jobs/4857124101?gh_jid=4857124101",
-   "postedAt": "2026-05-04T01:38:05-04:00",
-   "department": "Client Services Asia",
-   "kind": "internship",
-   "year": 2026,
-   "yearSource": "title",
-   "season": "summer",
-   "track": "ai-ml",
-   "industry": "consulting",
-   "tags": [
-    "research"
-   ],
-   "cycle": 2026,
-   "cycleSource": "title",
-   "excerpt": "<div class= content-intro ><p><strong>Third Bridge </strong>is a leading global provider of expert insights, <strong>delivering the human intelligence top investment funds and Fortune 500s need to make high-stakes decisions</strong> with conviction.</p> <p>Founded in 2007 and powered by 1,500+ people worldwide, we <str",
    "hasDeadlineHint": false
   },
   {
@@ -23080,6 +23334,32 @@
    "cycle": null,
    "cycleSource": null,
    "excerpt": "A World-Changing Company Palantir builds the world’s leading software for data-driven decisions and operations. By bringing the right data to the people who need it, our platforms empower our partners to develop lifesaving drugs, forecast supply chain disruptions, locate missing children, and more. The Role The Palanti",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-verkada-4715534007",
+   "company": "Verkada",
+   "ats": "greenhouse",
+   "title": "Technical Support Engineer - University Graduate 2026",
+   "location": "San Mateo, CA United States",
+   "regions": [
+    "us"
+   ],
+   "url": "https://job-boards.greenhouse.io/verkada/jobs/4715534007",
+   "postedAt": "2025-08-08T19:26:19-04:00",
+   "department": "Technical Support Engineering",
+   "kind": "graduate",
+   "year": null,
+   "yearSource": null,
+   "season": null,
+   "track": "engineering",
+   "industry": "tech",
+   "tags": [
+    "hardware"
+   ],
+   "cycle": null,
+   "cycleSource": null,
+   "excerpt": "<div class= content-intro ><h3><strong>Who We Are</strong></h3> <p>Verkada is transforming how organizations protect their people and places with an integrated, privacy-sensitive AI-powered platform that includes solutions for video security, access control, air quality sensors, alarms, intercoms, and visitor managemen",
    "hasDeadlineHint": false
   },
   {
