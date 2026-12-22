@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T14:51:08.498Z",
+ "generatedAt": "2026-12-22T00:21:12.759Z",
  "target": {
   "year": 2027,
   "season": "summer",
@@ -7,28 +7,28 @@
   "windowEnd": "2027-07-31"
  },
  "counts": {
-  "total": 903,
+  "total": 959,
   "byYear": {
-   "2026": 13,
-   "2027": 424,
+   "2026": 17,
+   "2027": 457,
    "2028": 33,
-   "non precisee": 433
+   "non precisee": 452
   },
   "byCycle": {
-   "2026": 13,
-   "2027": 704,
+   "2026": 17,
+   "2027": 743,
    "2028": 33,
-   "non precisee": 153
+   "non precisee": 166
   },
   "byIndustry": {
-   "tech": 552,
-   "finance": 278,
+   "tech": 603,
+   "finance": 283,
    "consulting": 73
   },
   "byKind": {
-   "internship": 659,
+   "internship": 714,
    "graduate": 208,
-   "early-career": 36
+   "early-career": 37
   }
  },
  "sources": [
@@ -57,7 +57,13 @@
    "company": "Waymo",
    "token": "waymo",
    "ats": "greenhouse",
-   "found": 41,
+   "found": 42,
+   "ok": true
+  },
+  {
+   "company": "Baker Hughes",
+   "ats": "workday",
+   "found": 28,
    "ok": true
   },
   {
@@ -145,16 +151,16 @@
    "ok": true
   },
   {
-   "company": "Coinbase",
-   "token": "coinbase",
-   "ats": "greenhouse",
+   "company": "Match Group",
+   "token": "matchgroup",
+   "ats": "lever",
    "found": 15,
    "ok": true
   },
   {
-   "company": "Match Group",
-   "token": "matchgroup",
-   "ats": "lever",
+   "company": "Coinbase",
+   "token": "coinbase",
+   "ats": "greenhouse",
    "found": 14,
    "ok": true
   },
@@ -167,6 +173,18 @@
   },
   {
    "company": "Capital One",
+   "ats": "workday",
+   "found": 13,
+   "ok": true
+  },
+  {
+   "company": "Global Atlantic",
+   "ats": "workday",
+   "found": 13,
+   "ok": true
+  },
+  {
+   "company": "Global Gate",
    "ats": "workday",
    "found": 13,
    "ok": true
@@ -186,22 +204,15 @@
    "ok": true
   },
   {
-   "company": "Jump Trading",
-   "token": "jumptrading",
-   "ats": "greenhouse",
-   "found": 12,
-   "ok": true
-  },
-  {
-   "company": "William Blair",
-   "token": "williamblair",
-   "ats": "greenhouse",
-   "found": 12,
-   "ok": true
-  },
-  {
    "company": "Verkada",
    "token": "verkada",
+   "ats": "greenhouse",
+   "found": 13,
+   "ok": true
+  },
+  {
+   "company": "Jump Trading",
+   "token": "jumptrading",
    "ats": "greenhouse",
    "found": 12,
    "ok": true
@@ -211,6 +222,20 @@
    "token": "fiveringsllc",
    "ats": "greenhouse",
    "found": 11,
+   "ok": true
+  },
+  {
+   "company": "William Blair",
+   "token": "williamblair",
+   "ats": "greenhouse",
+   "found": 10,
+   "ok": true
+  },
+  {
+   "company": "Airbnb",
+   "token": "airbnb",
+   "ats": "greenhouse",
+   "found": 10,
    "ok": true
   },
   {
@@ -263,6 +288,13 @@
    "ok": true
   },
   {
+   "company": "Lincoln International",
+   "token": "lincolninternational",
+   "ats": "greenhouse",
+   "found": 8,
+   "ok": true
+  },
+  {
    "company": "StepStone Group",
    "token": "stepstone",
    "ats": "greenhouse",
@@ -279,13 +311,6 @@
   {
    "company": "AlixPartners",
    "token": "alixpartners",
-   "ats": "greenhouse",
-   "found": 8,
-   "ok": true
-  },
-  {
-   "company": "Airbnb",
-   "token": "airbnb",
    "ats": "greenhouse",
    "found": 8,
    "ok": true
@@ -309,13 +334,6 @@
    "token": "veepee",
    "ats": "lever",
    "found": 8,
-   "ok": true
-  },
-  {
-   "company": "Lincoln International",
-   "token": "lincolninternational",
-   "ats": "greenhouse",
-   "found": 7,
    "ok": true
   },
   {
@@ -347,20 +365,6 @@
    "ok": true
   },
   {
-   "company": "DRW",
-   "token": "drweng",
-   "ats": "greenhouse",
-   "found": 6,
-   "ok": true
-  },
-  {
-   "company": "Flow Traders",
-   "token": "flowtraders",
-   "ats": "greenhouse",
-   "found": 6,
-   "ok": true
-  },
-  {
    "company": "Schneider Downs",
    "token": "schneiderdowns",
    "ats": "greenhouse",
@@ -375,10 +379,36 @@
    "ok": true
   },
   {
+   "company": "SouthState Bank",
+   "ats": "workday",
+   "found": 6,
+   "ok": true
+  },
+  {
    "company": "Duolingo",
    "token": "duolingo",
    "ats": "greenhouse",
    "found": 6,
+   "ok": true
+  },
+  {
+   "company": "NCR Atleos",
+   "ats": "workday",
+   "found": 6,
+   "ok": true
+  },
+  {
+   "company": "DRW",
+   "token": "drweng",
+   "ats": "greenhouse",
+   "found": 5,
+   "ok": true
+  },
+  {
+   "company": "Flow Traders",
+   "token": "flowtraders",
+   "ats": "greenhouse",
+   "found": 5,
    "ok": true
   },
   {
@@ -527,15 +557,15 @@
    "ok": true
   },
   {
-   "company": "Guidepoint",
-   "token": "guidepoint",
-   "ats": "greenhouse",
+   "company": "Sculptor Capital Management",
+   "ats": "workday",
    "found": 2,
    "ok": true
   },
   {
-   "company": "Sculptor Capital Management",
-   "ats": "workday",
+   "company": "Guidepoint",
+   "token": "guidepoint",
+   "ats": "greenhouse",
    "found": 2,
    "ok": true
   },
@@ -568,9 +598,9 @@
    "ok": true
   },
   {
-   "company": "Qonto",
-   "token": "qonto",
-   "ats": "ashby",
+   "company": "PQShield",
+   "token": "pqshield",
+   "ats": "greenhouse",
    "found": 2,
    "ok": true
   },
@@ -578,13 +608,6 @@
    "company": "Quora",
    "token": "quora",
    "ats": "ashby",
-   "found": 2,
-   "ok": true
-  },
-  {
-   "company": "PQShield",
-   "token": "pqshield",
-   "ats": "greenhouse",
    "found": 2,
    "ok": true
   },
@@ -645,6 +668,13 @@
    "ok": true
   },
   {
+   "company": "BTG Pactual",
+   "token": "btgpactual",
+   "ats": "greenhouse",
+   "found": 1,
+   "ok": true
+  },
+  {
    "company": "Capstone Investment",
    "token": "capstoneinvestmentadvisors",
    "ats": "greenhouse",
@@ -662,6 +692,12 @@
    "company": "Hudson River Trading",
    "token": "hrttalentcommunity",
    "ats": "greenhouse",
+   "found": 1,
+   "ok": true
+  },
+  {
+   "company": "Cambridge Associates",
+   "ats": "workday",
    "found": 1,
    "ok": true
   },
@@ -708,16 +744,16 @@
    "ok": true
   },
   {
-   "company": "The Riverside Company",
-   "token": "theriversidecompany",
-   "ats": "greenhouse",
+   "company": "The Raine Group",
+   "token": "raine",
+   "ats": "lever",
    "found": 1,
    "ok": true
   },
   {
-   "company": "The Raine Group",
-   "token": "raine",
-   "ats": "lever",
+   "company": "The Riverside Company",
+   "token": "theriversidecompany",
+   "ats": "greenhouse",
    "found": 1,
    "ok": true
   },
@@ -764,6 +800,13 @@
    "ok": true
   },
   {
+   "company": "D.A. Davidson",
+   "token": "dadavidson",
+   "ats": "lever",
+   "found": 1,
+   "ok": true
+  },
+  {
    "company": "Dataiku",
    "token": "dataiku",
    "ats": "greenhouse",
@@ -781,13 +824,6 @@
    "company": "Fireworks AI",
    "token": "fireworks",
    "ats": "ashby",
-   "found": 1,
-   "ok": true
-  },
-  {
-   "company": "D.A. Davidson",
-   "token": "dadavidson",
-   "ats": "lever",
    "found": 1,
    "ok": true
   },
@@ -813,6 +849,20 @@
    "ok": true
   },
   {
+   "company": "Nuro",
+   "token": "nuro",
+   "ats": "greenhouse",
+   "found": 1,
+   "ok": true
+  },
+  {
+   "company": "Orion Group",
+   "token": "oriongroup",
+   "ats": "greenhouse",
+   "found": 1,
+   "ok": true
+  },
+  {
    "company": "Pennylane",
    "token": "pennylane",
    "ats": "ashby",
@@ -827,9 +877,9 @@
    "ok": true
   },
   {
-   "company": "Orion Group",
-   "token": "oriongroup",
-   "ats": "greenhouse",
+   "company": "Qonto",
+   "token": "qonto",
+   "ats": "ashby",
    "found": 1,
    "ok": true
   },
@@ -897,7 +947,7 @@
    "ok": true
   },
   {
-   "company": "Apollo Global",
+   "company": "Arrowstreet Capital",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -911,7 +961,7 @@
    "ok": true
   },
   {
-   "company": "Arrowstreet Capital",
+   "company": "Bank of America",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -932,18 +982,18 @@
    "ok": true
   },
   {
-   "company": "Barings",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
    "company": "BlackEdge Capital",
    "token": "blackedgecapital",
    "ats": "greenhouse",
    "found": 0,
    "ok": true
+  },
+  {
+   "company": "abrdn",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
    "company": "Blockchain com",
@@ -967,28 +1017,14 @@
    "ok": true
   },
   {
-   "company": "abrdn",
+   "company": "Barclays",
    "ats": "workday",
    "found": 0,
    "ok": false,
    "error": "HTTP 429"
-  },
-  {
-   "company": "BTG Pactual",
-   "token": "btgpactual",
-   "ats": "greenhouse",
-   "found": 0,
-   "ok": true
   },
   {
    "company": "Ardian",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
-   "company": "Barclays",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -1002,21 +1038,7 @@
    "ok": true
   },
   {
-   "company": "Bank of America",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
-   "company": "Blue Owl Capital",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
-   "company": "Blackstone",
+   "company": "Apollo Global",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -1030,7 +1052,7 @@
    "ok": true
   },
   {
-   "company": "BlackRock",
+   "company": "Blackstone",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -1044,18 +1066,32 @@
    "ok": true
   },
   {
+   "company": "BlackRock",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
+   "company": "Barings",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
+   "company": "Blue Owl Capital",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
    "company": "Dimensional Fund Advisors",
    "token": "dimensional",
    "ats": "ashby",
    "found": 0,
    "ok": true
-  },
-  {
-   "company": "Cambridge Associates",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
   },
   {
    "company": "Crypto com",
@@ -1114,13 +1150,6 @@
    "ok": true
   },
   {
-   "company": "Citi",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
    "company": "Level Equity",
    "token": "levelequity",
    "ats": "greenhouse",
@@ -1135,7 +1164,7 @@
    "ok": true
   },
   {
-   "company": "Fifth Third Bank",
+   "company": "CIBC",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -1163,6 +1192,13 @@
    "ok": true
   },
   {
+   "company": "Fifth Third Bank",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
    "company": "Mercury",
    "token": "mercury",
    "ats": "greenhouse",
@@ -1184,13 +1220,6 @@
    "error": "HTTP 429"
   },
   {
-   "company": "KeyBank",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
    "company": "National Bank of Canada",
    "token": "national",
    "ats": "greenhouse",
@@ -1198,14 +1227,14 @@
    "ok": true
   },
   {
-   "company": "Mastercard",
+   "company": "Lloyds Banking Group",
    "ats": "workday",
    "found": 0,
    "ok": false,
    "error": "HTTP 429"
   },
   {
-   "company": "CIBC",
+   "company": "Lombard Odier IM",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -1217,13 +1246,6 @@
    "ats": "greenhouse",
    "found": 0,
    "ok": true
-  },
-  {
-   "company": "Lloyds Banking Group",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
   },
   {
    "company": "OKX",
@@ -1247,7 +1269,14 @@
    "ok": true
   },
   {
-   "company": "Moelis & Company",
+   "company": "Mastercard",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
+   "company": "KeyBank",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -1268,14 +1297,7 @@
    "ok": true
   },
   {
-   "company": "Nationwide",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
-   "company": "Northwestern Mutual",
+   "company": "Moelis & Company",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -1294,6 +1316,13 @@
    "ats": "greenhouse",
    "found": 0,
    "ok": true
+  },
+  {
+   "company": "Nationwide",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
    "company": "Ripple",
@@ -1318,7 +1347,7 @@
    "error": "HTTP 429"
   },
   {
-   "company": "Lombard Odier IM",
+   "company": "Northwestern Mutual",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -1339,7 +1368,7 @@
    "error": "HTTP 429"
   },
   {
-   "company": "PSG Equity",
+   "company": "Citi",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -1374,6 +1403,13 @@
    "ok": true
   },
   {
+   "company": "Valkyrie Trading",
+   "token": "valkyrietrading",
+   "ats": "lever",
+   "found": 0,
+   "ok": true
+  },
+  {
    "company": "Vatic Labs",
    "token": "vaticlabs",
    "ats": "greenhouse",
@@ -1381,11 +1417,11 @@
    "ok": true
   },
   {
-   "company": "Valkyrie Trading",
-   "token": "valkyrietrading",
-   "ats": "lever",
+   "company": "U.S. Bank",
+   "ats": "workday",
    "found": 0,
-   "ok": true
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
    "company": "Waterfall Asset Management",
@@ -1395,18 +1431,18 @@
    "ok": true
   },
   {
-   "company": "Robeco",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
    "company": "Wealthfront",
    "token": "wealthfront",
    "ats": "lever",
    "found": 0,
    "ok": true
+  },
+  {
+   "company": "PSG Equity",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
    "company": "XTX Markets",
@@ -1416,7 +1452,7 @@
    "ok": true
   },
   {
-   "company": "U.S. Bank",
+   "company": "Triton Partners",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -1444,13 +1480,6 @@
    "ok": true
   },
   {
-   "company": "Visa",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
    "company": "Cornerstone Research",
    "token": "cornerstone",
    "ats": "greenhouse",
@@ -1458,7 +1487,7 @@
    "ok": true
   },
   {
-   "company": "SouthState Bank",
+   "company": "Robeco",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -1472,11 +1501,11 @@
    "ok": true
   },
   {
-   "company": "Triton Partners",
-   "ats": "workday",
+   "company": "Oliver Wyman",
+   "token": "oliverwyman",
+   "ats": "lever",
    "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
+   "ok": true
   },
   {
    "company": "Point B",
@@ -1535,25 +1564,11 @@
    "ok": true
   },
   {
-   "company": "Gartner",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
    "company": "Agicap",
    "token": "agicap",
    "ats": "lever",
    "found": 0,
    "ok": true
-  },
-  {
-   "company": "Guidehouse",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
   },
   {
    "company": "Airtable",
@@ -1568,6 +1583,13 @@
    "ats": "greenhouse",
    "found": 0,
    "ok": true
+  },
+  {
+   "company": "Gartner",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
    "company": "Alpha FMC",
@@ -1605,18 +1627,25 @@
    "ok": true
   },
   {
-   "company": "Accenture",
+   "company": "ATKG",
+   "token": "atkgcareers",
+   "ats": "greenhouse",
+   "found": 0,
+   "ok": true
+  },
+  {
+   "company": "Visa",
    "ats": "workday",
    "found": 0,
    "ok": false,
    "error": "HTTP 429"
   },
   {
-   "company": "ATKG",
-   "token": "atkgcareers",
-   "ats": "greenhouse",
+   "company": "Accenture",
+   "ats": "workday",
    "found": 0,
-   "ok": true
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
    "company": "Audax Group",
@@ -1640,7 +1669,7 @@
    "ok": true
   },
   {
-   "company": "Stout",
+   "company": "Guidehouse",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -1654,13 +1683,6 @@
    "ok": true
   },
   {
-   "company": "Ankura",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
    "company": "Box",
    "token": "boxinc",
    "ats": "greenhouse",
@@ -1668,14 +1690,14 @@
    "ok": true
   },
   {
-   "company": "Autodesk",
+   "company": "Stout",
    "ats": "workday",
    "found": 0,
    "ok": false,
    "error": "HTTP 429"
   },
   {
-   "company": "Baker Hughes",
+   "company": "Ankura",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -1689,14 +1711,21 @@
    "ok": true
   },
   {
-   "company": "Baillie Gifford",
+   "company": "Brown Edwards",
    "ats": "workday",
    "found": 0,
    "ok": false,
    "error": "HTTP 429"
   },
   {
-   "company": "BBVA",
+   "company": "AVEVA",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
+   "company": "Baillie Gifford",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -1710,14 +1739,7 @@
    "ok": true
   },
   {
-   "company": "Brown Edwards",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
-   "company": "Brown Gibbons Lang & Company",
+   "company": "BBVA",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -1731,20 +1753,6 @@
    "ok": true
   },
   {
-   "company": "Cadence",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
-   "company": "Cboe Global Markets",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
    "company": "Cohere",
    "token": "cohere",
    "ats": "ashby",
@@ -1752,9 +1760,23 @@
    "ok": true
   },
   {
+   "company": "Cadence",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
    "company": "Confluent",
    "token": "confluent",
    "ats": "ashby",
+   "found": 0,
+   "ok": true
+  },
+  {
+   "company": "Contentsquare",
+   "token": "contentsquare",
+   "ats": "lever",
    "found": 0,
    "ok": true
   },
@@ -1773,6 +1795,13 @@
    "ok": true
   },
   {
+   "company": "Autodesk",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
    "company": "Cursor (Anysphere)",
    "token": "cursor",
    "ats": "ashby",
@@ -1780,14 +1809,7 @@
    "ok": true
   },
   {
-   "company": "Oliver Wyman",
-   "token": "oliverwyman",
-   "ats": "lever",
-   "found": 0,
-   "ok": true
-  },
-  {
-   "company": "Ciena",
+   "company": "Cboe Global Markets",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -1801,13 +1823,6 @@
    "ok": true
   },
   {
-   "company": "Discord",
-   "token": "discord",
-   "ats": "greenhouse",
-   "found": 0,
-   "ok": true
-  },
-  {
    "company": "Deliveroo",
    "token": "deliveroo",
    "ats": "ashby",
@@ -1817,6 +1832,13 @@
   {
    "company": "Doctolib",
    "token": "doctolib",
+   "ats": "greenhouse",
+   "found": 0,
+   "ok": true
+  },
+  {
+   "company": "Discord",
+   "token": "discord",
    "ats": "greenhouse",
    "found": 0,
    "ok": true
@@ -1843,7 +1865,35 @@
    "ok": true
   },
   {
+   "company": "Ciena",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
+   "company": "Brown Gibbons Lang & Company",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
    "company": "Crowdstrike",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
+   "company": "ElevenLabs",
+   "token": "elevenlabs",
+   "ats": "ashby",
+   "found": 0,
+   "ok": true
+  },
+  {
+   "company": "Centrica",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -1864,25 +1914,11 @@
    "error": "HTTP 429"
   },
   {
-   "company": "ElevenLabs",
-   "token": "elevenlabs",
+   "company": "Fleek",
+   "token": "fleek",
    "ats": "ashby",
    "found": 0,
    "ok": true
-  },
-  {
-   "company": "AVEVA",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
-   "company": "eBay",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
   },
   {
    "company": "Elastic",
@@ -1891,13 +1927,6 @@
    "found": 0,
    "ok": false,
    "error": "HTTP 429"
-  },
-  {
-   "company": "Fleek",
-   "token": "fleek",
-   "ats": "ashby",
-   "found": 0,
-   "ok": true
   },
   {
    "company": "Epic Games",
@@ -1916,6 +1945,20 @@
    "error": "HTTP 429"
   },
   {
+   "company": "eBay",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
+   "company": "Gearset",
+   "token": "gearset",
+   "ats": "ashby",
+   "found": 0,
+   "ok": true
+  },
+  {
    "company": "Fastly",
    "token": "fastly",
    "ats": "greenhouse",
@@ -1930,13 +1973,6 @@
    "found": 0,
    "ok": false,
    "error": "HTTP 429"
-  },
-  {
-   "company": "Gearset",
-   "token": "gearset",
-   "ats": "ashby",
-   "found": 0,
-   "ok": true
   },
   {
    "company": "Flexport",
@@ -1971,20 +2007,6 @@
    "error": "HTTP 429"
   },
   {
-   "company": "Centrica",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
-   "company": "Frontier Economics",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
    "company": "General Electric",
    "token": "general",
    "ats": "greenhouse",
@@ -2001,30 +2023,16 @@
    "error": "HTTP 429"
   },
   {
+   "company": "Frontier Economics",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
    "company": "GitLab",
    "token": "gitlab",
    "ats": "greenhouse",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
-   "company": "Global Atlantic",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
-   "company": "Global Gate",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
-   "company": "Global Infrastructure Advisors",
-   "ats": "workday",
    "found": 0,
    "ok": false,
    "error": "HTTP 429"
@@ -2046,14 +2054,28 @@
    "error": "HTTP 429"
   },
   {
-   "company": "Contentsquare",
-   "token": "contentsquare",
-   "ats": "lever",
+   "company": "Grosvenor",
+   "ats": "workday",
    "found": 0,
-   "ok": true
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
-   "company": "Greystar",
+   "company": "Guggenheim Partners",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
+   "company": "Global Infrastructure Advisors",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
+   "company": "Gunvor",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -2067,30 +2089,9 @@
    "ok": true
   },
   {
-   "company": "Guggenheim Partners",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
    "company": "Gusto",
    "token": "gusto",
    "ats": "greenhouse",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
-   "company": "Grosvenor",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
-   "company": "HarbourVest",
-   "ats": "workday",
    "found": 0,
    "ok": false,
    "error": "HTTP 429"
@@ -2104,6 +2105,13 @@
    "error": "HTTP 429"
   },
   {
+   "company": "HarbourVest",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
    "company": "HelloFresh",
    "token": "hellofresh",
    "ats": "greenhouse",
@@ -2112,16 +2120,16 @@
    "error": "HTTP 429"
   },
   {
-   "company": "Helsing",
-   "token": "helsing",
-   "ats": "greenhouse",
+   "company": "Greystar",
+   "ats": "workday",
    "found": 0,
    "ok": false,
    "error": "HTTP 429"
   },
   {
-   "company": "Gunvor",
-   "ats": "workday",
+   "company": "Helsing",
+   "token": "helsing",
+   "ats": "greenhouse",
    "found": 0,
    "ok": false,
    "error": "HTTP 429"
@@ -2151,11 +2159,11 @@
    "error": "HTTP 429"
   },
   {
-   "company": "Hiscox",
-   "ats": "workday",
+   "company": "Lambda Labs",
+   "token": "lambda",
+   "ats": "ashby",
    "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
+   "ok": true
   },
   {
    "company": "JetBrains",
@@ -2166,11 +2174,11 @@
    "error": "HTTP 429"
   },
   {
-   "company": "Lambda Labs",
-   "token": "lambda",
-   "ats": "ashby",
+   "company": "Hiscox",
+   "ats": "workday",
    "found": 0,
-   "ok": true
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
    "company": "Linear",
@@ -2195,26 +2203,19 @@
    "ok": true
   },
   {
-   "company": "Lovable",
-   "token": "lovable",
-   "ats": "ashby",
-   "found": 0,
-   "ok": true
-  },
-  {
-   "company": "Luma AI",
-   "token": "lumaai",
-   "ats": "ashby",
-   "found": 0,
-   "ok": true
-  },
-  {
    "company": "Khan Academy",
    "token": "khanacademy",
    "ats": "greenhouse",
    "found": 0,
    "ok": false,
    "error": "HTTP 429"
+  },
+  {
+   "company": "Lovable",
+   "token": "lovable",
+   "ats": "ashby",
+   "found": 0,
+   "ok": true
   },
   {
    "company": "Julius Baer",
@@ -2224,13 +2225,6 @@
    "error": "HTTP 429"
   },
   {
-   "company": "Marshmallow",
-   "token": "marshmallow",
-   "ats": "ashby",
-   "found": 0,
-   "ok": true
-  },
-  {
    "company": "Just",
    "ats": "workday",
    "found": 0,
@@ -2238,16 +2232,23 @@
    "error": "HTTP 429"
   },
   {
+   "company": "Luma AI",
+   "token": "lumaai",
+   "ats": "ashby",
+   "found": 0,
+   "ok": true
+  },
+  {
+   "company": "Marshmallow",
+   "token": "marshmallow",
+   "ats": "ashby",
+   "found": 0,
+   "ok": true
+  },
+  {
    "company": "LionTree",
    "token": "liontree",
    "ats": "greenhouse",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
-   "company": "Leerink Partners",
-   "ats": "workday",
    "found": 0,
    "ok": false,
    "error": "HTTP 429"
@@ -2261,6 +2262,14 @@
    "error": "HTTP 429"
   },
   {
+   "company": "Marqeta",
+   "token": "marqeta",
+   "ats": "greenhouse",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
    "company": "Miro",
    "token": "miro",
    "ats": "ashby",
@@ -2268,23 +2277,8 @@
    "ok": true
   },
   {
-   "company": "Knight Frank",
+   "company": "Leerink Partners",
    "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
-   "company": "Liberty Global",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
-   "company": "Marqeta",
-   "token": "marqeta",
-   "ats": "greenhouse",
    "found": 0,
    "ok": false,
    "error": "HTTP 429"
@@ -2306,16 +2300,29 @@
    "error": "HTTP 429"
   },
   {
-   "company": "Moloco",
-   "token": "moloco",
-   "ats": "greenhouse",
+   "company": "Liberty Global",
+   "ats": "workday",
    "found": 0,
    "ok": false,
    "error": "HTTP 429"
   },
   {
-   "company": "MongoDB",
-   "token": "mongodb",
+   "company": "MBDA",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
+   "company": "Knight Frank",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
+   "company": "Moloco",
+   "token": "moloco",
    "ats": "greenhouse",
    "found": 0,
    "ok": false,
@@ -2330,8 +2337,9 @@
    "error": "HTTP 429"
   },
   {
-   "company": "MBDA",
-   "ats": "workday",
+   "company": "MongoDB",
+   "token": "mongodb",
+   "ats": "greenhouse",
    "found": 0,
    "ok": false,
    "error": "HTTP 429"
@@ -2345,7 +2353,7 @@
    "error": "HTTP 429"
   },
   {
-   "company": "Motorola Solutions",
+   "company": "Mizuho",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -2356,8 +2364,14 @@
    "token": "n26",
    "ats": "greenhouse",
    "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
+   "ok": true
+  },
+  {
+   "company": "Netlify",
+   "token": "netlify",
+   "ats": "greenhouse",
+   "found": 0,
+   "ok": true
   },
   {
    "company": "Newton",
@@ -2367,40 +2381,37 @@
    "ok": true
   },
   {
-   "company": "National Gas",
-   "token": "national",
+   "company": "New Relic",
+   "token": "newrelic",
    "ats": "greenhouse",
    "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
-   "company": "Mizuho",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
-   "company": "Netcraft",
-   "token": "netcraft",
-   "ats": "greenhouse",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
-   "company": "Netlify",
-   "token": "netlify",
-   "ats": "greenhouse",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
+   "ok": true
   },
   {
    "company": "OakNorth",
    "token": "oaknorth",
    "ats": "ashby",
+   "found": 0,
+   "ok": true
+  },
+  {
+   "company": "National Gas",
+   "token": "national",
+   "ats": "greenhouse",
+   "found": 0,
+   "ok": true
+  },
+  {
+   "company": "Okta",
+   "token": "okta",
+   "ats": "greenhouse",
+   "found": 0,
+   "ok": true
+  },
+  {
+   "company": "Netcraft",
+   "token": "netcraft",
+   "ats": "greenhouse",
    "found": 0,
    "ok": true
   },
@@ -2412,21 +2423,6 @@
    "ok": true
   },
   {
-   "company": "New Relic",
-   "token": "newrelic",
-   "ats": "greenhouse",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
-   "company": "Nordic Semiconductor",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
    "company": "Oyster",
    "token": "oyster",
    "ats": "ashby",
@@ -2434,38 +2430,16 @@
    "ok": true
   },
   {
-   "company": "NCR Atleos",
-   "ats": "workday",
+   "company": "PagerDuty",
+   "token": "pagerduty",
+   "ats": "greenhouse",
    "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
-   "company": "NASDAQ",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
+   "ok": true
   },
   {
    "company": "Pinecone",
    "token": "pinecone",
    "ats": "ashby",
-   "found": 0,
-   "ok": true
-  },
-  {
-   "company": "Nuro",
-   "token": "nuro",
-   "ats": "greenhouse",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
-   "company": "Okta",
-   "token": "okta",
-   "ats": "greenhouse",
    "found": 0,
    "ok": true
   },
@@ -2491,22 +2465,15 @@
    "ok": true
   },
   {
-   "company": "Oxford Nanopore Technologies",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
-   "company": "Railway",
-   "token": "railway",
+   "company": "Quizlet",
+   "token": "quizlet-inc",
    "ats": "ashby",
    "found": 0,
    "ok": true
   },
   {
-   "company": "Quizlet",
-   "token": "quizlet-inc",
+   "company": "Railway",
+   "token": "railway",
    "ats": "ashby",
    "found": 0,
    "ok": true
@@ -2519,16 +2486,16 @@
    "ok": true
   },
   {
-   "company": "Oxford Properties Group",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
    "company": "Remote",
    "token": "remote",
    "ats": "greenhouse",
+   "found": 0,
+   "ok": true
+  },
+  {
+   "company": "Render",
+   "token": "render",
+   "ats": "ashby",
    "found": 0,
    "ok": true
   },
@@ -2540,11 +2507,18 @@
    "ok": true
   },
   {
-   "company": "Render",
-   "token": "render",
-   "ats": "ashby",
+   "company": "NASDAQ",
+   "ats": "workday",
    "found": 0,
-   "ok": true
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
+   "company": "Nordic Semiconductor",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
    "company": "Runna",
@@ -2561,22 +2535,22 @@
    "ok": true
   },
   {
-   "company": "PagerDuty",
-   "token": "pagerduty",
-   "ats": "greenhouse",
+   "company": "Oxford Properties Group",
+   "ats": "workday",
    "found": 0,
-   "ok": true
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
+   "company": "Oxford Nanopore Technologies",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
    "company": "Sardine",
    "token": "sardine",
-   "ats": "ashby",
-   "found": 0,
-   "ok": true
-  },
-  {
-   "company": "Sentry",
-   "token": "sentry",
    "ats": "ashby",
    "found": 0,
    "ok": true
@@ -2589,11 +2563,25 @@
    "ok": true
   },
   {
+   "company": "Sentry",
+   "token": "sentry",
+   "ats": "ashby",
+   "found": 0,
+   "ok": true
+  },
+  {
    "company": "Shield AI",
    "token": "shield-ai",
    "ats": "ashby",
    "found": 0,
    "ok": true
+  },
+  {
+   "company": "Motorola Solutions",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
    "company": "Sixth Street",
@@ -2617,9 +2605,22 @@
    "ok": true
   },
   {
+   "company": "Spotify",
+   "token": "spotify",
+   "ats": "lever",
+   "found": 0,
+   "ok": true
+  },
+  {
    "company": "Squarespace",
    "token": "squarespace",
    "ats": "greenhouse",
+   "found": 0,
+   "ok": true
+  },
+  {
+   "company": "Qualcomm",
+   "ats": "workday",
    "found": 0,
    "ok": true
   },
@@ -2645,9 +2646,23 @@
    "ok": true
   },
   {
-   "company": "Spotify",
-   "token": "spotify",
+   "company": "Swile",
+   "token": "swile",
    "ats": "lever",
+   "found": 0,
+   "ok": true
+  },
+  {
+   "company": "Synthesia",
+   "token": "synthesia",
+   "ats": "ashby",
+   "found": 0,
+   "ok": true
+  },
+  {
+   "company": "Tailscale",
+   "token": "tailscale",
+   "ats": "greenhouse",
    "found": 0,
    "ok": true
   },
@@ -2666,22 +2681,22 @@
    "error": "HTTP 429"
   },
   {
-   "company": "Synthesia",
-   "token": "synthesia",
-   "ats": "ashby",
-   "found": 0,
-   "ok": true
-  },
-  {
-   "company": "Tailscale",
-   "token": "tailscale",
+   "company": "The Trade Desk",
+   "token": "thetradedesk",
    "ats": "greenhouse",
    "found": 0,
    "ok": true
   },
   {
-   "company": "The Trade Desk",
-   "token": "thetradedesk",
+   "company": "Standard Chartered",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
+   "company": "Together AI",
+   "token": "togetherai",
    "ats": "greenhouse",
    "found": 0,
    "ok": true
@@ -2694,17 +2709,11 @@
    "ok": true
   },
   {
-   "company": "Together AI",
-   "token": "togetherai",
-   "ats": "greenhouse",
-   "found": 0,
-   "ok": true
-  },
-  {
-   "company": "Qualcomm",
+   "company": "State Street",
    "ats": "workday",
    "found": 0,
-   "ok": true
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
    "company": "Trainline",
@@ -2728,20 +2737,6 @@
    "ok": true
   },
   {
-   "company": "Standard Chartered",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
-   "company": "State Street",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
    "company": "Udemy",
    "token": "udemy",
    "ats": "greenhouse",
@@ -2749,15 +2744,15 @@
    "ok": true
   },
   {
-   "company": "UiPath",
-   "token": "uipath",
+   "company": "UnlikelyAI",
+   "token": "unlikelyai",
    "ats": "ashby",
    "found": 0,
    "ok": true
   },
   {
-   "company": "UnlikelyAI",
-   "token": "unlikelyai",
+   "company": "UiPath",
+   "token": "uipath",
    "ats": "ashby",
    "found": 0,
    "ok": true
@@ -2791,16 +2786,16 @@
    "ok": true
   },
   {
+   "company": "Santander",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
    "company": "Wiz",
    "token": "wizinc",
    "ats": "greenhouse",
-   "found": 0,
-   "ok": true
-  },
-  {
-   "company": "Swile",
-   "token": "swile",
-   "ats": "lever",
    "found": 0,
    "ok": true
   },
@@ -2812,11 +2807,11 @@
    "ok": true
   },
   {
-   "company": "Santander",
-   "ats": "workday",
+   "company": "Younited",
+   "token": "younited",
+   "ats": "lever",
    "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
+   "ok": true
   },
   {
    "company": "Zscaler",
@@ -2826,11 +2821,11 @@
    "ok": true
   },
   {
-   "company": "Zopa",
-   "token": "zopa",
-   "ats": "lever",
+   "company": "Tencent",
+   "ats": "workday",
    "found": 0,
-   "ok": true
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
    "company": "T. Rowe Price",
@@ -2840,15 +2835,8 @@
    "error": "HTTP 429"
   },
   {
-   "company": "Tencent",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
-   "company": "Younited",
-   "token": "younited",
+   "company": "Zopa",
+   "token": "zopa",
    "ats": "lever",
    "found": 0,
    "ok": true
@@ -2868,6 +2856,84 @@
   }
  ],
  "offers": [
+  {
+   "id": "gh-verkada-5331186007",
+   "company": "Verkada",
+   "ats": "greenhouse",
+   "title": "Hardware Engineer (Summer Co-Op 2027)",
+   "location": "San Mateo, CA United States",
+   "regions": [
+    "us"
+   ],
+   "url": "https://job-boards.greenhouse.io/verkada/jobs/5331186007",
+   "postedAt": "2026-12-21T18:28:34-05:00",
+   "department": "Hardware Engineering",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "engineering",
+   "industry": "tech",
+   "tags": [
+    "hardware"
+   ],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "<div class= content-intro ><h3><strong>Who We Are</strong></h3> <p>Verkada is transforming how organizations protect their people and places with an integrated, privacy-sensitive AI-powered platform that includes solutions for video security, access control, air quality sensors, alarms, intercoms, and visitor managemen",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-airbnb-8501658",
+   "company": "Airbnb",
+   "ats": "greenhouse",
+   "title": "Legal Intern, Policy",
+   "location": "United States",
+   "regions": [
+    "us"
+   ],
+   "url": "https://careers.airbnb.com/positions/8501658?gh_jid=8501658",
+   "postedAt": "2026-12-21T18:15:48-05:00",
+   "department": "Intern",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "description",
+   "season": "summer",
+   "track": "business",
+   "industry": "tech",
+   "tags": [
+    "consumer"
+   ],
+   "cycle": 2027,
+   "cycleSource": "description",
+   "excerpt": "<div class= content-intro ><p><span style= font-family: helvetica, arial, sans-serif; font-size: 12pt; >Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-nuro-8470431",
+   "company": "Nuro",
+   "ats": "greenhouse",
+   "title": "2027 Summer Intern, MS/PhD, Scenario Reconstruction",
+   "location": "Mountain View, California (HQ)",
+   "regions": [
+    "us"
+   ],
+   "url": "https://nuro.ai/careersitem?gh_jid=8470431",
+   "postedAt": "2026-12-21T17:06:48-05:00",
+   "department": "Systems",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "ai-ml",
+   "industry": "tech",
+   "tags": [
+    "hardware"
+   ],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "<p><strong>Who We Are </strong></p> <p>Nuro believes self-driving vehicles are the most immediate and profound opportunity for AI to drive positive change in the physical world. Safer streets, more time for what matters, and easier access to the world around us, that’s why we’re building a universal autonomy platform: ",
+   "hasDeadlineHint": false
+  },
   {
    "id": "ab-ledger-387e4c6d-1697-4073-a18d-929dee252505",
    "company": "Ledger",
@@ -2894,6 +2960,58 @@
    "cycle": 2027,
    "cycleSource": "posting-date",
    "excerpt": "We’re a team of experts pushing the limits of what’s possible, united by our common goal to unlock true freedom through digital ownership, making technology accessible for all. We believe in a world where users, creators and enterprises manage their value with ownership and freedom. Our curiosity drives us to innovate,",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-airbnb-8506861",
+   "company": "Airbnb",
+   "ats": "greenhouse",
+   "title": "Data Science Intern, Guest & Host (PhD)",
+   "location": "San Francisco, CA",
+   "regions": [
+    "us"
+   ],
+   "url": "https://careers.airbnb.com/positions/8506861?gh_jid=8506861",
+   "postedAt": "2026-12-21T13:43:22-05:00",
+   "department": "Intern",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "description",
+   "season": "summer",
+   "track": "other",
+   "industry": "tech",
+   "tags": [
+    "consumer"
+   ],
+   "cycle": 2027,
+   "cycleSource": "description",
+   "excerpt": "<div class= content-intro ><p><span style= font-family: helvetica, arial, sans-serif; font-size: 12pt; >Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-lincolninternational-8506359",
+   "company": "Lincoln International",
+   "ats": "greenhouse",
+   "title": "Intern, M&A",
+   "location": "Brussels, Belgium",
+   "regions": [
+    "europe"
+   ],
+   "url": "http://www.lincolninternational.com/greenhouse/?gh_jid=8506359",
+   "postedAt": "2026-12-21T10:18:07-05:00",
+   "department": "Investment Banking, M&A",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "description",
+   "season": "summer",
+   "track": "banking",
+   "industry": "finance",
+   "tags": [
+    "investment-banking"
+   ],
+   "cycle": 2027,
+   "cycleSource": "description",
+   "excerpt": "<div class= content-intro ><p>Lincoln International, Inc. (NYSE: LCLN) is a trusted investment banking advisor to business owners and senior executives of leading private equity firms and their portfolio companies and to public and privately held companies. Our services include mergers and acquisitions advisory, privat",
    "hasDeadlineHint": false
   },
   {
@@ -3087,10 +3205,9 @@
    "company": "Optiver",
    "ats": "greenhouse",
    "title": "Graduate ASIC Physical Design Engineer",
-   "location": "Amsterdam, North Holland, Netherlands; London, England, United Kingdom",
+   "location": "London, England, United Kingdom",
    "regions": [
-    "uk",
-    "europe"
+    "uk"
    ],
    "url": "https://www.optiver.com/join-us/jobs/8985364002/?gh_jid=8985364002",
    "postedAt": "2026-12-18T04:12:13-05:00",
@@ -3366,84 +3483,6 @@
    "hasDeadlineHint": false
   },
   {
-   "id": "gh-duolingo-8974266002",
-   "company": "Duolingo",
-   "ats": "greenhouse",
-   "title": "Technical Animator, Thrive Intern",
-   "location": "Pittsburgh, PA",
-   "regions": [
-    "us"
-   ],
-   "url": "https://careers.duolingo.com/jobs/8974266002?gh_jid=8974266002",
-   "postedAt": "2026-12-17T14:10:14-05:00",
-   "department": "",
-   "kind": "internship",
-   "year": null,
-   "yearSource": null,
-   "season": "summer",
-   "track": "other",
-   "industry": "tech",
-   "tags": [
-    "consumer"
-   ],
-   "cycle": 2027,
-   "cycleSource": "posting-date",
-   "excerpt": "",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-duolingo-8888848002",
-   "company": "Duolingo",
-   "ats": "greenhouse",
-   "title": "Data Scientist, Intern (PhD)",
-   "location": "New York, NY; Pittsburgh, PA",
-   "regions": [
-    "us"
-   ],
-   "url": "https://careers.duolingo.com/jobs/8888848002?gh_jid=8888848002",
-   "postedAt": "2026-12-17T14:09:07-05:00",
-   "department": "",
-   "kind": "internship",
-   "year": null,
-   "yearSource": null,
-   "season": "summer",
-   "track": "other",
-   "industry": "tech",
-   "tags": [
-    "consumer"
-   ],
-   "cycle": 2027,
-   "cycleSource": "posting-date",
-   "excerpt": "",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-duolingo-8974248002",
-   "company": "Duolingo",
-   "ats": "greenhouse",
-   "title": "Creative Technology, Thrive Intern",
-   "location": "Pittsburgh, PA",
-   "regions": [
-    "us"
-   ],
-   "url": "https://careers.duolingo.com/jobs/8974248002?gh_jid=8974248002",
-   "postedAt": "2026-12-17T14:08:42-05:00",
-   "department": "",
-   "kind": "internship",
-   "year": null,
-   "yearSource": null,
-   "season": "summer",
-   "track": "other",
-   "industry": "tech",
-   "tags": [
-    "consumer"
-   ],
-   "cycle": 2027,
-   "cycleSource": "posting-date",
-   "excerpt": "",
-   "hasDeadlineHint": false
-  },
-  {
    "id": "gh-stripe-8496305",
    "company": "Stripe",
    "ats": "greenhouse",
@@ -3497,33 +3536,6 @@
    "hasDeadlineHint": false
   },
   {
-   "id": "gh-williamblair-5329362007",
-   "company": "William Blair",
-   "ats": "greenhouse",
-   "title": "London Investment Banking Summer Analyst, Fund Placement",
-   "location": "EMEA; London, England",
-   "regions": [
-    "uk",
-    "europe"
-   ],
-   "url": "https://www.williamblair.com/Careers/job-description?gh_jid=5329362007",
-   "postedAt": "2026-12-17T07:43:21-05:00",
-   "department": "425 Private Capital Advisory",
-   "kind": "internship",
-   "year": 2027,
-   "yearSource": "description",
-   "season": "summer",
-   "track": "banking",
-   "industry": "finance",
-   "tags": [
-    "investment-banking"
-   ],
-   "cycle": 2027,
-   "cycleSource": "description",
-   "excerpt": "<div class= content-intro ><p style= margin: 0in; font-family: Calibri; font-size: 18.0pt; ><span style= font-weight: bold; font-size: 30pt; ></span></p> <p style= margin: 0in; font-family: Calibri; font-size: 18.0pt; ><span style= font-weight: bold; font-size: 30pt; ></span></p> <p style= margin: 0in; font-family: Cal",
-   "hasDeadlineHint": true
-  },
-  {
    "id": "gh-davinciderivatives-5082864101",
    "company": "Da Vinci Derivatives",
    "ats": "greenhouse",
@@ -3548,6 +3560,30 @@
    "cycle": 2027,
    "cycleSource": "posting-date",
    "excerpt": "<p>We are looking for a graduate to join our compliance team as a Trading Investigations Analyst. The role focuses on monitoring and surveillance of our trading activity. You will work closely with the wider compliance team and business stakeholders in a high-performance trading environment, across both traditional fin",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "wd-global-R0032318",
+   "company": "Global Atlantic",
+   "ats": "workday",
+   "title": "Data Engineering Intern",
+   "location": "Newton Office",
+   "regions": [
+    "other"
+   ],
+   "url": "https://global.wd1.myworkdayjobs.com/globalpartnerscareers/job/Newton-Office/Data-Engineering-Intern_R0032318",
+   "postedAt": "2026-12-17",
+   "department": "",
+   "kind": "internship",
+   "year": null,
+   "yearSource": null,
+   "season": "summer",
+   "track": "engineering",
+   "industry": "tech",
+   "tags": [],
+   "cycle": 2027,
+   "cycleSource": "posting-date",
+   "excerpt": "Job Summary: We are seeking a motivated and talented Data Engineering Intern to join our team. In this role you will get work on building scalable data pipelines and deploying them on our modern data stack. With this opportunity you will gain hands on experience in building required infrastructure for data integrations",
    "hasDeadlineHint": false
   },
   {
@@ -3600,33 +3636,6 @@
    "cycleSource": "posting-date",
    "excerpt": "About Ramp Ramp is building the smart infrastructure for finance teams, embedded in the transaction flow of every dollar a business spends. We automate how over $275B in annualized spend flows in and out of 85,000+ companies: authorizing payments, flagging risk, categorizing spend, and closing books. The problems are h",
    "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-williamblair-5326167007",
-   "company": "William Blair",
-   "ats": "greenhouse",
-   "title": "London Investment Banking Summer Analyst, Secondary Advisory",
-   "location": "EMEA; London, England",
-   "regions": [
-    "uk",
-    "europe"
-   ],
-   "url": "https://www.williamblair.com/Careers/job-description?gh_jid=5326167007",
-   "postedAt": "2026-12-16T13:51:00-05:00",
-   "department": "425 Private Capital Advisory",
-   "kind": "internship",
-   "year": 2027,
-   "yearSource": "description",
-   "season": "summer",
-   "track": "banking",
-   "industry": "finance",
-   "tags": [
-    "investment-banking"
-   ],
-   "cycle": 2027,
-   "cycleSource": "description",
-   "excerpt": "<div class= content-intro ><p style= margin: 0in; font-family: Calibri; font-size: 18.0pt; ><span style= font-weight: bold; font-size: 30pt; ></span></p> <p style= margin: 0in; font-family: Calibri; font-size: 18.0pt; ><span style= font-weight: bold; font-size: 30pt; ></span></p> <p style= margin: 0in; font-family: Cal",
-   "hasDeadlineHint": true
   },
   {
    "id": "gh-alixpartners-8226901003",
@@ -3798,6 +3807,79 @@
    "cycle": 2027,
    "cycleSource": "posting-date",
    "excerpt": "<div class= content-intro ><p><strong>About Us</strong></p> <div data-page-id= HladdPLXIoNz4nxkqkCuk4rAs8v data-lark-html-role= root data-docx-has-block-data= false > <div class= ace-line ace-line old-record-id-XCikdRR2xoZIjdxtCKcuOflrs8d >Established in 2018, Bybit is one of the world’s leading cryptocurrency exchange",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "wd-global-R0032298",
+   "company": "Global Atlantic",
+   "ats": "workday",
+   "title": "Legal Intern",
+   "location": "Newton Office",
+   "regions": [
+    "other"
+   ],
+   "url": "https://global.wd1.myworkdayjobs.com/globalpartnerscareers/job/Newton-Office/Legal-Intern_R0032298",
+   "postedAt": "2026-12-15",
+   "department": "",
+   "kind": "internship",
+   "year": null,
+   "yearSource": null,
+   "season": "summer",
+   "track": "business",
+   "industry": "tech",
+   "tags": [],
+   "cycle": 2027,
+   "cycleSource": "posting-date",
+   "excerpt": "Job Summary: The Legal Intern will join the Legal Department in our Newton office and report to the Corporate Counsels. The intern will support the department on a wide range of matters, including preparing due diligence materials for pending transactions and litigation; drafting letters concerning contractual defaults",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "wd-global-R0032311",
+   "company": "Global Atlantic",
+   "ats": "workday",
+   "title": "Credit Analyst Intern",
+   "location": "Newton Office",
+   "regions": [
+    "other"
+   ],
+   "url": "https://global.wd1.myworkdayjobs.com/globalpartnerscareers/job/Newton-Office/Credit-Analyst-Intern_R0032311",
+   "postedAt": "2026-12-15",
+   "department": "",
+   "kind": "internship",
+   "year": null,
+   "yearSource": null,
+   "season": "summer",
+   "track": "banking",
+   "industry": "tech",
+   "tags": [],
+   "cycle": 2027,
+   "cycleSource": "posting-date",
+   "excerpt": "Job Summary: The Credit Analyst Internship is a great opportunity to gain hands-on accounting experience while working side by side with professionals from all levels in our Newton, MA office. In this role, you will be partnered with our credit team assisting with credit and collections. At Global Partners, business st",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "wd-bakerhughes-R175158",
+   "company": "Baker Hughes",
+   "ats": "workday",
+   "title": "Intern– Global Supplier Execution- 2027 (M/F/D)",
+   "location": "IT-FI-FLORENCE-VIA FELICE MATTEUCCI 2",
+   "regions": [
+    "europe",
+    "italy"
+   ],
+   "url": "https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/IT-FI-FLORENCE-VIA-FELICE-MATTEUCCI-2/Intern--Global-Supplier-Execution--2027--M-F-D-_R175158",
+   "postedAt": "2026-12-15",
+   "department": "",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "engineering",
+   "industry": "tech",
+   "tags": [],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "Would you like the opportunity to work in a global energy company? Do you enjoy taking on challenging projects? Join our innovating Internship Program The Baker Hughes Internship is designed to enable students either pursuing a Bachelors’ or Masters’ degree or recently graduated to gain hands-on work experience as the ",
    "hasDeadlineHint": false
   },
   {
@@ -4050,6 +4132,78 @@
    "hasDeadlineHint": false
   },
   {
+   "id": "wd-global-R0032284",
+   "company": "Global Atlantic",
+   "ats": "workday",
+   "title": "Data Science Intern",
+   "location": "Newton Office",
+   "regions": [
+    "other"
+   ],
+   "url": "https://global.wd1.myworkdayjobs.com/globalpartnerscareers/job/Newton-Office/Data-Science-Intern_R0032284",
+   "postedAt": "2026-12-14",
+   "department": "",
+   "kind": "internship",
+   "year": null,
+   "yearSource": null,
+   "season": "summer",
+   "track": "ai-ml",
+   "industry": "tech",
+   "tags": [],
+   "cycle": 2027,
+   "cycleSource": "posting-date",
+   "excerpt": "Job Summary: We’re looking for a Data Science Summer Intern who’s excited to jump into some of the most interesting areas of AI today. You’ll spend time experimenting with prompt engineering, figuring out how to evaluate large language models, and helping design multi-agent systems that work together to solve real prob",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "wd-global-R0032290",
+   "company": "Global Atlantic",
+   "ats": "workday",
+   "title": "National Wholesale Intern",
+   "location": "Newton Office",
+   "regions": [
+    "other"
+   ],
+   "url": "https://global.wd1.myworkdayjobs.com/globalpartnerscareers/job/Newton-Office/National-Wholesale-Intern_R0032290",
+   "postedAt": "2026-12-14",
+   "department": "",
+   "kind": "internship",
+   "year": null,
+   "yearSource": null,
+   "season": "summer",
+   "track": "business",
+   "industry": "tech",
+   "tags": [],
+   "cycle": 2027,
+   "cycleSource": "posting-date",
+   "excerpt": "Job Summary: The Branded and National Wholesale Internship is a great opportunity to gain hands-on experience while working side by side with professionals from all levels in our Newton, MA office. In this role you will Assist Sales Managers and Operations team with day to day business activities and projects to help a",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "wd-global-R0032297",
+   "company": "Global Atlantic",
+   "ats": "workday",
+   "title": "IT Networking Intern",
+   "location": "Newton Office",
+   "regions": [
+    "other"
+   ],
+   "url": "https://global.wd1.myworkdayjobs.com/globalpartnerscareers/job/Newton-Office/IT-Networking-Intern_R0032297",
+   "postedAt": "2026-12-14",
+   "department": "",
+   "kind": "internship",
+   "year": null,
+   "yearSource": null,
+   "season": "summer",
+   "track": "engineering",
+   "industry": "tech",
+   "tags": [],
+   "cycle": 2027,
+   "cycleSource": "posting-date",
+   "excerpt": "Job Summary: The Networking IT Intern provides assistance with basic network administration, troubleshooting, and maintenance tasks in support of the IT networking infrastructure. This position is ideal for students interested in gaining hands-on experience in networking and IT support within a professional environment",
+   "hasDeadlineHint": false
+  },
+  {
    "id": "gh-pinterest-8443069",
    "company": "Pinterest",
    "ats": "greenhouse",
@@ -4154,31 +4308,29 @@
    "hasDeadlineHint": false
   },
   {
-   "id": "ab-qonto-9c2adc53-3573-4ada-86b5-65fe542fe151",
-   "company": "Qonto",
-   "ats": "ashby",
-   "title": "Partner Success Intern",
-   "location": "Paris, France",
+   "id": "gh-duolingo-8928712002",
+   "company": "Duolingo",
+   "ats": "greenhouse",
+   "title": "AI Research Intern (PhD)",
+   "location": "New York, NY; Pittsburgh, PA",
    "regions": [
-    "europe",
-    "paris"
+    "us"
    ],
-   "url": "https://jobs.ashbyhq.com/qonto/9c2adc53-3573-4ada-86b5-65fe542fe151",
-   "postedAt": "2026-12-11T12:54:57.756+00:00",
-   "department": "Acasi",
+   "url": "https://careers.duolingo.com/jobs/8928712002?gh_jid=8928712002",
+   "postedAt": "2026-12-11T13:42:51-05:00",
+   "department": "",
    "kind": "internship",
    "year": null,
    "yearSource": null,
    "season": "summer",
-   "track": "business",
+   "track": "ai-ml",
    "industry": "tech",
    "tags": [
-    "fintech",
-    "france"
+    "consumer"
    ],
    "cycle": 2027,
    "cycleSource": "posting-date",
-   "excerpt": "[OUR MISSION AND CUSTOMERS] We are creating the freedom for SMEs to succeed by delivering Europe's leading finance workspace with banking at its core, augmented by financial tools. We are proud to be rated 4.7 on Trustpilot, based on 60,000 reviews. Our culture puts customer satisfaction at the core of what we do (more",
+   "excerpt": "",
    "hasDeadlineHint": false
   },
   {
@@ -4748,7 +4900,7 @@
    "id": "gh-waymo-8464008",
    "company": "Waymo",
    "ats": "greenhouse",
-   "title": "2027 Summer Intern, BS/MS, Machine Learning Engineer",
+   "title": "2027 Summer Intern, MS/PhD, Machine Learning Engineer",
    "location": "Mountain View, California",
    "regions": [
     "us"
@@ -4868,6 +5020,58 @@
    "yearSource": null,
    "season": "summer",
    "track": "design",
+   "industry": "tech",
+   "tags": [
+    "consumer"
+   ],
+   "cycle": 2027,
+   "cycleSource": "posting-date",
+   "excerpt": "<div class= content-intro ><p>Duolingo is known for making learning fun - and for a green owl with a mind of his own. Behind it all is an ambitious mission: to develop the best education in the world and make it universally available.<br><br>We’re building learning experiences that are effective, fun and hard to put do",
+   "hasDeadlineHint": true
+  },
+  {
+   "id": "gh-duolingo-8974266002",
+   "company": "Duolingo",
+   "ats": "greenhouse",
+   "title": "Technical Animator, Thrive Intern",
+   "location": "Pittsburgh, PA",
+   "regions": [
+    "us"
+   ],
+   "url": "https://careers.duolingo.com/jobs/8974266002?gh_jid=8974266002",
+   "postedAt": "2026-12-07T15:00:03-05:00",
+   "department": "University",
+   "kind": "internship",
+   "year": null,
+   "yearSource": null,
+   "season": "summer",
+   "track": "business",
+   "industry": "tech",
+   "tags": [
+    "consumer"
+   ],
+   "cycle": 2027,
+   "cycleSource": "posting-date",
+   "excerpt": "<div class= content-intro ><p>Duolingo is known for making learning fun - and for a green owl with a mind of his own. Behind it all is an ambitious mission: to develop the best education in the world and make it universally available.<br><br>We’re building learning experiences that are effective, fun and hard to put do",
+   "hasDeadlineHint": true
+  },
+  {
+   "id": "gh-duolingo-8974248002",
+   "company": "Duolingo",
+   "ats": "greenhouse",
+   "title": "Creative Technology, Thrive Intern",
+   "location": "Pittsburgh, PA",
+   "regions": [
+    "us"
+   ],
+   "url": "https://careers.duolingo.com/jobs/8974248002?gh_jid=8974248002",
+   "postedAt": "2026-12-07T15:00:02-05:00",
+   "department": "University",
+   "kind": "internship",
+   "year": null,
+   "yearSource": null,
+   "season": "summer",
+   "track": "business",
    "industry": "tech",
    "tags": [
     "consumer"
@@ -5061,6 +5265,54 @@
    "cycle": 2027,
    "cycleSource": "title",
    "excerpt": "We ask you to choose one of the following streams for your trading idea and research. Futures Team Location: London, Yerevan What you will do: Market microstructure and order book dynamics High-frequency and intraday trading Execution, transaction costs and market impact Statistical modeling of market behavior Requirem",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "wd-southstatebank-R-06733",
+   "company": "SouthState Bank",
+   "ats": "workday",
+   "title": "Intern",
+   "location": "Charlotte 110 East",
+   "regions": [
+    "us"
+   ],
+   "url": "https://southstatebank.wd5.myworkdayjobs.com/External/job/Charlotte-110-East/Intern_R-06733",
+   "postedAt": "2026-12-04",
+   "department": "",
+   "kind": "internship",
+   "year": null,
+   "yearSource": null,
+   "season": "summer",
+   "track": "other",
+   "industry": "finance",
+   "tags": [],
+   "cycle": 2027,
+   "cycleSource": "posting-date",
+   "excerpt": "The SouthState story is one of steady growth, deep community roots, and an unwavering commitment to helping our customers move forward. Since our beginnings in the 1930s to becoming a trusted financial partner across the South and beyond - we are known for combining personal relationships with forward-thinking solution",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "wd-bakerhughes-R169113",
+   "company": "Baker Hughes",
+   "ats": "workday",
+   "title": "Intern/Co-op - Manufacturing - Spring 2027 Opportunities",
+   "location": "US-TX-10575 Red Bluff Road",
+   "regions": [
+    "other"
+   ],
+   "url": "https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/US-TX-10575-Red-Bluff-Road/Intern-Co-op---Manufacturing---Spring-2027-Opportunities_R169113",
+   "postedAt": "2026-12-04",
+   "department": "",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "spring",
+   "track": "engineering",
+   "industry": "tech",
+   "tags": [],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "University Internships: Manufacturing – 2027 opportunities Start Date: January 2027 Duration: 24 weeks Would you like the opportunity to work in a global energy company? Do you enjoy taking on challenging projects? Join our innovative Internship Program The Baker Hughes Internship is designed to enable students pursuin",
    "hasDeadlineHint": false
   },
   {
@@ -6502,6 +6754,30 @@
    "hasDeadlineHint": false
   },
   {
+   "id": "wd-bakerhughes-R169443",
+   "company": "Baker Hughes",
+   "ats": "workday",
+   "title": "Intern/Co-op - Manufacturing - Spring 2027 Opportunities",
+   "location": "US-LA-BROUSSARD-1046 ALLIER ROAD",
+   "regions": [
+    "other"
+   ],
+   "url": "https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/US-LA-BROUSSARD-1046-ALLIER-ROAD/Intern-Co-op---Manufacturing---Spring-2027-Opportunities_R169443",
+   "postedAt": "2026-11-23",
+   "department": "",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "spring",
+   "track": "engineering",
+   "industry": "tech",
+   "tags": [],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "University Internships: Manufacturing – 2027 opportunities Start Date: January 2027 Duration: 24 weeks Would you like the opportunity to work in a global energy company? Do you enjoy taking on challenging projects? Join our innovative Internship Program The Baker Hughes Internship is designed to enable students pursuin",
+   "hasDeadlineHint": false
+  },
+  {
    "id": "ab-secureframe-ab69f040-9b87-4420-9150-edc6e4f54cfb",
    "company": "Secureframe",
    "ats": "ashby",
@@ -6706,6 +6982,31 @@
    "cycle": 2027,
    "cycleSource": "title",
    "excerpt": "<p><strong><span data-contrast= auto >The Role</span></strong><span data-ccp-props= {} > </span></p> <p><span data-contrast= auto >We are seeking a detail-oriented and analytical intern to join our Operations division under the Middle Office team at Schonfeld in our Hong Kong office. You’ll spend ten weeks within our t",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "wd-bakerhughes-R172646",
+   "company": "Baker Hughes",
+   "ats": "workday",
+   "title": "Intern – Procurement Contract Management – 2027 Opportunities (M/F/D)",
+   "location": "IT-FI-FLORENCE-VIA FELICE MATTEUCCI 2",
+   "regions": [
+    "europe",
+    "italy"
+   ],
+   "url": "https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/IT-FI-FLORENCE-VIA-FELICE-MATTEUCCI-2/Intern---Procurement-Contract-Management---2027-Opportunities--M-F-D-_R172646",
+   "postedAt": "2026-11-19",
+   "department": "",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "engineering",
+   "industry": "tech",
+   "tags": [],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "Would you like the opportunity to work in a global energy company? Do you enjoy taking on challenging projects? Join our innovating Internship Program The Baker Hughes Internship is designed to enable students either pursuing a Bachelors’ or Masters’ degree or recently graduated to gain hands-on work experience as the ",
    "hasDeadlineHint": false
   },
   {
@@ -8497,32 +8798,6 @@
    "hasDeadlineHint": false
   },
   {
-   "id": "gh-duolingo-8928712002",
-   "company": "Duolingo",
-   "ats": "greenhouse",
-   "title": "AI Research Intern (PhD)",
-   "location": "New York, NY; Pittsburgh, PA",
-   "regions": [
-    "us"
-   ],
-   "url": "https://careers.duolingo.com/jobs/8928712002?gh_jid=8928712002",
-   "postedAt": "2026-11-06T13:45:51-05:00",
-   "department": "University",
-   "kind": "internship",
-   "year": null,
-   "yearSource": null,
-   "season": "summer",
-   "track": "ai-ml",
-   "industry": "tech",
-   "tags": [
-    "consumer"
-   ],
-   "cycle": 2027,
-   "cycleSource": "posting-date",
-   "excerpt": "<div class= content-intro ><p>Duolingo is known for making learning fun - and for a green owl with a mind of his own. Behind it all is an ambitious mission: to develop the best education in the world and make it universally available.<br><br>We’re building learning experiences that are effective, fun and hard to put do",
-   "hasDeadlineHint": false
-  },
-  {
    "id": "gh-point72-8932491002",
    "company": "Point72",
    "ats": "greenhouse",
@@ -8627,6 +8902,32 @@
    "cycle": 2027,
    "cycleSource": "posting-date",
    "excerpt": "<p><strong>A Career with Point72’s Corporate Access Team</strong> </p> <p>Point72’s Corporate Access team is responsible for ensuring investment teams have the highest quality corporate access offering and services in support of their efforts to generate superior, risk-adjusted returns. We collaborate closely with the ",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "lv-matchgroup-107da1ee-5b8a-4a1b-9d75-5ba3d597116c",
+   "company": "Match Group",
+   "ats": "lever",
+   "title": "Technical Program Management Intern",
+   "location": "Los Angeles, California; Los Angeles, California",
+   "regions": [
+    "us"
+   ],
+   "url": "https://jobs.lever.co/matchgroup/107da1ee-5b8a-4a1b-9d75-5ba3d597116c",
+   "postedAt": "2026-11-06T05:02:10.172Z",
+   "department": "Product",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "description",
+   "season": "summer",
+   "track": "product",
+   "industry": "tech",
+   "tags": [
+    "consumer"
+   ],
+   "cycle": 2027,
+   "cycleSource": "description",
+   "excerpt": "Our Mission As humans, there are few things more exciting than meeting someone new. At Tinder, we’re inspired by the challenge of keeping the magic of human connection alive. With tens of millions of users, hundreds of millions of downloads, 2+ billion swipes per day, 20+ million matches per day, and a presence in 190+",
    "hasDeadlineHint": false
   },
   {
@@ -8918,6 +9219,30 @@
    "hasDeadlineHint": false
   },
   {
+   "id": "wd-bakerhughes-R168911",
+   "company": "Baker Hughes",
+   "ats": "workday",
+   "title": "Engineering & Technology Intern- Summer 2027 Opportunities",
+   "location": "US-TX-MIDLAND-2101 MARKET STREET",
+   "regions": [
+    "other"
+   ],
+   "url": "https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/US-TX-MIDLAND-2101-MARKET-STREET/Engineering---Technology-Intern--Summer-2027-Opportunities_R168911",
+   "postedAt": "2026-11-06",
+   "department": "",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "engineering",
+   "industry": "tech",
+   "tags": [],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "University Internships: Engineering and Technology – 2027 opportunities Start date : May/ June 2027 Duration : 12 weeks Would you like the opportunity to work in a global energy company? Do you enjoy taking on challenging projects? Join our innovating Internship Program The Baker Hughes Internship is designed to enable",
+   "hasDeadlineHint": false
+  },
+  {
    "id": "gh-stripe-8332683",
    "company": "Stripe",
    "ats": "greenhouse",
@@ -9125,6 +9450,31 @@
    "cycle": 2027,
    "cycleSource": "posting-date",
    "excerpt": "<div class= content-intro ><p><strong>About Man Group</strong></p> <p>Man Group is a global alternative investment management firm focused on pursuing outperformance for sophisticated clients via our Systematic, Discretionary and Solutions offerings. Powered by talent and advanced technology, our single and multi-manag",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "wd-bakerhughes-R170509",
+   "company": "Baker Hughes",
+   "ats": "workday",
+   "title": "Intern – Product Management – 2027",
+   "location": "IT-FI-FLORENCE-VIA FELICE MATTEUCCI 2",
+   "regions": [
+    "europe",
+    "italy"
+   ],
+   "url": "https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/IT-FI-FLORENCE-VIA-FELICE-MATTEUCCI-2/Intern---Product-Management---2027_R170509",
+   "postedAt": "2026-11-05",
+   "department": "",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "product",
+   "industry": "tech",
+   "tags": [],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "Would you like the opportunity to work in a global energy company? Do you enjoy taking on challenging projects? Join our innovating Internship Program The Baker Hughes Internship is designed to enable students either pursuing a Bachelors’ or Masters’ degree or recently graduated to gain hands-on work experience as the ",
    "hasDeadlineHint": false
   },
   {
@@ -9742,6 +10092,34 @@
    "cycleSource": "title",
    "excerpt": "<div class= content-intro ><p>Waymo is an autonomous driving technology company with the mission to be the world's most trusted driver. Since its start as the Google Self-Driving Car Project in 2009, Waymo has focused on building the Waymo Driver—The World's Most Experienced Driver™—to improve access to mobility while ",
    "hasDeadlineHint": true
+  },
+  {
+   "id": "gh-btgpactual-6239853004",
+   "company": "BTG Pactual",
+   "ats": "greenhouse",
+   "title": "Summer Undergrad 2027",
+   "location": "Brazil, United States and Europe",
+   "regions": [
+    "us",
+    "europe",
+    "latam"
+   ],
+   "url": "https://carreiras.btgpactual.com/vagas?gh_jid=6239853004",
+   "postedAt": "2026-10-30T15:40:08-04:00",
+   "department": "HUMAN RESOURCES BRAZIL - 474",
+   "kind": "early-career",
+   "year": 2027,
+   "yearSource": "title",
+   "season": null,
+   "track": "other",
+   "industry": "finance",
+   "tags": [
+    "investment-banking"
+   ],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "<p><span style= font-family: verdana, geneva, sans-serif; ><span style= font-size: 13.3333px; ><strong>O Programa:</strong></span></span></p> <div>O <strong>BTG Summer Undergrad</strong> é voltado para estudantes universitários que cursam graduação fora do Brasil e têm interesse em realizar um estágio no BTG Pactual en",
+   "hasDeadlineHint": false
   },
   {
    "id": "gh-stripe-8328662",
@@ -10967,6 +11345,32 @@
    "hasDeadlineHint": false
   },
   {
+   "id": "gh-duolingo-8888848002",
+   "company": "Duolingo",
+   "ats": "greenhouse",
+   "title": "Data Scientist, Intern (PhD)",
+   "location": "New York, NY; Pittsburgh, PA",
+   "regions": [
+    "us"
+   ],
+   "url": "https://careers.duolingo.com/jobs/8888848002?gh_jid=8888848002",
+   "postedAt": "2026-10-15T16:00:01-04:00",
+   "department": "University",
+   "kind": "internship",
+   "year": null,
+   "yearSource": null,
+   "season": "summer",
+   "track": "business",
+   "industry": "tech",
+   "tags": [
+    "consumer"
+   ],
+   "cycle": 2027,
+   "cycleSource": "posting-date",
+   "excerpt": "<div class= content-intro ><p>Duolingo is known for making learning fun - and for a green owl with a mind of his own. Behind it all is an ambitious mission: to develop the best education in the world and make it universally available.<br><br>We’re building learning experiences that are effective, fun and hard to put do",
+   "hasDeadlineHint": false
+  },
+  {
    "id": "gh-towerresearchcapital-7077280",
    "company": "Tower Research Capital",
    "ats": "greenhouse",
@@ -11017,6 +11421,30 @@
    "cycle": 2027,
    "cycleSource": "title",
    "excerpt": "<div class= content-intro ><p>Waymo is an autonomous driving technology company with the mission to be the world's most trusted driver. Since its start as the Google Self-Driving Car Project in 2009, Waymo has focused on building the Waymo Driver—The World's Most Experienced Driver™—to improve access to mobility while ",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "wd-southstatebank-R-05804",
+   "company": "SouthState Bank",
+   "ats": "workday",
+   "title": "Summer 2027 Commercial Banking Intern Raleigh, NC",
+   "location": "Raleigh Glenwood",
+   "regions": [
+    "us"
+   ],
+   "url": "https://southstatebank.wd5.myworkdayjobs.com/External/job/Raleigh-Glenwood/Summer-2027-Commercial-Banking-Intern-Raleigh--NC_R-05804-1",
+   "postedAt": "2026-10-15",
+   "department": "",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "other",
+   "industry": "finance",
+   "tags": [],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "The SouthState story is one of steady growth, deep community roots, and an unwavering commitment to helping our customers move forward. Since our beginnings in the 1930s to becoming a trusted financial partner across the South and beyond - we are known for combining personal relationships with forward-thinking solution",
    "hasDeadlineHint": false
   },
   {
@@ -11807,32 +12235,6 @@
    "hasDeadlineHint": false
   },
   {
-   "id": "gh-flowtraders-8260920",
-   "company": "Flow Traders",
-   "ats": "greenhouse",
-   "title": "Summer Trading Internship",
-   "location": "Amsterdam",
-   "regions": [
-    "europe"
-   ],
-   "url": "https://job-boards.greenhouse.io/flowtraders/jobs/8260920",
-   "postedAt": "2026-10-07T10:37:51-04:00",
-   "department": "Trading",
-   "kind": "internship",
-   "year": 2027,
-   "yearSource": "description",
-   "season": "summer",
-   "track": "quant",
-   "industry": "finance",
-   "tags": [
-    "trading"
-   ],
-   "cycle": 2027,
-   "cycleSource": "description",
-   "excerpt": "<p>Flow Traders is looking for entrepreneurial, competitive and analytical talent to join our Trading department as an Intern. What better way to find out if a career in (Quantitative) Trading is something for you, than by experiencing it yourself as a Trading Intern? </p> <p>You will get a 360-degree view of our role ",
-   "hasDeadlineHint": false
-  },
-  {
    "id": "gh-stripe-8257892",
    "company": "Stripe",
    "ats": "greenhouse",
@@ -12118,6 +12520,30 @@
    "cycle": 2027,
    "cycleSource": "title",
    "excerpt": "<div class= content-intro ><p>Lincoln International, Inc. (NYSE: LCLN) is a trusted investment banking advisor to business owners and senior executives of leading private equity firms and their portfolio companies and to public and privately held companies. Our services include mergers and acquisitions advisory, privat",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "wd-southstatebank-R-05801",
+   "company": "SouthState Bank",
+   "ats": "workday",
+   "title": "Summer 2027 Commercial Banking Intern Columbia, SC",
+   "location": "Columbia Gervais",
+   "regions": [
+    "other"
+   ],
+   "url": "https://southstatebank.wd5.myworkdayjobs.com/External/job/Columbia-Gervais/Summer-2027-Commercial-Banking-Intern-Columbia--SC_R-05801",
+   "postedAt": "2026-10-05",
+   "department": "",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "other",
+   "industry": "finance",
+   "tags": [],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "The SouthState story is one of steady growth, deep community roots, and an unwavering commitment to helping our customers move forward. Since our beginnings in the 1930s to becoming a trusted financial partner across the South and beyond - we are known for combining personal relationships with forward-thinking solution",
    "hasDeadlineHint": false
   },
   {
@@ -12618,6 +13044,30 @@
    "hasDeadlineHint": false
   },
   {
+   "id": "wd-bakerhughes-R168915",
+   "company": "Baker Hughes",
+   "ats": "workday",
+   "title": "Intern - Engineering & Technology - 12 Month 2027 Opportunities",
+   "location": "CA-AB-CALGARY-6820 36 STREET SE",
+   "regions": [
+    "canada"
+   ],
+   "url": "https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/CA-AB-CALGARY-6820-36-STREET-SE/Intern---Engineering---Technology---12-Month-2027-Opportunities_R168915",
+   "postedAt": "2026-09-30",
+   "department": "",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "engineering",
+   "industry": "tech",
+   "tags": [],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "University Internships: Engineering and Technology – 2027 opportunities Would you like the opportunity to work in a global energy company? Do you enjoy taking on challenging projects? Join our innovating Internship Program The Baker Hughes Internship is designed to enable students pursuing a Bachelors’ or Masters’ degr",
+   "hasDeadlineHint": false
+  },
+  {
    "id": "gh-schonfeld-8238451",
    "company": "Schonfeld",
    "ats": "greenhouse",
@@ -12749,6 +13199,54 @@
    "cycle": 2027,
    "cycleSource": "posting-date",
    "excerpt": "<p></p> <p>Tower Research Capital is a leading quantitative trading firm founded in 1998. Tower has built its business on a high-performance platform and independent trading teams. We have a 25+ year track record of innovation and a reputation for discovering unique market opportunities.</p> <p>Tower is home to some of",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "wd-southstatebank-R-06296",
+   "company": "SouthState Bank",
+   "ats": "workday",
+   "title": "Summer 2027 IT Business Office Intern (Columbia-Hybrid)",
+   "location": "Columbia Gervais",
+   "regions": [
+    "other"
+   ],
+   "url": "https://southstatebank.wd5.myworkdayjobs.com/External/job/Columbia-Gervais/Summer-2027-IT-Business-Office-Intern--Columbia-Hybrid-_R-06296",
+   "postedAt": "2026-09-29",
+   "department": "",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "other",
+   "industry": "finance",
+   "tags": [],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "The SouthState story is one of steady growth, deep community roots, and an unwavering commitment to helping our customers move forward. Since our beginnings in the 1930s to becoming a trusted financial partner across the South and beyond - we are known for combining personal relationships with forward-thinking solution",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "wd-southstatebank-R-06291",
+   "company": "SouthState Bank",
+   "ats": "workday",
+   "title": "Summer 2027 Loan Operations Intern (Charleston, SC Onsite)",
+   "location": "Charleston Broad Street WMG-LPO",
+   "regions": [
+    "other"
+   ],
+   "url": "https://southstatebank.wd5.myworkdayjobs.com/External/job/Charleston-Broad-Street-WMG-LPO/Summer-2027-Loan-Operations-Intern--Charleston--SC-Onsite-_R-06291",
+   "postedAt": "2026-09-29",
+   "department": "",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "business",
+   "industry": "finance",
+   "tags": [],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "The SouthState story is one of steady growth, deep community roots, and an unwavering commitment to helping our customers move forward. Since our beginnings in the 1930s to becoming a trusted financial partner across the South and beyond - we are known for combining personal relationships with forward-thinking solution",
    "hasDeadlineHint": false
   },
   {
@@ -13946,6 +14444,32 @@
    "hasDeadlineHint": true
   },
   {
+   "id": "gh-waymo-8193731",
+   "company": "Waymo",
+   "ats": "greenhouse",
+   "title": "2027 Summer Intern, MS/PhD, Software Engineer",
+   "location": "San Francisco, California",
+   "regions": [
+    "us"
+   ],
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8193731",
+   "postedAt": "2026-09-14T12:08:24-04:00",
+   "department": "Pipeline (N/A)",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "engineering",
+   "industry": "tech",
+   "tags": [
+    "hardware"
+   ],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "<div class= content-intro ><p>Waymo is an autonomous driving technology company with the mission to be the world's most trusted driver. Since its start as the Google Self-Driving Car Project in 2009, Waymo has focused on building the Waymo Driver—The World's Most Experienced Driver™—to improve access to mobility while ",
+   "hasDeadlineHint": true
+  },
+  {
    "id": "gh-scaleai-4730834005",
    "company": "Scale AI",
    "ats": "greenhouse",
@@ -14732,33 +15256,6 @@
    "yearSource": "description",
    "season": "summer",
    "track": "ai-ml",
-   "industry": "tech",
-   "tags": [
-    "fintech",
-    "crypto"
-   ],
-   "cycle": 2027,
-   "cycleSource": "description",
-   "excerpt": "<div class= content-intro ><p>Ready to do the most impactful work of your career? <a href= https://www.coinbase.com/?utm_campaign=mt_o_m_w_m_m__coi_0_jd-onchain utm_source=coinbase target= _blank >Coinbase</a> is building the future of finance for people, institutions and their agents, with one place to trade crypto, e",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-coinbase-8175471",
-   "company": "Coinbase",
-   "ats": "greenhouse",
-   "title": "Analytics Engineer Intern",
-   "location": "Hybrid - New York, NY",
-   "regions": [
-    "us"
-   ],
-   "url": "https://www.coinbase.com/careers/positions/8175471?gh_jid=8175471",
-   "postedAt": "2026-09-08T18:20:56-04:00",
-   "department": "Internships & Emerging Talent Positions",
-   "kind": "internship",
-   "year": 2027,
-   "yearSource": "description",
-   "season": "summer",
-   "track": "engineering",
    "industry": "tech",
    "tags": [
     "fintech",
@@ -17301,6 +17798,30 @@
    "hasDeadlineHint": false
   },
   {
+   "id": "wd-southstatebank-R-05785",
+   "company": "SouthState Bank",
+   "ats": "workday",
+   "title": "Correspondent Analyst Intern",
+   "location": "Remote Worker",
+   "regions": [
+    "remote"
+   ],
+   "url": "https://southstatebank.wd5.myworkdayjobs.com/External/job/Remote-Worker/Correspondent-Analyst-Intern_R-05785-1",
+   "postedAt": "2026-08-14",
+   "department": "",
+   "kind": "internship",
+   "year": null,
+   "yearSource": null,
+   "season": "summer",
+   "track": "other",
+   "industry": "finance",
+   "tags": [],
+   "cycle": 2027,
+   "cycleSource": "posting-date",
+   "excerpt": "The SouthState story is one of steady growth, deep community roots, and an unwavering commitment to helping our customers move forward. Since our beginnings in the 1930s to becoming a trusted financial partner across the South and beyond - we are known for combining personal relationships with forward-thinking solution",
+   "hasDeadlineHint": false
+  },
+  {
    "id": "gh-dvtrading-4719135005",
    "company": "DV Trading",
    "ats": "greenhouse",
@@ -18832,33 +19353,6 @@
    "cycle": 2027,
    "cycleSource": "title",
    "excerpt": "<p><span style= color: rgb(0, 0, 0); ><strong>About Akuna:</strong></span></p> <p><span style= color: rgb(0, 0, 0); ><span data-contrast= none >Akuna Capital is an innovative trading firm with a strong focus on collaboration, cutting-edge technology, data driven solutions, and automation. We specialize in providing liq",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-drweng-7668776",
-   "company": "DRW",
-   "ats": "greenhouse",
-   "title": "Quantitative Trading Analyst Intern",
-   "location": "Chicago, Illinois",
-   "regions": [
-    "us"
-   ],
-   "url": "https://job-boards.greenhouse.io/drweng/jobs/7668776",
-   "postedAt": "2026-07-13T10:34:56-04:00",
-   "department": "Campus Trading Analyst",
-   "kind": "internship",
-   "year": null,
-   "yearSource": null,
-   "season": "summer",
-   "track": "quant",
-   "industry": "finance",
-   "tags": [
-    "trading",
-    "quant"
-   ],
-   "cycle": 2027,
-   "cycleSource": "posting-date",
-   "excerpt": "<p>Our formula for success is to hire exceptional people, encourage their ideas and reward their results.</p> <p>As a <strong>Quantitative</strong> <strong>Trading Analyst Intern</strong>, you will gain exposure to the dynamic worlds of trading and technology in order to learn what it takes to become a successful and s",
    "hasDeadlineHint": false
   },
   {
@@ -21229,6 +21723,444 @@
    "hasDeadlineHint": false
   },
   {
+   "id": "wd-cambridgeassociates-JR0000442",
+   "company": "Cambridge Associates",
+   "ats": "workday",
+   "title": "2027 MBA Internship Program",
+   "location": "Boston",
+   "regions": [
+    "us"
+   ],
+   "url": "https://cambridgeassociates.wd5.myworkdayjobs.com/Handshake/job/Boston/XMLNAME-2027-MBA-Internship-Program_JR0000442",
+   "postedAt": null,
+   "department": "",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "other",
+   "industry": "finance",
+   "tags": [],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "wd-bakerhughes-R175280",
+   "company": "Baker Hughes",
+   "ats": "workday",
+   "title": "Intern Sustainability - 2027 Opportunities",
+   "location": "MY-KUL-KUALA LUMPUR-21ST FLOOR MENARA TAN & TAN",
+   "regions": [
+    "apac"
+   ],
+   "url": "https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/MY-KUL-KUALA-LUMPUR-21ST-FLOOR-MENARA-TAN--TAN/Intern-Sustainability---2027-Opportunities_R175280",
+   "postedAt": null,
+   "department": "",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "other",
+   "industry": "tech",
+   "tags": [],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "wd-bakerhughes-R168982",
+   "company": "Baker Hughes",
+   "ats": "workday",
+   "title": "Intern Finance & Accounting - 2027 Opportunities",
+   "location": "MY-KUL-KUALA LUMPUR-21ST FLOOR MENARA TAN & TAN",
+   "regions": [
+    "apac"
+   ],
+   "url": "https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/MY-KUL-KUALA-LUMPUR-21ST-FLOOR-MENARA-TAN--TAN/Intern-Finance---Accounting---2027-Opportunities_R168982",
+   "postedAt": null,
+   "department": "",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "business",
+   "industry": "tech",
+   "tags": [],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "wd-bakerhughes-R168909",
+   "company": "Baker Hughes",
+   "ats": "workday",
+   "title": "Manufacturing  Intern - Summer 2027 Opportunities",
+   "location": "US-OK-CLAREMORE-2210 E L ANDERSON BLVD",
+   "regions": [
+    "other"
+   ],
+   "url": "https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/US-OK-CLAREMORE-2210-E-L-ANDERSON-BLVD/Intern---Manufacturing---Summer-2027-Opportunities_R168909",
+   "postedAt": null,
+   "department": "",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "other",
+   "industry": "tech",
+   "tags": [],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "wd-bakerhughes-R168916",
+   "company": "Baker Hughes",
+   "ats": "workday",
+   "title": "Quality Intern - Summer 2027 Opportunities",
+   "location": "GY-Demerara-Georgetown-Tract X Land of Canaan on the Eastern Bank of the Demerara Riv",
+   "regions": [
+    "other"
+   ],
+   "url": "https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/GY-Demerara-Georgetown-Tract-X-Land-of-Canaan-on-the-Eastern-Bank-of-the-Demerara-Riv/Quality-Intern---Summer-2027-Opportunities_R168916",
+   "postedAt": null,
+   "department": "",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "other",
+   "industry": "tech",
+   "tags": [],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "wd-bakerhughes-R168907",
+   "company": "Baker Hughes",
+   "ats": "workday",
+   "title": "Business Intern- Summer 2027 Opportunities",
+   "location": "US-AK-ANCHORAGE-795 EAST 94TH AVENUE",
+   "regions": [
+    "other"
+   ],
+   "url": "https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/US-AK-ANCHORAGE-795-EAST-94TH-AVENUE/Business-Intern--Summer-2027-Opportunities_R168907",
+   "postedAt": null,
+   "department": "",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "other",
+   "industry": "tech",
+   "tags": [],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "wd-bakerhughes-R168892",
+   "company": "Baker Hughes",
+   "ats": "workday",
+   "title": "Business Intern - Summer 2027 Opportunities",
+   "location": "US-TX-HOUSTON - 6760 Concord Park",
+   "regions": [
+    "us"
+   ],
+   "url": "https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/US-TX-HOUSTON---6760-Concord-Park/Business-Intern---Summer-2027-Opportunities_R168892",
+   "postedAt": null,
+   "department": "",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "other",
+   "industry": "tech",
+   "tags": [],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "wd-bakerhughes-R170297",
+   "company": "Baker Hughes",
+   "ats": "workday",
+   "title": "Intern – Engineering – 2027 (M/F/D)",
+   "location": "IT-FI-FLORENCE-VIA FELICE MATTEUCCI 2",
+   "regions": [
+    "europe",
+    "italy"
+   ],
+   "url": "https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/IT-FI-FLORENCE-VIA-FELICE-MATTEUCCI-2/Intern---Engineering---2027--M-F-D-_R170297",
+   "postedAt": null,
+   "department": "",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "engineering",
+   "industry": "tech",
+   "tags": [],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "wd-bakerhughes-R171707",
+   "company": "Baker Hughes",
+   "ats": "workday",
+   "title": "Intern - Manufacturing - 2027 (M/F/D)",
+   "location": "IT-VV-VIBO VALENTIA-VIA LE MARINATE",
+   "regions": [
+    "other"
+   ],
+   "url": "https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/IT-VV-VIBO-VALENTIA-VIA-LE-MARINATE/Intern---Manufacturing---2027--M-F-D-_R171707",
+   "postedAt": null,
+   "department": "",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "other",
+   "industry": "tech",
+   "tags": [],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "wd-bakerhughes-R173788",
+   "company": "Baker Hughes",
+   "ats": "workday",
+   "title": "Intern – Manufacturing - 2027 (M/F/D)",
+   "location": "IT-FI-FLORENCE-VIA PERFETTI RICASOLI 78",
+   "regions": [
+    "europe",
+    "italy"
+   ],
+   "url": "https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/IT-FI-FLORENCE-VIA-PERFETTI-RICASOLI-78/Intern---Manufacturing---2027--M-F-D-_R173788",
+   "postedAt": null,
+   "department": "",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "other",
+   "industry": "tech",
+   "tags": [],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "wd-bakerhughes-R173964",
+   "company": "Baker Hughes",
+   "ats": "workday",
+   "title": "Intern - Service - 2027 (M/F/D)",
+   "location": "IT-FI-FLORENCE-VIA FELICE MATTEUCCI 2",
+   "regions": [
+    "europe",
+    "italy"
+   ],
+   "url": "https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/IT-FI-FLORENCE-VIA-FELICE-MATTEUCCI-2/Intern---Service---2027--M-F-D-_R173964",
+   "postedAt": null,
+   "department": "",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "other",
+   "industry": "tech",
+   "tags": [],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "wd-bakerhughes-R169855",
+   "company": "Baker Hughes",
+   "ats": "workday",
+   "title": "Field Engineering Intern- Summer 2027 Opportunities",
+   "location": "US-PA-CANONSBURG-400 TECHNOLOGY DRIVE",
+   "regions": [
+    "other"
+   ],
+   "url": "https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/US-PA-CANONSBURG-400-TECHNOLOGY-DRIVE/Field-Engineering-Intern--Summer-2027-Opportunities_R169855",
+   "postedAt": null,
+   "department": "",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "engineering",
+   "industry": "tech",
+   "tags": [],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "wd-bakerhughes-R168901",
+   "company": "Baker Hughes",
+   "ats": "workday",
+   "title": "Field Engineer Intern - Summer 2027 Opportunities",
+   "location": "US-CA-SHAFTER-3901 FANUCCHI WAY",
+   "regions": [
+    "other"
+   ],
+   "url": "https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/US-CA-SHAFTER-3901-FANUCCHI-WAY/Field-Engineer-Intern---Summer-2027-Opportunities_R168901",
+   "postedAt": null,
+   "department": "",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "engineering",
+   "industry": "tech",
+   "tags": [],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "wd-bakerhughes-R170763",
+   "company": "Baker Hughes",
+   "ats": "workday",
+   "title": "Intern – Sourcing Specialist – 2027 (M/F/D)",
+   "location": "IT-FI-FLORENCE-VIA FELICE MATTEUCCI 2",
+   "regions": [
+    "europe",
+    "italy"
+   ],
+   "url": "https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/IT-FI-FLORENCE-VIA-FELICE-MATTEUCCI-2/Intern---Sourcing-Specialist---2027--M-F-D-_R170763",
+   "postedAt": null,
+   "department": "",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "other",
+   "industry": "tech",
+   "tags": [],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "wd-bakerhughes-R173797",
+   "company": "Baker Hughes",
+   "ats": "workday",
+   "title": "Intern – Product Analyst – 2027 (M/F/D)",
+   "location": "IT-FI-FLORENCE-VIA PERFETTI RICASOLI 78",
+   "regions": [
+    "europe",
+    "italy"
+   ],
+   "url": "https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/IT-FI-FLORENCE-VIA-PERFETTI-RICASOLI-78/Intern---Product-Analyst---2027--M-F-D-_R173797",
+   "postedAt": null,
+   "department": "",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "other",
+   "industry": "tech",
+   "tags": [],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "wd-bakerhughes-R174771",
+   "company": "Baker Hughes",
+   "ats": "workday",
+   "title": "Intern – System Engineering – 2027 (M/F/D)",
+   "location": "DE-CELLE-BAKER-HUGHES-STRASSE 1",
+   "regions": [
+    "other"
+   ],
+   "url": "https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/DE-CELLE-BAKER-HUGHES-STRASSE-1/Intern---System-Engineering---2027--M-F-D-_R174771",
+   "postedAt": null,
+   "department": "",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "engineering",
+   "industry": "tech",
+   "tags": [],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "wd-bakerhughes-R171500",
+   "company": "Baker Hughes",
+   "ats": "workday",
+   "title": "Intern – Materials Planning and Execution Specialist - 2027 (M/F/D)",
+   "location": "IT-FI-FLORENCE-VIA FELICE MATTEUCCI 2",
+   "regions": [
+    "europe",
+    "italy"
+   ],
+   "url": "https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/IT-FI-FLORENCE-VIA-FELICE-MATTEUCCI-2/Intern---Materials-Planning-and-Execution-Specialist---2027--M-F-D-_R171500",
+   "postedAt": null,
+   "department": "",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "other",
+   "industry": "tech",
+   "tags": [],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "wd-bakerhughes-R168904",
+   "company": "Baker Hughes",
+   "ats": "workday",
+   "title": "Intern/Co-op - Field Engineer - Spring 2027 Opportunities",
+   "location": "2 Locations",
+   "regions": [
+    "other"
+   ],
+   "url": "https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/US-WY-ROCK-SPRINGS-240-INDUSTRIAL-DRIVE/Intern-Co-op---Field-Engineer---Spring-2027-Opportunities_R168904",
+   "postedAt": null,
+   "department": "",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "spring",
+   "track": "engineering",
+   "industry": "tech",
+   "tags": [],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "",
+   "hasDeadlineHint": false
+  },
+  {
    "id": "manual-0-ch-jobs/jobs/businessanalystintern-15275",
    "company": "McKinsey & Company",
    "ats": "manual",
@@ -22233,6 +23165,30 @@
    "cycle": 2026,
    "cycleSource": "title",
    "excerpt": "<div class= content-intro ><p><span data-teams= true ><span class= ui-provider a b c d e f g h i j k l m n o p q r s t u v w x y z ab ac ae af ag ah ai aj ak >We are global private markets specialists delivering tailored investment solutions, advisory services, and impactful, data driven insights to the world’s investo",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "wd-bakerhughes-R166163",
+   "company": "Baker Hughes",
+   "ats": "workday",
+   "title": "Intern - Engineering - 2026 (M/F/D)",
+   "location": "HU-PE-FOT-EAST GATE BUSINESS PARK",
+   "regions": [
+    "other"
+   ],
+   "url": "https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/HU-PE-FOT-EAST-GATE-BUSINESS-PARK/Emerging-Talent--Enginering-Intern-2026-Opportunities--Ft---M-F-D-_R166163",
+   "postedAt": "2026-09-09",
+   "department": "",
+   "kind": "internship",
+   "year": 2026,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "engineering",
+   "industry": "tech",
+   "tags": [],
+   "cycle": 2026,
+   "cycleSource": "title",
+   "excerpt": "Would you like the opportunity to work in a global energy company? Do you enjoy taking on challenging projects? Join our innovating Internship Program The Baker Hughes Internship is designed to enable students either pursuing a Bachelors’ or Masters’ degree to gain hands-on work experience as the foundation of their pr",
    "hasDeadlineHint": false
   },
   {
@@ -26363,6 +27319,391 @@
    "cycle": null,
    "cycleSource": null,
    "excerpt": "A World-Changing Company Palantir builds the world’s leading software for data-driven decisions and operations. By bringing the right data to the people who need it, our platforms empower our partners to develop lifesaving drugs, forecast supply chain disruptions, locate missing children, and more. The Role The Privacy",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "wd-global-R0032304",
+   "company": "Global Atlantic",
+   "ats": "workday",
+   "title": "Marketing Intern",
+   "location": "Newton Office",
+   "regions": [
+    "other"
+   ],
+   "url": "https://global.wd1.myworkdayjobs.com/globalpartnerscareers/job/Newton-Office/Marketing-Intern_R0032304-1",
+   "postedAt": null,
+   "department": "",
+   "kind": "internship",
+   "year": null,
+   "yearSource": null,
+   "season": "summer",
+   "track": "business",
+   "industry": "tech",
+   "tags": [],
+   "cycle": null,
+   "cycleSource": null,
+   "excerpt": "",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "wd-global-R0032322",
+   "company": "Global Atlantic",
+   "ats": "workday",
+   "title": "Terminal Intern",
+   "location": "Newton Office",
+   "regions": [
+    "other"
+   ],
+   "url": "https://global.wd1.myworkdayjobs.com/globalpartnerscareers/job/Newton-Office/Terminal-Intern_R0032322",
+   "postedAt": null,
+   "department": "",
+   "kind": "internship",
+   "year": null,
+   "yearSource": null,
+   "season": "summer",
+   "track": "other",
+   "industry": "tech",
+   "tags": [],
+   "cycle": null,
+   "cycleSource": null,
+   "excerpt": "",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "wd-global-R0032289",
+   "company": "Global Atlantic",
+   "ats": "workday",
+   "title": "National Wholesale Intern",
+   "location": "Newton Office",
+   "regions": [
+    "other"
+   ],
+   "url": "https://global.wd1.myworkdayjobs.com/globalpartnerscareers/job/Newton-Office/National-Wholesale-Intern_R0032289-1",
+   "postedAt": null,
+   "department": "",
+   "kind": "internship",
+   "year": null,
+   "yearSource": null,
+   "season": "summer",
+   "track": "other",
+   "industry": "tech",
+   "tags": [],
+   "cycle": null,
+   "cycleSource": null,
+   "excerpt": "",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "wd-global-R0032307",
+   "company": "Global Atlantic",
+   "ats": "workday",
+   "title": "Category Management Intern",
+   "location": "Newton Office",
+   "regions": [
+    "other"
+   ],
+   "url": "https://global.wd1.myworkdayjobs.com/globalpartnerscareers/job/Newton-Office/Category-Management-Intern_R0032307",
+   "postedAt": null,
+   "department": "",
+   "kind": "internship",
+   "year": null,
+   "yearSource": null,
+   "season": "summer",
+   "track": "other",
+   "industry": "tech",
+   "tags": [],
+   "cycle": null,
+   "cycleSource": null,
+   "excerpt": "",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "wd-global-R0032296",
+   "company": "Global Atlantic",
+   "ats": "workday",
+   "title": "IT Service Desk Intern",
+   "location": "Newton Office",
+   "regions": [
+    "other"
+   ],
+   "url": "https://global.wd1.myworkdayjobs.com/globalpartnerscareers/job/Newton-Office/IT-Service-Desk-Intern_R0032296",
+   "postedAt": null,
+   "department": "",
+   "kind": "internship",
+   "year": null,
+   "yearSource": null,
+   "season": "summer",
+   "track": "other",
+   "industry": "tech",
+   "tags": [],
+   "cycle": null,
+   "cycleSource": null,
+   "excerpt": "",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "wd-global-R0032295",
+   "company": "Global Atlantic",
+   "ats": "workday",
+   "title": "IT Retail L2 Support Intern",
+   "location": "Newton Office",
+   "regions": [
+    "other"
+   ],
+   "url": "https://global.wd1.myworkdayjobs.com/globalpartnerscareers/job/Newton-Office/IT-Retail-L2-Support-Intern_R0032295-1",
+   "postedAt": null,
+   "department": "",
+   "kind": "internship",
+   "year": null,
+   "yearSource": null,
+   "season": "summer",
+   "track": "other",
+   "industry": "tech",
+   "tags": [],
+   "cycle": null,
+   "cycleSource": null,
+   "excerpt": "",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "wd-global-R0032283",
+   "company": "Global Atlantic",
+   "ats": "workday",
+   "title": "Car Wash Club Operations & Marketing Intern",
+   "location": "Newton Office",
+   "regions": [
+    "other"
+   ],
+   "url": "https://global.wd1.myworkdayjobs.com/globalpartnerscareers/job/Newton-Office/Car-Wash-Club-Operations---Marketing-Intern_R0032283",
+   "postedAt": null,
+   "department": "",
+   "kind": "internship",
+   "year": null,
+   "yearSource": null,
+   "season": "summer",
+   "track": "business",
+   "industry": "tech",
+   "tags": [],
+   "cycle": null,
+   "cycleSource": null,
+   "excerpt": "",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "wd-bakerhughes-R166306",
+   "company": "Baker Hughes",
+   "ats": "workday",
+   "title": "Intern - Engineering - 2026 Opportunities",
+   "location": "VN-VUNG TAU CITY-65A 30/4 ROAD WARD 9",
+   "regions": [
+    "other"
+   ],
+   "url": "https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/VN-VUNG-TAU-CITY-65A-304-ROAD-WARD-9/Emerging-Talent---Engineering-Intern--Vietnam--2026-Opportunities_R166306",
+   "postedAt": null,
+   "department": "",
+   "kind": "internship",
+   "year": 2026,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "engineering",
+   "industry": "tech",
+   "tags": [],
+   "cycle": 2026,
+   "cycleSource": "title",
+   "excerpt": "",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "wd-bakerhughes-R158192",
+   "company": "Baker Hughes",
+   "ats": "workday",
+   "title": "Intern – Engineering – 2026 (M/F/D)",
+   "location": "PL-PDK-WARSAW-ALEJA KRAKOWSKA 110/114 BLD 3014613",
+   "regions": [
+    "europe"
+   ],
+   "url": "https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/PL-PDK-WARSAW-ALEJA-KRAKOWSKA-110114-BLD-3014613/Emerging-Talent--Engineering-Intern-2026-Opportunities--Warsaw-_R158192-1",
+   "postedAt": null,
+   "department": "",
+   "kind": "internship",
+   "year": 2026,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "engineering",
+   "industry": "tech",
+   "tags": [],
+   "cycle": 2026,
+   "cycleSource": "title",
+   "excerpt": "",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "wd-bakerhughes-R158468",
+   "company": "Baker Hughes",
+   "ats": "workday",
+   "title": "Intern - Services - 2026 (M/F/D)",
+   "location": "IT-FI-FLORENCE-VIA FELICE MATTEUCCI 2",
+   "regions": [
+    "europe",
+    "italy"
+   ],
+   "url": "https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/IT-FI-FLORENCE-VIA-FELICE-MATTEUCCI-2/Emerging-Talent---Services-Intern-2026-Opportunities--Florence-_R158468",
+   "postedAt": null,
+   "department": "",
+   "kind": "internship",
+   "year": 2026,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "other",
+   "industry": "tech",
+   "tags": [],
+   "cycle": 2026,
+   "cycleSource": "title",
+   "excerpt": "",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "wd-ncratleos-R1154684",
+   "company": "NCR Atleos",
+   "ats": "workday",
+   "title": "Technology Intern",
+   "location": "2 Locations",
+   "regions": [
+    "other"
+   ],
+   "url": "https://ncratleos.wd1.myworkdayjobs.com/ext_intern/job/ATLANTA-GA-USA/Technology-Intern_R1154684",
+   "postedAt": null,
+   "department": "",
+   "kind": "internship",
+   "year": null,
+   "yearSource": null,
+   "season": "summer",
+   "track": "other",
+   "industry": "tech",
+   "tags": [],
+   "cycle": null,
+   "cycleSource": null,
+   "excerpt": "",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "wd-ncratleos-R1154689",
+   "company": "NCR Atleos",
+   "ats": "workday",
+   "title": "Legal Intern",
+   "location": "ATLANTA, GA, USA",
+   "regions": [
+    "us"
+   ],
+   "url": "https://ncratleos.wd1.myworkdayjobs.com/ext_intern/job/ATLANTA-GA-USA/Legal-Intern_R1154689",
+   "postedAt": null,
+   "department": "",
+   "kind": "internship",
+   "year": null,
+   "yearSource": null,
+   "season": "summer",
+   "track": "business",
+   "industry": "tech",
+   "tags": [],
+   "cycle": null,
+   "cycleSource": null,
+   "excerpt": "",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "wd-ncratleos-R1154691",
+   "company": "NCR Atleos",
+   "ats": "workday",
+   "title": "Sales Intern",
+   "location": "ATLANTA, GA, USA",
+   "regions": [
+    "us"
+   ],
+   "url": "https://ncratleos.wd1.myworkdayjobs.com/ext_intern/job/ATLANTA-GA-USA/Sales-Intern_R1154691",
+   "postedAt": null,
+   "department": "",
+   "kind": "internship",
+   "year": null,
+   "yearSource": null,
+   "season": "summer",
+   "track": "business",
+   "industry": "tech",
+   "tags": [],
+   "cycle": null,
+   "cycleSource": null,
+   "excerpt": "",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "wd-ncratleos-R1154686",
+   "company": "NCR Atleos",
+   "ats": "workday",
+   "title": "Data Science Intern",
+   "location": "2 Locations",
+   "regions": [
+    "other"
+   ],
+   "url": "https://ncratleos.wd1.myworkdayjobs.com/ext_intern/job/ATLANTA-GA-USA/Data-Science-Intern_R1154686",
+   "postedAt": null,
+   "department": "",
+   "kind": "internship",
+   "year": null,
+   "yearSource": null,
+   "season": "summer",
+   "track": "other",
+   "industry": "tech",
+   "tags": [],
+   "cycle": null,
+   "cycleSource": null,
+   "excerpt": "",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "wd-ncratleos-R1154690",
+   "company": "NCR Atleos",
+   "ats": "workday",
+   "title": "Global Operations Intern",
+   "location": "ATLANTA, GA, USA",
+   "regions": [
+    "us"
+   ],
+   "url": "https://ncratleos.wd1.myworkdayjobs.com/ext_intern/job/ATLANTA-GA-USA/Global-Operations-Intern_R1154690",
+   "postedAt": null,
+   "department": "",
+   "kind": "internship",
+   "year": null,
+   "yearSource": null,
+   "season": "summer",
+   "track": "business",
+   "industry": "tech",
+   "tags": [],
+   "cycle": null,
+   "cycleSource": null,
+   "excerpt": "",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "wd-ncratleos-R1154692",
+   "company": "NCR Atleos",
+   "ats": "workday",
+   "title": "Professional Services Consultant Intern",
+   "location": "ATLANTA, GA, USA",
+   "regions": [
+    "us"
+   ],
+   "url": "https://ncratleos.wd1.myworkdayjobs.com/ext_intern/job/ATLANTA-GA-USA/Professional-Services-Consultant-Intern_R1154692",
+   "postedAt": null,
+   "department": "",
+   "kind": "internship",
+   "year": null,
+   "yearSource": null,
+   "season": "summer",
+   "track": "consulting",
+   "industry": "tech",
+   "tags": [],
+   "cycle": null,
+   "cycleSource": null,
+   "excerpt": "",
    "hasDeadlineHint": false
   }
  ]
