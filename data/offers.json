@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T05:45:45.306Z",
+ "generatedAt": "2026-12-24T13:40:07.361Z",
  "target": {
   "year": 2027,
   "season": "summer",
@@ -7,27 +7,27 @@
   "windowEnd": "2027-07-31"
  },
  "counts": {
-  "total": 780,
+  "total": 781,
   "byYear": {
    "2026": 16,
    "2027": 367,
-   "2028": 38,
-   "non precisee": 359
+   "2028": 37,
+   "non precisee": 361
   },
   "byCycle": {
    "2026": 16,
-   "2027": 611,
-   "2028": 38,
-   "non precisee": 115
+   "2027": 620,
+   "2028": 37,
+   "non precisee": 108
   },
   "byIndustry": {
-   "tech": 433,
+   "tech": 434,
    "finance": 274,
    "consulting": 73
   },
   "byKind": {
+   "internship": 609,
    "graduate": 148,
-   "internship": 608,
    "early-career": 24
   }
  },
@@ -200,6 +200,13 @@
    "ok": true
   },
   {
+   "company": "Snowflake",
+   "token": "snowflake",
+   "ats": "ashby",
+   "found": 10,
+   "ok": true
+  },
+  {
    "company": "Lincoln International",
    "token": "lincolninternational",
    "ats": "greenhouse",
@@ -224,13 +231,6 @@
    "company": "Affirm",
    "token": "affirm",
    "ats": "greenhouse",
-   "found": 9,
-   "ok": true
-  },
-  {
-   "company": "Snowflake",
-   "token": "snowflake",
-   "ats": "ashby",
    "found": 9,
    "ok": true
   },
@@ -491,12 +491,6 @@
    "ok": true
   },
   {
-   "company": "Raymond James",
-   "ats": "workday",
-   "found": 3,
-   "ok": true
-  },
-  {
    "company": "Back Market",
    "token": "backmarket",
    "ats": "ashby",
@@ -522,6 +516,12 @@
    "token": "moloco",
    "ats": "greenhouse",
    "found": 3,
+   "ok": true
+  },
+  {
+   "company": "Arrowstreet Capital",
+   "ats": "workday",
+   "found": 2,
    "ok": true
   },
   {
@@ -597,13 +597,6 @@
   {
    "company": "Helsing",
    "token": "helsing",
-   "ats": "greenhouse",
-   "found": 2,
-   "ok": true
-  },
-  {
-   "company": "Mirakl",
-   "token": "mirakl",
    "ats": "greenhouse",
    "found": 2,
    "ok": true
@@ -728,6 +721,12 @@
    "ok": true
   },
   {
+   "company": "Sands Capital",
+   "ats": "workday",
+   "found": 1,
+   "ok": true
+  },
+  {
    "company": "Weiss Asset Management",
    "token": "weissassetmanagement",
    "ats": "greenhouse",
@@ -770,16 +769,16 @@
    "ok": true
   },
   {
-   "company": "D.A. Davidson",
-   "token": "dadavidson",
-   "ats": "lever",
+   "company": "Dropbox",
+   "token": "dropbox",
+   "ats": "greenhouse",
    "found": 1,
    "ok": true
   },
   {
-   "company": "Dropbox",
-   "token": "dropbox",
-   "ats": "greenhouse",
+   "company": "D.A. Davidson",
+   "token": "dadavidson",
+   "ats": "lever",
    "found": 1,
    "ok": true
   },
@@ -812,6 +811,13 @@
    "ok": true
   },
   {
+   "company": "Mirakl",
+   "token": "mirakl",
+   "ats": "greenhouse",
+   "found": 1,
+   "ok": true
+  },
+  {
    "company": "Modal",
    "token": "modal",
    "ats": "ashby",
@@ -822,6 +828,13 @@
    "company": "Nuro",
    "token": "nuro",
    "ats": "greenhouse",
+   "found": 1,
+   "ok": true
+  },
+  {
+   "company": "OakNorth",
+   "token": "oaknorth",
+   "ats": "ashby",
    "found": 1,
    "ok": true
   },
@@ -910,14 +923,14 @@
    "ok": true
   },
   {
-   "company": "Apollo Global",
+   "company": "abrdn",
    "ats": "workday",
    "found": 0,
    "ok": false,
    "error": "HTTP 429"
   },
   {
-   "company": "Arrowstreet Capital",
+   "company": "Alantra",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -931,18 +944,18 @@
    "ok": true
   },
   {
-   "company": "Bank of America",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
    "company": "Betterment",
    "token": "betterment",
    "ats": "greenhouse",
    "found": 0,
    "ok": true
+  },
+  {
+   "company": "Ardian",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
    "company": "BlackEdge Capital",
@@ -966,7 +979,7 @@
    "ok": true
   },
   {
-   "company": "Barings",
+   "company": "Barclays",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -980,21 +993,14 @@
    "ok": true
   },
   {
-   "company": "abrdn",
+   "company": "Apollo Global",
    "ats": "workday",
    "found": 0,
    "ok": false,
    "error": "HTTP 429"
   },
   {
-   "company": "Alantra",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
-   "company": "Ardian",
+   "company": "Barings",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -1015,13 +1021,6 @@
    "ok": true
   },
   {
-   "company": "Barclays",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
    "company": "BlackRock",
    "ats": "workday",
    "found": 0,
@@ -1030,6 +1029,13 @@
   },
   {
    "company": "Blackstone",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
+   "company": "Blue Owl Capital",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -1050,11 +1056,11 @@
    "ok": true
   },
   {
-   "company": "Blue Owl Capital",
-   "ats": "workday",
+   "company": "Crypto com",
+   "token": "crypto",
+   "ats": "lever",
    "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
+   "ok": true
   },
   {
    "company": "Dimensional Fund Advisors",
@@ -1062,6 +1068,13 @@
    "ats": "ashby",
    "found": 0,
    "ok": true
+  },
+  {
+   "company": "Cambridge Associates",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
    "company": "FalconX",
@@ -1092,16 +1105,15 @@
    "ok": true
   },
   {
-   "company": "Cambridge Associates",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
    "company": "Genesis Quant Capital",
    "token": "genesis",
    "ats": "lever",
+   "found": 0,
+   "ok": true
+  },
+  {
+   "company": "Bank of America",
+   "ats": "workday",
    "found": 0,
    "ok": true
   },
@@ -1113,13 +1125,6 @@
    "ok": true
   },
   {
-   "company": "Citi",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
    "company": "Jane Street",
    "token": "janestreet",
    "ats": "greenhouse",
@@ -1127,11 +1132,11 @@
    "ok": true
   },
   {
-   "company": "Crypto com",
-   "token": "crypto",
-   "ats": "lever",
+   "company": "Citi",
+   "ats": "workday",
    "found": 0,
-   "ok": true
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
    "company": "Level Equity",
@@ -1148,14 +1153,14 @@
    "ok": true
   },
   {
-   "company": "Fifth Third Bank",
+   "company": "CIBC",
    "ats": "workday",
    "found": 0,
    "ok": false,
    "error": "HTTP 429"
   },
   {
-   "company": "Houlihan Lokey",
+   "company": "Fifth Third Bank",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -1169,7 +1174,7 @@
    "ok": true
   },
   {
-   "company": "Deutsche Bank",
+   "company": "Houlihan Lokey",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -1183,9 +1188,23 @@
    "ok": true
   },
   {
+   "company": "Deutsche Bank",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
    "company": "Modern Treasury",
    "token": "moderntreasury",
    "ats": "ashby",
+   "found": 0,
+   "ok": true
+  },
+  {
+   "company": "National Bank of Canada",
+   "token": "national",
+   "ats": "greenhouse",
    "found": 0,
    "ok": true
   },
@@ -1197,28 +1216,7 @@
    "error": "HTTP 429"
   },
   {
-   "company": "National Bank of Canada",
-   "token": "national",
-   "ats": "greenhouse",
-   "found": 0,
-   "ok": true
-  },
-  {
    "company": "KeyBank",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
-   "company": "Mastercard",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
-   "company": "Moelis & Company",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -1232,6 +1230,13 @@
    "ok": true
   },
   {
+   "company": "OKX",
+   "token": "okx",
+   "ats": "greenhouse",
+   "found": 0,
+   "ok": true
+  },
+  {
    "company": "Old Mission Capital",
    "token": "oldmissioncapital",
    "ats": "greenhouse",
@@ -1239,7 +1244,7 @@
    "ok": true
   },
   {
-   "company": "Nationwide",
+   "company": "Mastercard",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -1251,20 +1256,6 @@
    "ats": "ashby",
    "found": 0,
    "ok": true
-  },
-  {
-   "company": "OKX",
-   "token": "okx",
-   "ats": "greenhouse",
-   "found": 0,
-   "ok": true
-  },
-  {
-   "company": "Northwestern Mutual",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
   },
   {
    "company": "Pharo Management",
@@ -1281,21 +1272,14 @@
    "ok": true
   },
   {
+   "company": "Moelis & Company",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
    "company": "Lloyds Banking Group",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
-   "company": "Lombard Odier IM",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
-   "company": "CIBC",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -1309,6 +1293,20 @@
    "ok": true
   },
   {
+   "company": "Quantbot Technologies",
+   "token": "quantbot-technologies",
+   "ats": "greenhouse",
+   "found": 0,
+   "ok": true
+  },
+  {
+   "company": "Nationwide",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
    "company": "Ripple",
    "token": "ripple",
    "ats": "greenhouse",
@@ -1316,11 +1314,11 @@
    "ok": true
   },
   {
-   "company": "Quantbot Technologies",
-   "token": "quantbot-technologies",
-   "ats": "greenhouse",
+   "company": "Lombard Odier IM",
+   "ats": "workday",
    "found": 0,
-   "ok": true
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
    "company": "LSEG",
@@ -1336,6 +1334,13 @@
    "found": 0,
    "ok": false,
    "error": "HTTP 403"
+  },
+  {
+   "company": "Northwestern Mutual",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
    "company": "Simplex Trading",
@@ -1359,18 +1364,18 @@
    "error": "HTTP 429"
   },
   {
+   "company": "Raymond James",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
    "company": "Trade Republic",
    "token": "traderepublic",
    "ats": "greenhouse",
    "found": 0,
    "ok": true
-  },
-  {
-   "company": "Sands Capital",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
   },
   {
    "company": "Unit",
@@ -1422,14 +1427,7 @@
    "ok": true
   },
   {
-   "company": "U.S. Bank",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
-   "company": "SouthState Bank",
+   "company": "Visa",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -1464,13 +1462,6 @@
    "ok": true
   },
   {
-   "company": "Visa",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
    "company": "Triton Partners",
    "ats": "workday",
    "found": 0,
@@ -1485,8 +1476,15 @@
    "ok": true
   },
   {
-   "company": "Point B",
-   "token": "pointb",
+   "company": "SouthState Bank",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
+   "company": "Oliver Wyman",
+   "token": "oliverwyman",
    "ats": "lever",
    "found": 0,
    "ok": true
@@ -1499,8 +1497,8 @@
    "ok": true
   },
   {
-   "company": "Oliver Wyman",
-   "token": "oliverwyman",
+   "company": "Point B",
+   "token": "pointb",
    "ats": "lever",
    "found": 0,
    "ok": true
@@ -1511,13 +1509,6 @@
    "ats": "greenhouse",
    "found": 0,
    "ok": true
-  },
-  {
-   "company": "Baker Tilly",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
   },
   {
    "company": "Thoughtworks",
@@ -1541,25 +1532,11 @@
    "ok": true
   },
   {
-   "company": "Gartner",
+   "company": "Baker Tilly",
    "ats": "workday",
    "found": 0,
    "ok": false,
    "error": "HTTP 429"
-  },
-  {
-   "company": "Accenture",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
-   "company": "Agicap",
-   "token": "agicap",
-   "ats": "lever",
-   "found": 0,
-   "ok": true
   },
   {
    "company": "Airtable",
@@ -1569,15 +1546,22 @@
    "ok": true
   },
   {
-   "company": "Alpha FMC",
-   "token": "alphafmc",
+   "company": "Algolia",
+   "token": "algolia",
    "ats": "greenhouse",
    "found": 0,
    "ok": true
   },
   {
-   "company": "Algolia",
-   "token": "algolia",
+   "company": "Agicap",
+   "token": "agicap",
+   "ats": "lever",
+   "found": 0,
+   "ok": true
+  },
+  {
+   "company": "Alpha FMC",
+   "token": "alphafmc",
    "ats": "greenhouse",
    "found": 0,
    "ok": true
@@ -1597,16 +1581,16 @@
    "ok": true
   },
   {
-   "company": "Ardea Partners",
-   "token": "ardea-partners",
-   "ats": "ashby",
+   "company": "AQ Technology Partners",
+   "token": "aqtechnologypartners",
+   "ats": "greenhouse",
    "found": 0,
    "ok": true
   },
   {
-   "company": "AQ Technology Partners",
-   "token": "aqtechnologypartners",
-   "ats": "greenhouse",
+   "company": "Ardea Partners",
+   "token": "ardea-partners",
+   "ats": "ashby",
    "found": 0,
    "ok": true
   },
@@ -1625,6 +1609,27 @@
    "ok": true
   },
   {
+   "company": "Accenture",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
+   "company": "Gartner",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
+   "company": "Guidehouse",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
    "company": "Baringa",
    "token": "baringa",
    "ats": "greenhouse",
@@ -1639,7 +1644,7 @@
    "ok": true
   },
   {
-   "company": "Guidehouse",
+   "company": "Stout",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -1660,14 +1665,7 @@
    "ok": true
   },
   {
-   "company": "Stout",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
-   "company": "Baker Hughes",
+   "company": "Ankura",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -1688,14 +1686,21 @@
    "ok": true
   },
   {
-   "company": "Brown Edwards",
+   "company": "U.S. Bank",
    "ats": "workday",
    "found": 0,
    "ok": false,
    "error": "HTTP 429"
   },
   {
-   "company": "Brown Gibbons Lang & Company",
+   "company": "Baker Hughes",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
+   "company": "AVEVA",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -1707,13 +1712,6 @@
    "ats": "greenhouse",
    "found": 0,
    "ok": true
-  },
-  {
-   "company": "AVEVA",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
   },
   {
    "company": "Baillie Gifford",
@@ -1730,8 +1728,22 @@
    "ok": true
   },
   {
+   "company": "Brown Edwards",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
    "company": "Cohere",
    "token": "cohere",
+   "ats": "ashby",
+   "found": 0,
+   "ok": true
+  },
+  {
+   "company": "Confluent",
+   "token": "confluent",
    "ats": "ashby",
    "found": 0,
    "ok": true
@@ -1744,9 +1756,16 @@
    "error": "HTTP 429"
   },
   {
-   "company": "Confluent",
-   "token": "confluent",
-   "ats": "ashby",
+   "company": "Brown Gibbons Lang & Company",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
+   "company": "Contentsquare",
+   "token": "contentsquare",
+   "ats": "lever",
    "found": 0,
    "ok": true
   },
@@ -1754,13 +1773,6 @@
    "company": "Copper.co",
    "token": "copperco",
    "ats": "greenhouse",
-   "found": 0,
-   "ok": true
-  },
-  {
-   "company": "Contentsquare",
-   "token": "contentsquare",
-   "ats": "lever",
    "found": 0,
    "ok": true
   },
@@ -1779,7 +1791,7 @@
    "ok": true
   },
   {
-   "company": "Ankura",
+   "company": "Cadence",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -1828,13 +1840,6 @@
    "ok": true
   },
   {
-   "company": "Ducera Partners",
-   "token": "ducerapartners",
-   "ats": "greenhouse",
-   "found": 0,
-   "ok": true
-  },
-  {
    "company": "Cboe Global Markets",
    "ats": "workday",
    "found": 0,
@@ -1842,11 +1847,11 @@
    "error": "HTTP 429"
   },
   {
-   "company": "Cadence",
-   "ats": "workday",
+   "company": "Ducera Partners",
+   "token": "ducerapartners",
+   "ats": "greenhouse",
    "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
+   "ok": true
   },
   {
    "company": "Elastic",
@@ -1940,7 +1945,7 @@
    "error": "HTTP 429"
   },
   {
-   "company": "Centrica",
+   "company": "Dow Jones",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -1959,13 +1964,6 @@
    "ats": "greenhouse",
    "found": 0,
    "ok": true
-  },
-  {
-   "company": "Dow Jones",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
   },
   {
    "company": "eBay",
@@ -1989,18 +1987,25 @@
    "error": "HTTP 429"
   },
   {
-   "company": "Gusto",
-   "token": "gusto",
-   "ats": "greenhouse",
-   "found": 0,
-   "ok": true
-  },
-  {
    "company": "Global Gate",
    "ats": "workday",
    "found": 0,
    "ok": false,
    "error": "HTTP 429"
+  },
+  {
+   "company": "Centrica",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
+   "company": "Gusto",
+   "token": "gusto",
+   "ats": "greenhouse",
+   "found": 0,
+   "ok": true
   },
   {
    "company": "Harris Associates",
@@ -2017,14 +2022,14 @@
    "ok": true
   },
   {
-   "company": "Frontier Economics",
+   "company": "Global Infrastructure Advisors",
    "ats": "workday",
    "found": 0,
    "ok": false,
    "error": "HTTP 429"
   },
   {
-   "company": "Global Infrastructure Advisors",
+   "company": "Frontier Economics",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -2059,6 +2064,13 @@
    "error": "HTTP 429"
   },
   {
+   "company": "Guggenheim Partners",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
    "company": "Justworks",
    "token": "justworks",
    "ats": "greenhouse",
@@ -2071,13 +2083,6 @@
    "ats": "greenhouse",
    "found": 0,
    "ok": true
-  },
-  {
-   "company": "Guggenheim Partners",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
   },
   {
    "company": "Lambda Labs",
@@ -2115,13 +2120,6 @@
    "ok": true
   },
   {
-   "company": "Gunvor",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
    "company": "Lovable",
    "token": "lovable",
    "ats": "ashby",
@@ -2141,6 +2139,13 @@
    "ats": "greenhouse",
    "found": 0,
    "ok": true
+  },
+  {
+   "company": "Gunvor",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
    "company": "Marshmallow",
@@ -2164,6 +2169,13 @@
    "ok": true
   },
   {
+   "company": "Hiscox",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
    "company": "Leerink Partners",
    "ats": "workday",
    "found": 0,
@@ -2176,13 +2188,6 @@
    "ats": "greenhouse",
    "found": 0,
    "ok": true
-  },
-  {
-   "company": "Hiscox",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
   },
   {
    "company": "Motive",
@@ -2255,23 +2260,9 @@
    "error": "HTTP 429"
   },
   {
-   "company": "OakNorth",
-   "token": "oaknorth",
-   "ats": "ashby",
-   "found": 0,
-   "ok": true
-  },
-  {
    "company": "Okta",
    "token": "okta",
    "ats": "greenhouse",
-   "found": 0,
-   "ok": true
-  },
-  {
-   "company": "OpenAI",
-   "token": "openai",
-   "ats": "ashby",
    "found": 0,
    "ok": true
   },
@@ -2281,6 +2272,13 @@
    "found": 0,
    "ok": false,
    "error": "HTTP 429"
+  },
+  {
+   "company": "OpenAI",
+   "token": "openai",
+   "ats": "ashby",
+   "found": 0,
+   "ok": true
   },
   {
    "company": "Mizuho",
@@ -2304,6 +2302,13 @@
    "ok": true
   },
   {
+   "company": "Motorola Solutions",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
    "company": "Pennylane",
    "token": "pennylane",
    "ats": "ashby",
@@ -2311,11 +2316,18 @@
    "ok": true
   },
   {
-   "company": "Pinecone",
-   "token": "pinecone",
-   "ats": "ashby",
+   "company": "NASDAQ",
+   "ats": "workday",
    "found": 0,
-   "ok": true
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
+   "company": "NCR Atleos",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
    "company": "MBDA",
@@ -2323,6 +2335,13 @@
    "found": 0,
    "ok": false,
    "error": "HTTP 429"
+  },
+  {
+   "company": "Pinecone",
+   "token": "pinecone",
+   "ats": "ashby",
+   "found": 0,
+   "ok": true
   },
   {
    "company": "project44",
@@ -2337,13 +2356,6 @@
    "ats": "ashby",
    "found": 0,
    "ok": true
-  },
-  {
-   "company": "Motorola Solutions",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
   },
   {
    "company": "Quilter",
@@ -2367,13 +2379,6 @@
    "ok": true
   },
   {
-   "company": "NASDAQ",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
    "company": "Reddit",
    "token": "reddit",
    "ats": "greenhouse",
@@ -2388,13 +2393,6 @@
    "ok": true
   },
   {
-   "company": "Render",
-   "token": "render",
-   "ats": "ashby",
-   "found": 0,
-   "ok": true
-  },
-  {
    "company": "Replit",
    "token": "replit",
    "ats": "ashby",
@@ -2402,11 +2400,11 @@
    "ok": true
   },
   {
-   "company": "NCR Atleos",
-   "ats": "workday",
+   "company": "Render",
+   "token": "render",
+   "ats": "ashby",
    "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
+   "ok": true
   },
   {
    "company": "Nordic Semiconductor",
@@ -2417,6 +2415,13 @@
   },
   {
    "company": "Oxford Nanopore Technologies",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
+   "company": "Oxford Properties Group",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -2437,19 +2442,18 @@
    "ok": true
   },
   {
-   "company": "Oxford Properties Group",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
    "company": "Roblox",
    "token": "roblox",
    "ats": "greenhouse",
    "found": 0,
    "ok": false,
    "error": "HTTP 429"
+  },
+  {
+   "company": "Qualcomm",
+   "ats": "workday",
+   "found": 0,
+   "ok": true
   },
   {
    "company": "Roku",
@@ -2481,10 +2485,12 @@
    "ok": true
   },
   {
-   "company": "Qualcomm",
-   "ats": "workday",
+   "company": "Samsara",
+   "token": "samsara",
+   "ats": "greenhouse",
    "found": 0,
-   "ok": true
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
    "company": "Shield AI",
@@ -2494,16 +2500,16 @@
    "ok": true
   },
   {
-   "company": "Samsara",
-   "token": "samsara",
+   "company": "Scale AI",
+   "token": "scaleai",
    "ats": "greenhouse",
    "found": 0,
    "ok": false,
    "error": "HTTP 429"
   },
   {
-   "company": "Scale AI",
-   "token": "scaleai",
+   "company": "Shea & Company",
+   "token": "sheacompany",
    "ats": "greenhouse",
    "found": 0,
    "ok": false,
@@ -2517,34 +2523,12 @@
    "ok": true
   },
   {
-   "company": "Shea & Company",
-   "token": "sheacompany",
-   "ats": "greenhouse",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
    "company": "Sixth Street",
    "token": "sixthstreet",
    "ats": "greenhouse",
    "found": 0,
    "ok": false,
    "error": "HTTP 429"
-  },
-  {
-   "company": "Santander",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
-   "company": "Spotify",
-   "token": "spotify",
-   "ats": "lever",
-   "found": 0,
-   "ok": true
   },
   {
    "company": "SoFi",
@@ -2563,7 +2547,15 @@
    "error": "HTTP 429"
   },
   {
-   "company": "Ryan Specialty",
+   "company": "Squarespace",
+   "token": "squarespace",
+   "ats": "greenhouse",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
+   "company": "Santander",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -2584,9 +2576,15 @@
    "ok": true
   },
   {
-   "company": "Squarespace",
-   "token": "squarespace",
-   "ats": "greenhouse",
+   "company": "State Street",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
+   "company": "Ryan Specialty",
+   "ats": "workday",
    "found": 0,
    "ok": false,
    "error": "HTTP 429"
@@ -2607,19 +2605,19 @@
    "error": "HTTP 429"
   },
   {
+   "company": "Standard Chartered",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
    "company": "Sumo Logic",
    "token": "sumologic",
    "ats": "greenhouse",
    "found": 0,
    "ok": false,
    "error": "HTTP 429"
-  },
-  {
-   "company": "Swile",
-   "token": "swile",
-   "ats": "lever",
-   "found": 0,
-   "ok": true
   },
   {
    "company": "Symphony",
@@ -2645,8 +2643,16 @@
    "error": "HTTP 429"
   },
   {
-   "company": "T. Rowe Price",
+   "company": "Tencent",
    "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
+   "company": "The Trade Desk",
+   "token": "thetradedesk",
+   "ats": "greenhouse",
    "found": 0,
    "ok": false,
    "error": "HTTP 429"
@@ -2666,23 +2672,17 @@
    "ok": true
   },
   {
-   "company": "The Trade Desk",
-   "token": "thetradedesk",
+   "company": "Together AI",
+   "token": "togetherai",
    "ats": "greenhouse",
    "found": 0,
    "ok": false,
    "error": "HTTP 429"
   },
   {
-   "company": "Tencent",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
-   "company": "Standard Chartered",
-   "ats": "workday",
+   "company": "Twilio",
+   "token": "twilio",
+   "ats": "greenhouse",
    "found": 0,
    "ok": false,
    "error": "HTTP 429"
@@ -2695,6 +2695,14 @@
    "ok": true
   },
   {
+   "company": "Twitch",
+   "token": "twitch",
+   "ats": "greenhouse",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
    "company": "UnlikelyAI",
    "token": "unlikelyai",
    "ats": "ashby",
@@ -2702,15 +2710,8 @@
    "ok": true
   },
   {
-   "company": "State Street",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
-   "company": "Together AI",
-   "token": "togetherai",
+   "company": "Udemy",
+   "token": "udemy",
    "ats": "greenhouse",
    "found": 0,
    "ok": false,
@@ -2724,25 +2725,23 @@
    "ok": true
   },
   {
-   "company": "Twilio",
-   "token": "twilio",
+   "company": "Tokio Marine Kiln",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
+   "company": "UVIMCO",
+   "token": "uvimco",
    "ats": "greenhouse",
    "found": 0,
    "ok": false,
    "error": "HTTP 429"
   },
   {
-   "company": "Twitch",
-   "token": "twitch",
-   "ats": "greenhouse",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
-   "company": "Udemy",
-   "token": "udemy",
-   "ats": "greenhouse",
+   "company": "T. Rowe Price",
+   "ats": "workday",
    "found": 0,
    "ok": false,
    "error": "HTTP 429"
@@ -2755,30 +2754,22 @@
    "ok": true
   },
   {
-   "company": "UVIMCO",
-   "token": "uvimco",
-   "ats": "greenhouse",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
-   "company": "Tokio Marine Kiln",
+   "company": "UserTesting",
    "ats": "workday",
    "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
+   "ok": true
+  },
+  {
+   "company": "Spotify",
+   "token": "spotify",
+   "ats": "lever",
+   "found": 0,
+   "ok": true
   },
   {
    "company": "Writer",
    "token": "writer",
    "ats": "ashby",
-   "found": 0,
-   "ok": true
-  },
-  {
-   "company": "UserTesting",
-   "ats": "workday",
    "found": 0,
    "ok": true
   },
@@ -2799,6 +2790,13 @@
    "error": "HTTP 429"
   },
   {
+   "company": "Younited",
+   "token": "younited",
+   "ats": "lever",
+   "found": 0,
+   "ok": true
+  },
+  {
    "company": "Waymo",
    "token": "waymo",
    "ats": "greenhouse",
@@ -2815,8 +2813,8 @@
    "error": "HTTP 429"
   },
   {
-   "company": "Zopa",
-   "token": "zopa",
+   "company": "Swile",
+   "token": "swile",
    "ats": "lever",
    "found": 0,
    "ok": true
@@ -2838,22 +2836,70 @@
    "error": "HTTP 429"
   },
   {
-   "company": "Younited",
-   "token": "younited",
-   "ats": "lever",
-   "found": 0,
-   "ok": true
-  },
-  {
    "company": "Zscaler",
    "token": "zscaler",
    "ats": "greenhouse",
    "found": 0,
    "ok": false,
    "error": "HTTP 429"
+  },
+  {
+   "company": "Zopa",
+   "token": "zopa",
+   "ats": "lever",
+   "found": 0,
+   "ok": true
   }
  ],
  "offers": [
+  {
+   "id": "ab-snowflake-896c7fd4-7eb4-4d61-95f5-4b9d07502f52",
+   "company": "Snowflake",
+   "ats": "ashby",
+   "title": "Software Engineer Intern - Warsaw Security",
+   "location": "PL-Warsaw-Lixa C",
+   "regions": [
+    "europe"
+   ],
+   "url": "https://jobs.ashbyhq.com/snowflake/896c7fd4-7eb4-4d61-95f5-4b9d07502f52",
+   "postedAt": "2026-12-24T10:18:34.767+00:00",
+   "department": "Engineering",
+   "kind": "internship",
+   "year": null,
+   "yearSource": null,
+   "season": "summer",
+   "track": "engineering",
+   "industry": "tech",
+   "tags": [],
+   "cycle": 2027,
+   "cycleSource": "posting-date",
+   "excerpt": "At Snowflake, we are powering the era of the agentic enterprise. To usher in this new era, we seek AI-native thinkers across every function who are energized by the opportunity to reinvent how they work. You don’t just use tools; you possess an innate curiosity, treating AI as a high-trust collaborator that is core to ",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "ab-oaknorth-036e2938-9cb2-4955-8cec-01189421e988",
+   "company": "OakNorth",
+   "ats": "ashby",
+   "title": "Intern - Finance (Regulatory Reporting)",
+   "location": "Gurugram",
+   "regions": [
+    "other"
+   ],
+   "url": "https://jobs.ashbyhq.com/oaknorth/036e2938-9cb2-4955-8cec-01189421e988",
+   "postedAt": "2026-12-24T07:17:03.701+00:00",
+   "department": "Finance",
+   "kind": "internship",
+   "year": null,
+   "yearSource": null,
+   "season": "summer",
+   "track": "business",
+   "industry": "tech",
+   "tags": [],
+   "cycle": 2027,
+   "cycleSource": "posting-date",
+   "excerpt": "OAKNORTH Intern – Regulatory Reporting Finance · Regulatory Reporting 📍 India | 🕐 Internship (12 months) | 🏢 Onsite | 🎯 Intern ABOUT US At OakNorth, we're on a mission to empower ambitious businesses and the communities they serve. Since 2015, we've lent over $21 billion across the UK and US, helped create more tha",
+   "hasDeadlineHint": false
+  },
   {
    "id": "gh-databricks-8975456002",
    "company": "Databricks",
@@ -3349,6 +3395,30 @@
    "cycle": 2027,
    "cycleSource": "posting-date",
    "excerpt": "<div class= content-intro ><p><strong>About Us</strong></p> <div data-page-id= HladdPLXIoNz4nxkqkCuk4rAs8v data-lark-html-role= root data-docx-has-block-data= false > <div class= ace-line ace-line old-record-id-XCikdRR2xoZIjdxtCKcuOflrs8d >Established in 2018, Bybit is one of the world’s leading cryptocurrency exchange",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-riotgames-8356815",
+   "company": "Riot Games",
+   "ats": "greenhouse",
+   "title": "Motion Graphics Art Intern - Summer 2027",
+   "location": "Los Angeles, USA",
+   "regions": [
+    "us"
+   ],
+   "url": "https://www.riotgames.com/en/work-with-us/job/8356815?gh_jid=8356815",
+   "postedAt": "2026-12-18T05:09:55-05:00",
+   "department": "",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "other",
+   "industry": "tech",
+   "tags": [],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "",
    "hasDeadlineHint": false
   },
   {
@@ -4615,18 +4685,18 @@
    ],
    "url": "https://www.riotgames.com/en/work-with-us/job/8356873?gh_jid=8356873",
    "postedAt": "2026-12-09T17:37:15-05:00",
-   "department": "Riot Game Studios",
+   "department": "",
    "kind": "internship",
    "year": 2027,
    "yearSource": "title",
    "season": "summer",
-   "track": "design",
+   "track": "other",
    "industry": "tech",
    "tags": [],
    "cycle": 2027,
    "cycleSource": "title",
-   "excerpt": "<p>As part of the Illustration team, you’ll put stylus to Cintiq and create promotional art that represents the essence of a Champion, thematic, or gameplay to millions of players. You will use your artistic eye and experience with dynamic lighting, form, and color to tell concise and evocative stories. </p> <h2><stron",
-   "hasDeadlineHint": true
+   "excerpt": "",
+   "hasDeadlineHint": false
   },
   {
    "id": "ab-alan-7a2ae8a0-484e-4b74-9b74-09c294ba3e16",
@@ -4731,6 +4801,246 @@
    "cycle": 2027,
    "cycleSource": "title",
    "excerpt": "About Our Internship Program Zoox's internship program offers hands-on experience with cutting-edge technology, mentorship from some of the industry's brightest minds, and the opportunity to make meaningful contributions to real projects. We seek interns who demonstrate strong academic performance, engagement beyond th",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-riotgames-8356830",
+   "company": "Riot Games",
+   "ats": "greenhouse",
+   "title": "Rendering Technical Art Intern, League of Legends - Summer 2027",
+   "location": "Los Angeles, USA",
+   "regions": [
+    "us"
+   ],
+   "url": "https://www.riotgames.com/en/work-with-us/job/8356830?gh_jid=8356830",
+   "postedAt": "2026-12-08T20:18:55-05:00",
+   "department": "",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "other",
+   "industry": "tech",
+   "tags": [],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-riotgames-8356771",
+   "company": "Riot Games",
+   "ats": "greenhouse",
+   "title": "Machine Learning Engineering Intern (Masters/PhD) - Summer 2027",
+   "location": "Los Angeles, USA",
+   "regions": [
+    "us"
+   ],
+   "url": "https://www.riotgames.com/en/work-with-us/job/8356771?gh_jid=8356771",
+   "postedAt": "2026-12-08T20:18:41-05:00",
+   "department": "",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "ai-ml",
+   "industry": "tech",
+   "tags": [],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-riotgames-8356716",
+   "company": "Riot Games",
+   "ats": "greenhouse",
+   "title": "Data Engineering Intern - Summer 2027",
+   "location": "Los Angeles, USA",
+   "regions": [
+    "us"
+   ],
+   "url": "https://www.riotgames.com/en/work-with-us/job/8356716?gh_jid=8356716",
+   "postedAt": "2026-12-08T20:16:35-05:00",
+   "department": "",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "engineering",
+   "industry": "tech",
+   "tags": [],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-riotgames-8356876",
+   "company": "Riot Games",
+   "ats": "greenhouse",
+   "title": "Game Producer Intern, Teamfight Tactics (Masters/PhD) - Summer 2027",
+   "location": "Los Angeles, USA",
+   "regions": [
+    "us"
+   ],
+   "url": "https://www.riotgames.com/en/work-with-us/job/8356876?gh_jid=8356876",
+   "postedAt": "2026-12-08T20:16:25-05:00",
+   "department": "",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "other",
+   "industry": "tech",
+   "tags": [],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-riotgames-8356807",
+   "company": "Riot Games",
+   "ats": "greenhouse",
+   "title": "Rendering Technical Art Intern (Lighting), League of Legends - Summer 2027",
+   "location": "Los Angeles, USA",
+   "regions": [
+    "us"
+   ],
+   "url": "https://www.riotgames.com/en/work-with-us/job/8356807?gh_jid=8356807",
+   "postedAt": "2026-12-08T20:16:03-05:00",
+   "department": "",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "other",
+   "industry": "tech",
+   "tags": [],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-riotgames-8354416",
+   "company": "Riot Games",
+   "ats": "greenhouse",
+   "title": "Community Manager Intern - Summer 2027",
+   "location": "Los Angeles, USA",
+   "regions": [
+    "us"
+   ],
+   "url": "https://www.riotgames.com/en/work-with-us/job/8354416?gh_jid=8354416",
+   "postedAt": "2026-12-08T20:14:49-05:00",
+   "department": "",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "other",
+   "industry": "tech",
+   "tags": [],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-riotgames-8356789",
+   "company": "Riot Games",
+   "ats": "greenhouse",
+   "title": "Anti-Cheat Engineering Intern (Masters/PhD) - Summer 2027",
+   "location": "Los Angeles, USA",
+   "regions": [
+    "us"
+   ],
+   "url": "https://www.riotgames.com/en/work-with-us/job/8356789?gh_jid=8356789",
+   "postedAt": "2026-12-08T20:14:41-05:00",
+   "department": "",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "engineering",
+   "industry": "tech",
+   "tags": [],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-riotgames-8356866",
+   "company": "Riot Games",
+   "ats": "greenhouse",
+   "title": "Concept Art Intern, Teamfight Tactics - Summer 2027",
+   "location": "Los Angeles, USA",
+   "regions": [
+    "us"
+   ],
+   "url": "https://www.riotgames.com/en/work-with-us/job/8356866?gh_jid=8356866",
+   "postedAt": "2026-12-08T20:13:37-05:00",
+   "department": "",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "other",
+   "industry": "tech",
+   "tags": [],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-riotgames-8356855",
+   "company": "Riot Games",
+   "ats": "greenhouse",
+   "title": "Animation Art Intern - Summer 2027",
+   "location": "Los Angeles, USA",
+   "regions": [
+    "us"
+   ],
+   "url": "https://www.riotgames.com/en/work-with-us/job/8356855?gh_jid=8356855",
+   "postedAt": "2026-12-08T20:13:18-05:00",
+   "department": "",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "other",
+   "industry": "tech",
+   "tags": [],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-riotgames-8356358",
+   "company": "Riot Games",
+   "ats": "greenhouse",
+   "title": "Social Media Manager Intern - Summer 2027",
+   "location": "Los Angeles, USA",
+   "regions": [
+    "us"
+   ],
+   "url": "https://www.riotgames.com/en/work-with-us/job/8356358?gh_jid=8356358",
+   "postedAt": "2026-12-08T20:12:58-05:00",
+   "department": "",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "other",
+   "industry": "tech",
+   "tags": [],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "",
    "hasDeadlineHint": false
   },
   {
@@ -5071,6 +5381,32 @@
    "hasDeadlineHint": false
   },
   {
+   "id": "gh-riverlane-5010275101",
+   "company": "Riverlane",
+   "ats": "greenhouse",
+   "title": "PhD Engineering Internship 2027",
+   "location": "Boston, MA",
+   "regions": [
+    "us"
+   ],
+   "url": "https://www.riverlane.com/jobs?gh_jid=5010275101#vacancies",
+   "postedAt": "2026-12-03T05:41:42-05:00",
+   "department": "",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "engineering",
+   "industry": "tech",
+   "tags": [
+    "quantum-computing"
+   ],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "",
+   "hasDeadlineHint": false
+  },
+  {
    "id": "wd-capitalone-R1006509",
    "company": "Capital One",
    "ats": "workday",
@@ -5193,30 +5529,6 @@
    "cycle": 2027,
    "cycleSource": "title",
    "excerpt": "Texas Capital is the premier full-service financial services firm founded and headquartered in Texas, delivering customized solutions to institutions, businesses, entrepreneurs and individual customers across the United States. Founded in 1998, Texas Capital is headquartered in Dallas with offices in Austin, Fort Worth",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "wd-raymondjames-PA - Pittsburgh - 301 Grant St Fl 27",
-   "company": "Raymond James",
-   "ats": "workday",
-   "title": "2027 TriState Capital – Legal Summer Associate – Pittsburgh, PA",
-   "location": "Non précisé",
-   "regions": [
-    "us"
-   ],
-   "url": "https://raymondjames.wd1.myworkdayjobs.com/RaymondJamesEarlyCareers/job/PA---Pittsburgh---301-Grant-St-Fl-27/XMLNAME-2027-TriState-Capital---Legal-Summer-Associate---Pittsburgh--PA_R-0014000",
-   "postedAt": "2026-12-02",
-   "department": "",
-   "kind": "internship",
-   "year": 2027,
-   "yearSource": "title",
-   "season": "summer",
-   "track": "business",
-   "industry": "finance",
-   "tags": [],
-   "cycle": 2027,
-   "cycleSource": "title",
-   "excerpt": "Job Description Summary Follow established procedures to perform tasks and receive general guidance and direction to perform other work with substantial variety and varied complexity. Some judgment is required to adapt procedures, processes, and techniques to apply to more complex assignments. Job Description TriState ",
    "hasDeadlineHint": false
   },
   {
@@ -5490,7 +5802,7 @@
    ],
    "url": "https://boards.greenhouse.io/robinhood/jobs/8417892?t=gh_src=&gh_jid=8417892",
    "postedAt": "2026-12-01T03:00:35-05:00",
-   "department": "Treasury",
+   "department": "",
    "kind": "internship",
    "year": 2027,
    "yearSource": "title",
@@ -5502,7 +5814,7 @@
    ],
    "cycle": 2027,
    "cycleSource": "title",
-   "excerpt": "<div class= content-intro ><h2>Join us in building the future of finance.</h2> <p>Our mission is to democratize finance for all. <a href= https://www.cerulli.com/press-releases/cerulli-anticipates-124-trillion-in-wealth-will-transfer-through-2048 target= _blank >An estimated $124 trillion of assets</a> will be inherite",
+   "excerpt": "",
    "hasDeadlineHint": false
   },
   {
@@ -6221,33 +6533,6 @@
    "hasDeadlineHint": false
   },
   {
-   "id": "gh-mirakl-6271872004",
-   "company": "Mirakl",
-   "ats": "greenhouse",
-   "title": "Procurement intern",
-   "location": "Paris, France",
-   "regions": [
-    "europe",
-    "paris"
-   ],
-   "url": "https://job-boards.greenhouse.io/mirakl/jobs/6271872004",
-   "postedAt": "2026-11-26T10:27:35-05:00",
-   "department": "G&A",
-   "kind": "internship",
-   "year": null,
-   "yearSource": null,
-   "season": "summer",
-   "track": "ai-ml",
-   "industry": "tech",
-   "tags": [
-    "france"
-   ],
-   "cycle": 2027,
-   "cycleSource": "posting-date",
-   "excerpt": "<div class= content-intro ><p><strong>About Mirakl:</strong></p> <p>Founded in 2012, Mirakl has been at the forefront of marketplace innovation, empowering every business to compete in the platform economy.<br><br>Today, Mirakl’s operating system combines an enterprise marketplace solution (Mirakl Platform) that enable",
-   "hasDeadlineHint": false
-  },
-  {
    "id": "gh-alixpartners-8215091003",
    "company": "AlixPartners",
    "ats": "greenhouse",
@@ -6298,6 +6583,174 @@
    "cycle": 2027,
    "cycleSource": "description",
    "excerpt": "<div class= content-intro ><p>Ready to do the most impactful work of your career? <a href= https://www.coinbase.com/?utm_campaign=mt_o_m_w_m_m__coi_0_jd-onchain utm_source=coinbase target= _blank >Coinbase</a> is building the future of finance for people, institutions and their agents, with one place to trade crypto, e",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-retailinsights-5857741003",
+   "company": "Retail Insights",
+   "ats": "greenhouse",
+   "title": "Entrepreneur in Residence Intern (Danish speaker) Retail Insights",
+   "location": "London, United Kingdom",
+   "regions": [
+    "uk"
+   ],
+   "url": "https://job-boards.greenhouse.io/retailinsights/jobs/5857741003",
+   "postedAt": "2026-11-25T06:20:17-05:00",
+   "department": "",
+   "kind": "internship",
+   "year": null,
+   "yearSource": null,
+   "season": "summer",
+   "track": "other",
+   "industry": "tech",
+   "tags": [],
+   "cycle": 2027,
+   "cycleSource": "posting-date",
+   "excerpt": "",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-retailinsights-5857754003",
+   "company": "Retail Insights",
+   "ats": "greenhouse",
+   "title": "Entrepreneur in Residence Intern (French speaker) Retail Insights",
+   "location": "London, United Kingdom",
+   "regions": [
+    "uk"
+   ],
+   "url": "https://job-boards.greenhouse.io/retailinsights/jobs/5857754003",
+   "postedAt": "2026-11-25T06:20:17-05:00",
+   "department": "",
+   "kind": "internship",
+   "year": null,
+   "yearSource": null,
+   "season": "summer",
+   "track": "other",
+   "industry": "tech",
+   "tags": [],
+   "cycle": 2027,
+   "cycleSource": "posting-date",
+   "excerpt": "",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-retailinsights-5857765003",
+   "company": "Retail Insights",
+   "ats": "greenhouse",
+   "title": "Entrepreneur in Residence Intern (German speaker) Retail Insights",
+   "location": "London, United Kingdom",
+   "regions": [
+    "uk"
+   ],
+   "url": "https://job-boards.greenhouse.io/retailinsights/jobs/5857765003",
+   "postedAt": "2026-11-25T06:20:17-05:00",
+   "department": "",
+   "kind": "internship",
+   "year": null,
+   "yearSource": null,
+   "season": "summer",
+   "track": "other",
+   "industry": "tech",
+   "tags": [],
+   "cycle": 2027,
+   "cycleSource": "posting-date",
+   "excerpt": "",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-retailinsights-5857781003",
+   "company": "Retail Insights",
+   "ats": "greenhouse",
+   "title": "Entrepreneur in Residence Intern (Italian speaker) Retail Insights",
+   "location": "London, United Kingdom",
+   "regions": [
+    "uk"
+   ],
+   "url": "https://job-boards.greenhouse.io/retailinsights/jobs/5857781003",
+   "postedAt": "2026-11-25T06:20:17-05:00",
+   "department": "",
+   "kind": "internship",
+   "year": null,
+   "yearSource": null,
+   "season": "summer",
+   "track": "other",
+   "industry": "tech",
+   "tags": [],
+   "cycle": 2027,
+   "cycleSource": "posting-date",
+   "excerpt": "",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-retailinsights-5857799003",
+   "company": "Retail Insights",
+   "ats": "greenhouse",
+   "title": "Entrepreneur in Residence Intern (Scandinavian speaker) Retail Insights",
+   "location": "London, United Kingdom",
+   "regions": [
+    "uk"
+   ],
+   "url": "https://job-boards.greenhouse.io/retailinsights/jobs/5857799003",
+   "postedAt": "2026-11-25T06:20:17-05:00",
+   "department": "",
+   "kind": "internship",
+   "year": null,
+   "yearSource": null,
+   "season": "summer",
+   "track": "other",
+   "industry": "tech",
+   "tags": [],
+   "cycle": 2027,
+   "cycleSource": "posting-date",
+   "excerpt": "",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-retailinsights-5924581003",
+   "company": "Retail Insights",
+   "ats": "greenhouse",
+   "title": "Entrepreneur in Residence Internship at Retail Insights",
+   "location": "London, United Kingdom",
+   "regions": [
+    "uk"
+   ],
+   "url": "https://job-boards.greenhouse.io/retailinsights/jobs/5924581003",
+   "postedAt": "2026-11-25T06:20:17-05:00",
+   "department": "",
+   "kind": "internship",
+   "year": null,
+   "yearSource": null,
+   "season": "summer",
+   "track": "other",
+   "industry": "tech",
+   "tags": [],
+   "cycle": 2027,
+   "cycleSource": "posting-date",
+   "excerpt": "",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-retailinsights-5857808003",
+   "company": "Retail Insights",
+   "ats": "greenhouse",
+   "title": "Entrepreneur in Residence Intern (Spanish speaker) Retail Insights",
+   "location": "London, United Kingdom",
+   "regions": [
+    "uk"
+   ],
+   "url": "https://job-boards.greenhouse.io/retailinsights/jobs/5857808003",
+   "postedAt": "2026-11-25T06:20:17-05:00",
+   "department": "",
+   "kind": "internship",
+   "year": null,
+   "yearSource": null,
+   "season": "summer",
+   "track": "other",
+   "industry": "tech",
+   "tags": [],
+   "cycle": 2027,
+   "cycleSource": "posting-date",
+   "excerpt": "",
    "hasDeadlineHint": false
   },
   {
@@ -7290,6 +7743,30 @@
    "hasDeadlineHint": false
   },
   {
+   "id": "gh-riotgames-8356372",
+   "company": "Riot Games",
+   "ats": "greenhouse",
+   "title": "Insights Analyst Intern, League of Legends - Summer 2027",
+   "location": "Los Angeles, USA",
+   "regions": [
+    "us"
+   ],
+   "url": "https://www.riotgames.com/en/work-with-us/job/8356372?gh_jid=8356372",
+   "postedAt": "2026-11-23T22:48:24-05:00",
+   "department": "",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "other",
+   "industry": "tech",
+   "tags": [],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "",
+   "hasDeadlineHint": false
+  },
+  {
    "id": "gh-charlesriverassociates-8413002",
    "company": "Charles River Associates",
    "ats": "greenhouse",
@@ -8042,102 +8519,6 @@
    "hasDeadlineHint": false
   },
   {
-   "id": "gh-riotgames-8356876",
-   "company": "Riot Games",
-   "ats": "greenhouse",
-   "title": "Game Producer Intern, Teamfight Tactics (Masters/PhD) - Summer 2027",
-   "location": "Los Angeles, USA",
-   "regions": [
-    "us"
-   ],
-   "url": "https://www.riotgames.com/en/work-with-us/job/8356876?gh_jid=8356876",
-   "postedAt": "2026-11-11T14:54:04-05:00",
-   "department": "Riot Game Studios",
-   "kind": "internship",
-   "year": 2027,
-   "yearSource": "title",
-   "season": "summer",
-   "track": "other",
-   "industry": "tech",
-   "tags": [],
-   "cycle": 2027,
-   "cycleSource": "title",
-   "excerpt": "<p>As a Game Producer Intern, you’ll lead passionate cross-functional teams in crafting creative content and incredible experiences for players around the world. By encouraging teams to collaborate, you’ll drive development, smashing through obstacles and driving products into players’ hands. You’ll exceed expectations",
-   "hasDeadlineHint": true
-  },
-  {
-   "id": "gh-riotgames-8356372",
-   "company": "Riot Games",
-   "ats": "greenhouse",
-   "title": "Insights Analyst Intern, League of Legends - Summer 2027",
-   "location": "Los Angeles, USA",
-   "regions": [
-    "us"
-   ],
-   "url": "https://www.riotgames.com/en/work-with-us/job/8356372?gh_jid=8356372",
-   "postedAt": "2026-11-11T14:49:32-05:00",
-   "department": "Riot Game Studios",
-   "kind": "internship",
-   "year": 2027,
-   "yearSource": "title",
-   "season": "summer",
-   "track": "other",
-   "industry": "tech",
-   "tags": [],
-   "cycle": 2027,
-   "cycleSource": "title",
-   "excerpt": "<p>As an <strong>Insights Analyst Intern</strong> on the <strong>League of Legends</strong> team, you will help game developers better understand players and make data-informed decisions that improve the League experience. You'll work with game data to analyze player behavior, track game health and product performance,",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-riotgames-8356830",
-   "company": "Riot Games",
-   "ats": "greenhouse",
-   "title": "Rendering Technical Art Intern, League of Legends - Summer 2027",
-   "location": "Los Angeles, USA",
-   "regions": [
-    "us"
-   ],
-   "url": "https://www.riotgames.com/en/work-with-us/job/8356830?gh_jid=8356830",
-   "postedAt": "2026-11-11T14:17:51-05:00",
-   "department": "Riot Game Studios",
-   "kind": "internship",
-   "year": 2027,
-   "yearSource": "title",
-   "season": "summer",
-   "track": "other",
-   "industry": "tech",
-   "tags": [],
-   "cycle": 2027,
-   "cycleSource": "title",
-   "excerpt": "<p>As a <strong>Technical Artist</strong>, you will focus on supporting artists with art asset prototypes so they can realize their work in-game. You will work with artists across all departments from modeling to lighting to ensure all assets work within the scope of the technical pipeline requirements. Working closely",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-riotgames-8356807",
-   "company": "Riot Games",
-   "ats": "greenhouse",
-   "title": "Rendering Technical Art Intern (Lighting), League of Legends - Summer 2027",
-   "location": "Los Angeles, USA",
-   "regions": [
-    "us"
-   ],
-   "url": "https://www.riotgames.com/en/work-with-us/job/8356807?gh_jid=8356807",
-   "postedAt": "2026-11-11T14:07:07-05:00",
-   "department": "Riot Game Studios",
-   "kind": "internship",
-   "year": 2027,
-   "yearSource": "title",
-   "season": "summer",
-   "track": "other",
-   "industry": "tech",
-   "tags": [],
-   "cycle": 2027,
-   "cycleSource": "title",
-   "excerpt": "<p>As a <strong>Lighting Artist</strong>, you will focus on building and executing our lighting workflows to realize the product’s creative direction in-game. You will work with art direction, technical artists, and rendering engineers to collaborate in developing the right tools, shaders, technical budgets, and art as",
-   "hasDeadlineHint": true
-  },
-  {
    "id": "gh-schonfeld-8356741",
    "company": "Schonfeld",
    "ats": "greenhouse",
@@ -8161,54 +8542,6 @@
    "cycle": 2027,
    "cycleSource": "title",
    "excerpt": "<p><strong><span data-contrast= auto >The Role</span></strong><span data-ccp-props= { 469777462 :[7304], 469777927 :[0], 469777928 :[1]} > </span></p> <p><span data-contrast= auto >We are excited to offer an opportunity for exceptional individuals to join the internship program at Schonfeld. You’ll spend ten weeks with",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-riotgames-8356789",
-   "company": "Riot Games",
-   "ats": "greenhouse",
-   "title": "Anti-Cheat Engineering Intern (Masters/PhD) - Summer 2027",
-   "location": "Los Angeles, USA",
-   "regions": [
-    "us"
-   ],
-   "url": "https://www.riotgames.com/en/work-with-us/job/8356789?gh_jid=8356789",
-   "postedAt": "2026-11-11T13:52:37-05:00",
-   "department": "Riot Game Studios",
-   "kind": "internship",
-   "year": 2027,
-   "yearSource": "title",
-   "season": "summer",
-   "track": "engineering",
-   "industry": "tech",
-   "tags": [],
-   "cycle": 2027,
-   "cycleSource": "title",
-   "excerpt": "<p>Riot’s Anti-Cheat team is passionate about protecting the integrity of multiplayer games and creating a fair experience for players. We work across low-level systems, software protection, and security research to help protect the legitimacy of players’ games.</p> <p>As an <strong>Anti-Cheat Engineering Intern</stron",
-   "hasDeadlineHint": true
-  },
-  {
-   "id": "gh-riotgames-8356771",
-   "company": "Riot Games",
-   "ats": "greenhouse",
-   "title": "Machine Learning Engineering Intern (Masters/PhD) - Summer 2027",
-   "location": "Los Angeles, USA",
-   "regions": [
-    "us"
-   ],
-   "url": "https://www.riotgames.com/en/work-with-us/job/8356771?gh_jid=8356771",
-   "postedAt": "2026-11-11T13:16:21-05:00",
-   "department": "Riot Game Studios",
-   "kind": "internship",
-   "year": 2027,
-   "yearSource": "title",
-   "season": "summer",
-   "track": "ai-ml",
-   "industry": "tech",
-   "tags": [],
-   "cycle": 2027,
-   "cycleSource": "title",
-   "excerpt": "<p>Machine Learning Engineers at Riot combine expertise in data processing, automation, machine learning, artificial intelligence, and experimentation to develop data-powered products that improve the player experience, protect competitive integrity, and ensure fair play.</p> <p>As a <strong>Machine Learning Engineerin",
    "hasDeadlineHint": false
   },
   {
@@ -8422,78 +8755,6 @@
    "hasDeadlineHint": false
   },
   {
-   "id": "gh-riotgames-8356716",
-   "company": "Riot Games",
-   "ats": "greenhouse",
-   "title": "Data Engineering Intern - Summer 2027",
-   "location": "Los Angeles, USA",
-   "regions": [
-    "us"
-   ],
-   "url": "https://www.riotgames.com/en/work-with-us/job/8356716?gh_jid=8356716",
-   "postedAt": "2026-11-10T22:02:57-05:00",
-   "department": "Riot Game Studios",
-   "kind": "internship",
-   "year": 2027,
-   "yearSource": "title",
-   "season": "summer",
-   "track": "engineering",
-   "industry": "tech",
-   "tags": [],
-   "cycle": 2027,
-   "cycleSource": "title",
-   "excerpt": "<p>Riot’s Data Engineers build tools and data products that help teams understand and improve the experience of players worldwide. They work across data pipelines, data modeling, data infrastructure, and data quality to make large-scale data useful, reliable, and accessible.</p> <p>As a Data Engineering Intern, you’ll ",
-   "hasDeadlineHint": true
-  },
-  {
-   "id": "gh-riotgames-8354416",
-   "company": "Riot Games",
-   "ats": "greenhouse",
-   "title": "Community Manager Intern - Summer 2027",
-   "location": "Los Angeles, USA",
-   "regions": [
-    "us"
-   ],
-   "url": "https://www.riotgames.com/en/work-with-us/job/8354416?gh_jid=8354416",
-   "postedAt": "2026-11-10T21:58:37-05:00",
-   "department": "League Studio",
-   "kind": "internship",
-   "year": 2027,
-   "yearSource": "title",
-   "season": "summer",
-   "track": "other",
-   "industry": "tech",
-   "tags": [],
-   "cycle": 2027,
-   "cycleSource": "title",
-   "excerpt": "<p>At Riot Games, Community Managers are responsible for providing game teams with strategic, upstream visibility into player needs and creative opportunities to exceed player expectations. For our Community, they are charged with ensuring players understand the current and future state of games. We strive to consisten",
-   "hasDeadlineHint": true
-  },
-  {
-   "id": "gh-riotgames-8356358",
-   "company": "Riot Games",
-   "ats": "greenhouse",
-   "title": "Social Media Manager Intern - Summer 2027",
-   "location": "Los Angeles, USA",
-   "regions": [
-    "us"
-   ],
-   "url": "https://www.riotgames.com/en/work-with-us/job/8356358?gh_jid=8356358",
-   "postedAt": "2026-11-10T21:58:21-05:00",
-   "department": "Riot Game Studios",
-   "kind": "internship",
-   "year": 2027,
-   "yearSource": "title",
-   "season": "summer",
-   "track": "business",
-   "industry": "tech",
-   "tags": [],
-   "cycle": 2027,
-   "cycleSource": "title",
-   "excerpt": "<p>Riot Games' social channels span across numerous platforms and services to support players all across the globe. They're the primary method of communication with our highly-engaged players, supporting product releases, updates, community feedback and, obviously, memes.</p> <p>As a <strong>Global Social Media Intern<",
-   "hasDeadlineHint": true
-  },
-  {
    "id": "gh-coinbase-8376084",
    "company": "Coinbase",
    "ats": "greenhouse",
@@ -8570,78 +8831,6 @@
    "cycle": 2027,
    "cycleSource": "title",
    "excerpt": "",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-riotgames-8356855",
-   "company": "Riot Games",
-   "ats": "greenhouse",
-   "title": "Animation Art Intern - Summer 2027",
-   "location": "Los Angeles, USA",
-   "regions": [
-    "us"
-   ],
-   "url": "https://www.riotgames.com/en/work-with-us/job/8356855?gh_jid=8356855",
-   "postedAt": "2026-11-10T18:31:12-05:00",
-   "department": "Riot Game Studios",
-   "kind": "internship",
-   "year": 2027,
-   "yearSource": "title",
-   "season": "summer",
-   "track": "other",
-   "industry": "tech",
-   "tags": [],
-   "cycle": 2027,
-   "cycleSource": "title",
-   "excerpt": "<p>As an Animation Artist Intern at Riot, you will bring champions and characters to life through classic animation principles and body mechanics. You will create high quality animations for a diverse and rapidly growing universe, including bipeds, quadrupeds, and creatures. A great reel will showcase a variety of body",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-riotgames-8356815",
-   "company": "Riot Games",
-   "ats": "greenhouse",
-   "title": "Motion Graphics Art Intern - Summer 2027",
-   "location": "Los Angeles, USA",
-   "regions": [
-    "us"
-   ],
-   "url": "https://www.riotgames.com/en/work-with-us/job/8356815?gh_jid=8356815",
-   "postedAt": "2026-11-10T18:30:17-05:00",
-   "department": "Riot Game Studios",
-   "kind": "internship",
-   "year": 2027,
-   "yearSource": "title",
-   "season": "summer",
-   "track": "engineering",
-   "industry": "tech",
-   "tags": [],
-   "cycle": 2027,
-   "cycleSource": "title",
-   "excerpt": "<p>As a Motion Graphics Artist Intern at Riot, you'll take the player experience to the next level by creating high-quality motion graphics for our gameplay and systems. Your technical skill for motion and compositing will breathe life into the game, transforming static scenes into powerful moments for players. You wil",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-riotgames-8356866",
-   "company": "Riot Games",
-   "ats": "greenhouse",
-   "title": "Concept Art Intern, Teamfight Tactics - Summer 2027",
-   "location": "Los Angeles, USA",
-   "regions": [
-    "us"
-   ],
-   "url": "https://www.riotgames.com/en/work-with-us/job/8356866?gh_jid=8356866",
-   "postedAt": "2026-11-10T18:01:31-05:00",
-   "department": "Riot Game Studios",
-   "kind": "internship",
-   "year": 2027,
-   "yearSource": "title",
-   "season": "summer",
-   "track": "design",
-   "industry": "tech",
-   "tags": [],
-   "cycle": 2027,
-   "cycleSource": "title",
-   "excerpt": "<p>As a <strong>Concept Art Intern</strong> at Riot you will bring characters and creatures to life. Drawing inspiration from as little as a napkin sketch or as much as a full-blown narrative concept, you will generate ideas and craft designs that are resonant, compelling and iconic. As a problem solver, first and fore",
    "hasDeadlineHint": false
   },
   {
@@ -10441,32 +10630,6 @@
    "hasDeadlineHint": false
   },
   {
-   "id": "gh-riverlane-5010275101",
-   "company": "Riverlane",
-   "ats": "greenhouse",
-   "title": "PhD Engineering Internship 2027",
-   "location": "Boston, MA",
-   "regions": [
-    "us"
-   ],
-   "url": "https://www.riverlane.com/jobs?gh_jid=5010275101#vacancies",
-   "postedAt": "2026-10-20T10:28:18-04:00",
-   "department": "Internships",
-   "kind": "internship",
-   "year": 2027,
-   "yearSource": "title",
-   "season": "summer",
-   "track": "engineering",
-   "industry": "tech",
-   "tags": [
-    "quantum-computing"
-   ],
-   "cycle": 2027,
-   "cycleSource": "title",
-   "excerpt": "<p><strong>PhD Internship 2027: Engineering - Boston </strong></p> <p><strong> </strong>Boston, US | Full-time | Fixed-term| Hybrid</p> <p>Salary: $55.70 per hour, DOE</p> <p><strong>About us</strong></p> <p>Riverlane’s mission is to master quantum error correction (QEC) and unlock a new age of human progress. From adv",
-   "hasDeadlineHint": false
-  },
-  {
    "id": "ab-alan-d6503250-7e22-45da-bad7-b4c80d8e3401",
    "company": "Alan",
    "ats": "ashby",
@@ -11402,7 +11565,7 @@
    ],
    "url": "https://job-boards.greenhouse.io/affirm/jobs/8008649003",
    "postedAt": "2026-10-06T15:02:34-04:00",
-   "department": "Financial Platforms - Engineering",
+   "department": "Checkout",
    "kind": "early-career",
    "year": null,
    "yearSource": null,
@@ -12309,6 +12472,30 @@
    "cycle": 2027,
    "cycleSource": "title",
    "excerpt": "<p>At Lyft, our purpose is to serve and connect. We aim to achieve this by cultivating a work environment where all team members belong and have the opportunity to thrive.</p> <div> <p>We are seeking a motivated, technical student to join our Corporate FinTech team as a Business Systems Engineer Intern. This internship",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "wd-sands-R26_0211",
+   "company": "Sands Capital",
+   "ats": "workday",
+   "title": "Intern - Las Vegas Sands Corp.",
+   "location": "Las Vegas",
+   "regions": [
+    "other"
+   ],
+   "url": "https://sands.wd1.myworkdayjobs.com/sands_careers/job/Las-Vegas/Intern---Las-Vegas-Sands-Corp_R26_0211",
+   "postedAt": "2026-09-28",
+   "department": "",
+   "kind": "internship",
+   "year": null,
+   "yearSource": null,
+   "season": "summer",
+   "track": "other",
+   "industry": "finance",
+   "tags": [],
+   "cycle": 2027,
+   "cycleSource": "posting-date",
+   "excerpt": "Job Description: Position Overview The primary responsibility of the intern is to assist in project activities and learn the key operating procedures of the departments assigned. Several departments within the Las Vegas Sands Corp. company are offering internship opportunities. Each of these departments offer a unique,",
    "hasDeadlineHint": false
   },
   {
@@ -18703,22 +18890,46 @@
    "hasDeadlineHint": false
   },
   {
-   "id": "wd-raymondjames-PA - Pittsburgh - 301 Grant St Fl 27",
-   "company": "Raymond James",
+   "id": "wd-arrowstreetcapital-R1505",
+   "company": "Arrowstreet Capital",
    "ats": "workday",
-   "title": "2027 TriState Capital - Internal Audit Summer Associate - Pittsburgh, PA",
-   "location": "Non précisé",
+   "title": "Quantitative Researcher Intern, Summer 2027",
+   "location": "Boston",
    "regions": [
     "us"
    ],
-   "url": "https://raymondjames.wd1.myworkdayjobs.com/RaymondJamesEarlyCareers/job/PA---Pittsburgh---301-Grant-St-Fl-27/XMLNAME-2027-TriState-Capital---Internal-Audit-Summer-Associate---Pittsburgh--PA_R-0013979",
+   "url": "https://arrowstreetcapital.wd5.myworkdayjobs.com/Campus_Careers/job/Boston/Quantitative-Researcher-Intern--Summer-2027_R1505",
    "postedAt": null,
    "department": "",
    "kind": "internship",
    "year": 2027,
    "yearSource": "title",
    "season": "summer",
-   "track": "other",
+   "track": "quant",
+   "industry": "finance",
+   "tags": [],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "wd-arrowstreetcapital-R1561",
+   "company": "Arrowstreet Capital",
+   "ats": "workday",
+   "title": "Software Engineer Intern, Summer 2027",
+   "location": "Boston",
+   "regions": [
+    "us"
+   ],
+   "url": "https://arrowstreetcapital.wd5.myworkdayjobs.com/Campus_Careers/job/Boston/Software-Engineer-Intern--Summer-2027_R1561",
+   "postedAt": null,
+   "department": "",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "engineering",
    "industry": "finance",
    "tags": [],
    "cycle": 2027,
@@ -18777,30 +18988,6 @@
    "cycleSource": "title",
    "excerpt": "Job Description Position : Real Estate Intern, Acquisitions– Summer 2028 Location : New York (Summer 2028), Fulltime (London) Timeline: 10-week program from June 5 – August 11, 2028 Applicable Students: Undergraduate Class of 2029 Salary Range: $115,000 – $125,000 *Applications will be reviewed on a rolling basis until",
    "hasDeadlineHint": true
-  },
-  {
-   "id": "wd-raymondjames-New York, New York - United States",
-   "company": "Raymond James",
-   "ats": "workday",
-   "title": "2028 Investment Banking Summer Analyst Program Multiple Locations",
-   "location": "Non précisé",
-   "regions": [
-    "other"
-   ],
-   "url": "https://raymondjames.wd1.myworkdayjobs.com/RaymondJamesEarlyCareers/job/New-York-New-York---United-States/XMLNAME-2028-Investment-Banking-Summer-Analyst-Program-Multiple-Locations_R-0014150",
-   "postedAt": "2026-12-21",
-   "department": "",
-   "kind": "internship",
-   "year": 2028,
-   "yearSource": "title",
-   "season": "summer",
-   "track": "banking",
-   "industry": "finance",
-   "tags": [],
-   "cycle": 2028,
-   "cycleSource": "title",
-   "excerpt": "Job Description Capital Markets & Advisory (CMA) Summer Analyst Raymond James Overview One of the largest independent financial services firms in the country could be the place you build a career beyond your expectations. Our focus is on providing trusted advice and tailored, sophisticated strategies for individuals an",
-   "hasDeadlineHint": false
   },
   {
    "id": "gh-weissassetmanagement-8894681002",
@@ -22068,30 +22255,6 @@
    "hasDeadlineHint": false
   },
   {
-   "id": "gh-retailinsights-5924581003",
-   "company": "Retail Insights",
-   "ats": "greenhouse",
-   "title": "Entrepreneur in Residence Internship at Retail Insights",
-   "location": "London, United Kingdom",
-   "regions": [
-    "uk"
-   ],
-   "url": "https://job-boards.greenhouse.io/retailinsights/jobs/5924581003",
-   "postedAt": "2024-03-27T09:21:54-04:00",
-   "department": "Marketing",
-   "kind": "internship",
-   "year": null,
-   "yearSource": null,
-   "season": "summer",
-   "track": "business",
-   "industry": "tech",
-   "tags": [],
-   "cycle": null,
-   "cycleSource": null,
-   "excerpt": "<p>Are you looking for challenges within an exceptional entrepreneurial team with young, motivated and extremely driven people? If so, now is the time to apply for our Internship Program in London.</p> <p><strong>Why <span data-sheets-root= 1 data-sheets-value= { 1 :2, 2 : Retail Insights } data-sheets-userformat= { 2 ",
-   "hasDeadlineHint": false
-  },
-  {
    "id": "gh-retailinsights-5924545003",
    "company": "Retail Insights",
    "ats": "greenhouse",
@@ -22113,150 +22276,6 @@
    "cycle": null,
    "cycleSource": null,
    "excerpt": "<p>Are you looking for challenges within an exceptional entrepreneurial team with young, motivated and extremely driven people? If so, now is the time to apply for our Internship Program in London.</p> <p><strong>Why <span data-sheets-root= 1 data-sheets-value= { 1 :2, 2 : Retail Insighst } data-sheets-userformat= { 2 ",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-retailinsights-5857808003",
-   "company": "Retail Insights",
-   "ats": "greenhouse",
-   "title": "Entrepreneur in Residence Intern (Spanish speaker) Retail Insights",
-   "location": "London, United Kingdom",
-   "regions": [
-    "uk"
-   ],
-   "url": "https://job-boards.greenhouse.io/retailinsights/jobs/5857808003",
-   "postedAt": "2024-01-12T11:13:35-05:00",
-   "department": "Marketing",
-   "kind": "internship",
-   "year": null,
-   "yearSource": null,
-   "season": "summer",
-   "track": "banking",
-   "industry": "tech",
-   "tags": [],
-   "cycle": null,
-   "cycleSource": null,
-   "excerpt": "<p>Are you looking for challenges within an exceptional entrepreneurial team with young, motivated and extremely driven people? If so, now is the time to apply for our 4 months paid Internship Program in London.</p> <h3><strong>About us</strong></h3> <p>Retail Insights is part of United Media (<a href= https://www.unit",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-retailinsights-5857799003",
-   "company": "Retail Insights",
-   "ats": "greenhouse",
-   "title": "Entrepreneur in Residence Intern (Scandinavian speaker) Retail Insights",
-   "location": "London, United Kingdom",
-   "regions": [
-    "uk"
-   ],
-   "url": "https://job-boards.greenhouse.io/retailinsights/jobs/5857799003",
-   "postedAt": "2024-01-12T11:13:25-05:00",
-   "department": "Marketing",
-   "kind": "internship",
-   "year": null,
-   "yearSource": null,
-   "season": "summer",
-   "track": "banking",
-   "industry": "tech",
-   "tags": [],
-   "cycle": null,
-   "cycleSource": null,
-   "excerpt": "<p>Are you looking for challenges within an exceptional entrepreneurial team with young, motivated and extremely driven people? If so, now is the time to apply for our 4 months paid Internship Program in London.</p> <h3><strong>About us</strong></h3> <p>Retail Insights is part of United Media (<a href= https://www.unit",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-retailinsights-5857781003",
-   "company": "Retail Insights",
-   "ats": "greenhouse",
-   "title": "Entrepreneur in Residence Intern (Italian speaker) Retail Insights",
-   "location": "London, United Kingdom",
-   "regions": [
-    "uk"
-   ],
-   "url": "https://job-boards.greenhouse.io/retailinsights/jobs/5857781003",
-   "postedAt": "2024-01-12T11:13:13-05:00",
-   "department": "Marketing",
-   "kind": "internship",
-   "year": null,
-   "yearSource": null,
-   "season": "summer",
-   "track": "banking",
-   "industry": "tech",
-   "tags": [],
-   "cycle": null,
-   "cycleSource": null,
-   "excerpt": "<p>Are you looking for challenges within an exceptional entrepreneurial team with young, motivated and extremely driven people? If so, now is the time to apply for our 4 months paid Internship Program in London.</p> <h3><strong>About us</strong></h3> <p>Retail Insights is part of United Media (<a href= https://www.unit",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-retailinsights-5857765003",
-   "company": "Retail Insights",
-   "ats": "greenhouse",
-   "title": "Entrepreneur in Residence Intern (German speaker) Retail Insights",
-   "location": "London, United Kingdom",
-   "regions": [
-    "uk"
-   ],
-   "url": "https://job-boards.greenhouse.io/retailinsights/jobs/5857765003",
-   "postedAt": "2024-01-12T11:12:58-05:00",
-   "department": "Marketing",
-   "kind": "internship",
-   "year": null,
-   "yearSource": null,
-   "season": "summer",
-   "track": "banking",
-   "industry": "tech",
-   "tags": [],
-   "cycle": null,
-   "cycleSource": null,
-   "excerpt": "<p>Are you looking for challenges within an exceptional entrepreneurial team with young, motivated and extremely driven people? If so, now is the time to apply for our 4 months paid Internship Program in London.</p> <h3><strong>About us</strong></h3> <p>Retail Insights is part of United Media (<a href= https://www.unit",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-retailinsights-5857754003",
-   "company": "Retail Insights",
-   "ats": "greenhouse",
-   "title": "Entrepreneur in Residence Intern (French speaker) Retail Insights",
-   "location": "London, United Kingdom",
-   "regions": [
-    "uk"
-   ],
-   "url": "https://job-boards.greenhouse.io/retailinsights/jobs/5857754003",
-   "postedAt": "2024-01-12T11:12:49-05:00",
-   "department": "Marketing",
-   "kind": "internship",
-   "year": null,
-   "yearSource": null,
-   "season": "summer",
-   "track": "banking",
-   "industry": "tech",
-   "tags": [],
-   "cycle": null,
-   "cycleSource": null,
-   "excerpt": "<p>Are you looking for challenges within an exceptional entrepreneurial team with young, motivated and extremely driven people? If so, now is the time to apply for our 4 months paid Internship Program in London.</p> <h3><strong>About us</strong></h3> <p>Retail Insights is part of United Media (<a href= https://www.unit",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-retailinsights-5857741003",
-   "company": "Retail Insights",
-   "ats": "greenhouse",
-   "title": "Entrepreneur in Residence Intern (Danish speaker) Retail Insights",
-   "location": "London, United Kingdom",
-   "regions": [
-    "uk"
-   ],
-   "url": "https://job-boards.greenhouse.io/retailinsights/jobs/5857741003",
-   "postedAt": "2024-01-12T11:12:37-05:00",
-   "department": "Marketing",
-   "kind": "internship",
-   "year": null,
-   "yearSource": null,
-   "season": "summer",
-   "track": "banking",
-   "industry": "tech",
-   "tags": [],
-   "cycle": null,
-   "cycleSource": null,
-   "excerpt": "<p>Are you looking for challenges within an exceptional entrepreneurial team with young, motivated and extremely driven people? If so, now is the time to apply for our 4 months paid Internship Program in London.</p> <h3><strong>About us</strong></h3> <p>Retail Insights is part of United Media (<a href= https://www.unit",
    "hasDeadlineHint": false
   },
   {
