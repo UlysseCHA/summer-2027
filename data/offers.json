@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T22:42:46.580Z",
+ "generatedAt": "2026-12-26T05:32:49.644Z",
  "target": {
   "year": 2027,
   "season": "summer",
@@ -7,26 +7,26 @@
   "windowEnd": "2027-07-31"
  },
  "counts": {
-  "total": 899,
+  "total": 878,
   "byYear": {
    "2026": 16,
-   "2027": 404,
-   "2028": 38,
-   "non precisee": 441
+   "2027": 393,
+   "2028": 37,
+   "non precisee": 432
   },
   "byCycle": {
    "2026": 16,
-   "2027": 692,
-   "2028": 38,
+   "2027": 672,
+   "2028": 37,
    "non precisee": 153
   },
   "byIndustry": {
-   "finance": 280,
+   "finance": 259,
    "tech": 546,
    "consulting": 73
   },
   "byKind": {
-   "internship": 657,
+   "internship": 636,
    "graduate": 206,
    "early-career": 36
   }
@@ -156,12 +156,6 @@
    "token": "riotgames",
    "ats": "greenhouse",
    "found": 14,
-   "ok": true
-  },
-  {
-   "company": "Capital One",
-   "ats": "workday",
-   "found": 13,
    "ok": true
   },
   {
@@ -424,12 +418,6 @@
    "ok": true
   },
   {
-   "company": "Texas Capital Bank",
-   "ats": "workday",
-   "found": 4,
-   "ok": true
-  },
-  {
    "company": "Datadog",
    "token": "datadog",
    "ats": "greenhouse",
@@ -472,6 +460,12 @@
    "ok": true
   },
   {
+   "company": "Texas Capital Bank",
+   "ats": "workday",
+   "found": 4,
+   "ok": true
+  },
+  {
    "company": "Eclipse Trading",
    "token": "eclipsetrading",
    "ats": "greenhouse",
@@ -482,12 +476,6 @@
    "company": "Geneva Trading",
    "token": "genevatrading",
    "ats": "greenhouse",
-   "found": 3,
-   "ok": true
-  },
-  {
-   "company": "Cascadia Capital",
-   "ats": "workday",
    "found": 3,
    "ok": true
   },
@@ -540,12 +528,6 @@
    "ok": true
   },
   {
-   "company": "Raymond James",
-   "ats": "workday",
-   "found": 3,
-   "ok": true
-  },
-  {
    "company": "Flexport",
    "token": "flexport",
    "ats": "greenhouse",
@@ -564,12 +546,6 @@
    "token": "moloco",
    "ats": "greenhouse",
    "found": 3,
-   "ok": true
-  },
-  {
-   "company": "Arrowstreet Capital",
-   "ats": "workday",
-   "found": 2,
    "ok": true
   },
   {
@@ -755,16 +731,16 @@
    "ok": true
   },
   {
-   "company": "The Raine Group",
-   "token": "raine",
-   "ats": "lever",
+   "company": "The Riverside Company",
+   "token": "theriversidecompany",
+   "ats": "greenhouse",
    "found": 1,
    "ok": true
   },
   {
-   "company": "The Riverside Company",
-   "token": "theriversidecompany",
-   "ats": "greenhouse",
+   "company": "The Raine Group",
+   "token": "raine",
+   "ats": "lever",
    "found": 1,
    "ok": true
   },
@@ -811,16 +787,16 @@
    "ok": true
   },
   {
-   "company": "Dropbox",
-   "token": "dropbox",
-   "ats": "greenhouse",
+   "company": "D.A. Davidson",
+   "token": "dadavidson",
+   "ats": "lever",
    "found": 1,
    "ok": true
   },
   {
-   "company": "D.A. Davidson",
-   "token": "dadavidson",
-   "ats": "lever",
+   "company": "Dropbox",
+   "token": "dropbox",
+   "ats": "greenhouse",
    "found": 1,
    "ok": true
   },
@@ -867,16 +843,16 @@
    "ok": true
   },
   {
-   "company": "Nuro",
-   "token": "nuro",
-   "ats": "greenhouse",
+   "company": "OakNorth",
+   "token": "oaknorth",
+   "ats": "ashby",
    "found": 1,
    "ok": true
   },
   {
-   "company": "OakNorth",
-   "token": "oaknorth",
-   "ats": "ashby",
+   "company": "Nuro",
+   "token": "nuro",
+   "ats": "greenhouse",
    "found": 1,
    "ok": true
   },
@@ -930,15 +906,15 @@
    "ok": true
   },
   {
-   "company": "AgWest Farm Credit",
-   "token": "agwestfarmcredit",
+   "company": "3Red Partners",
+   "token": "3redpartners",
    "ats": "greenhouse",
    "found": 0,
    "ok": true
   },
   {
-   "company": "3Red Partners",
-   "token": "3redpartners",
+   "company": "AgWest Farm Credit",
+   "token": "agwestfarmcredit",
    "ats": "greenhouse",
    "found": 0,
    "ok": true
@@ -965,7 +941,7 @@
    "ok": true
   },
   {
-   "company": "Ardian",
+   "company": "Apollo Global",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -979,7 +955,14 @@
    "ok": true
   },
   {
-   "company": "abrdn",
+   "company": "Arrowstreet Capital",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
+   "company": "Bank of America",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -993,23 +976,16 @@
    "ok": true
   },
   {
-   "company": "Belvedere Trading",
-   "token": "belvederetrading",
-   "ats": "lever",
+   "company": "BlackEdge Capital",
+   "token": "blackedgecapital",
+   "ats": "greenhouse",
    "found": 0,
    "ok": true
   },
   {
-   "company": "Alantra",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
-   "company": "BlackEdge Capital",
-   "token": "blackedgecapital",
-   "ats": "greenhouse",
+   "company": "Belvedere Trading",
+   "token": "belvederetrading",
+   "ats": "lever",
    "found": 0,
    "ok": true
   },
@@ -1021,7 +997,7 @@
    "ok": true
   },
   {
-   "company": "Barclays",
+   "company": "Barings",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -1035,7 +1011,14 @@
    "ok": true
   },
   {
-   "company": "Apollo Global",
+   "company": "abrdn",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
+   "company": "Alantra",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -1049,7 +1032,7 @@
    "ok": true
   },
   {
-   "company": "Barings",
+   "company": "Ardian",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -1063,14 +1046,21 @@
    "ok": true
   },
   {
-   "company": "Bank of America",
+   "company": "Barclays",
    "ats": "workday",
    "found": 0,
    "ok": false,
    "error": "HTTP 429"
   },
   {
-   "company": "Blue Owl Capital",
+   "company": "BlackRock",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
+   "company": "Blackstone",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -1084,23 +1074,16 @@
    "ok": true
   },
   {
-   "company": "Compound Equity Group",
-   "token": "compound",
-   "ats": "ashby",
-   "found": 0,
-   "ok": true
-  },
-  {
-   "company": "BlackRock",
+   "company": "Blue Owl Capital",
    "ats": "workday",
    "found": 0,
    "ok": false,
    "error": "HTTP 429"
   },
   {
-   "company": "Crypto com",
-   "token": "crypto",
-   "ats": "lever",
+   "company": "Compound Equity Group",
+   "token": "compound",
+   "ats": "ashby",
    "found": 0,
    "ok": true
   },
@@ -1133,6 +1116,13 @@
    "ok": true
   },
   {
+   "company": "Citi",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
    "company": "Galaxy Digital",
    "token": "galaxy",
    "ats": "greenhouse",
@@ -1154,19 +1144,6 @@
    "ok": true
   },
   {
-   "company": "Citi",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
-   "company": "Blackstone",
-   "ats": "workday",
-   "found": 0,
-   "ok": true
-  },
-  {
    "company": "Insight Investment",
    "token": "insight",
    "ats": "greenhouse",
@@ -1174,9 +1151,30 @@
    "ok": true
   },
   {
+   "company": "CIBC",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
    "company": "Jane Street",
    "token": "janestreet",
    "ats": "greenhouse",
+   "found": 0,
+   "ok": true
+  },
+  {
+   "company": "Fifth Third Bank",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
+   "company": "Crypto com",
+   "token": "crypto",
+   "ats": "lever",
    "found": 0,
    "ok": true
   },
@@ -1195,14 +1193,14 @@
    "ok": true
   },
   {
-   "company": "Fifth Third Bank",
+   "company": "Deutsche Bank",
    "ats": "workday",
    "found": 0,
    "ok": false,
    "error": "HTTP 429"
   },
   {
-   "company": "CIBC",
+   "company": "Houlihan Lokey",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -1216,7 +1214,7 @@
    "ok": true
   },
   {
-   "company": "Deutsche Bank",
+   "company": "Invesco",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -1237,7 +1235,7 @@
    "ok": true
   },
   {
-   "company": "Houlihan Lokey",
+   "company": "KeyBank",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -1251,14 +1249,14 @@
    "ok": true
   },
   {
-   "company": "Invesco",
+   "company": "Mastercard",
    "ats": "workday",
    "found": 0,
    "ok": false,
    "error": "HTTP 429"
   },
   {
-   "company": "KeyBank",
+   "company": "Moelis & Company",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -1279,6 +1277,13 @@
    "ok": true
   },
   {
+   "company": "Lloyds Banking Group",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
    "company": "Old Mission Capital",
    "token": "oldmissioncapital",
    "ats": "greenhouse",
@@ -1293,18 +1298,18 @@
    "ok": true
   },
   {
+   "company": "Lombard Odier IM",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
    "company": "Pharo Management",
    "token": "pharomanagement",
    "ats": "greenhouse",
    "found": 0,
    "ok": true
-  },
-  {
-   "company": "Mastercard",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
   },
   {
    "company": "Plaid",
@@ -1314,14 +1319,7 @@
    "ok": true
   },
   {
-   "company": "Moelis & Company",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
-   "company": "Lloyds Banking Group",
+   "company": "Nationwide",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -1335,6 +1333,13 @@
    "ok": true
   },
   {
+   "company": "LSEG",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
    "company": "Quantbot Technologies",
    "token": "quantbot-technologies",
    "ats": "greenhouse",
@@ -1342,32 +1347,11 @@
    "ok": true
   },
   {
-   "company": "Nationwide",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
    "company": "Ripple",
    "token": "ripple",
    "ats": "greenhouse",
    "found": 0,
    "ok": true
-  },
-  {
-   "company": "Lombard Odier IM",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
-   "company": "Northwestern Mutual",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
   },
   {
    "company": "Rothschild & Co",
@@ -1378,7 +1362,14 @@
    "error": "HTTP 403"
   },
   {
-   "company": "LSEG",
+   "company": "Northwestern Mutual",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
+   "company": "PJT Partners",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -1392,21 +1383,14 @@
    "ok": true
   },
   {
-   "company": "PJT Partners",
+   "company": "PSG Equity",
    "ats": "workday",
    "found": 0,
    "ok": false,
    "error": "HTTP 429"
   },
   {
-   "company": "Trade Republic",
-   "token": "traderepublic",
-   "ats": "greenhouse",
-   "found": 0,
-   "ok": true
-  },
-  {
-   "company": "PSG Equity",
+   "company": "Raymond James",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -1420,23 +1404,23 @@
    "error": "HTTP 429"
   },
   {
-   "company": "Unit",
-   "token": "unit",
-   "ats": "ashby",
+   "company": "Trade Republic",
+   "token": "traderepublic",
+   "ats": "greenhouse",
    "found": 0,
    "ok": true
   },
   {
-   "company": "SouthState Bank",
+   "company": "Robeco",
    "ats": "workday",
    "found": 0,
    "ok": false,
    "error": "HTTP 429"
   },
   {
-   "company": "Vatic Labs",
-   "token": "vaticlabs",
-   "ats": "greenhouse",
+   "company": "Unit",
+   "token": "unit",
+   "ats": "ashby",
    "found": 0,
    "ok": true
   },
@@ -1446,6 +1430,20 @@
    "ats": "lever",
    "found": 0,
    "ok": true
+  },
+  {
+   "company": "Vatic Labs",
+   "token": "vaticlabs",
+   "ats": "greenhouse",
+   "found": 0,
+   "ok": true
+  },
+  {
+   "company": "SouthState Bank",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
    "company": "Waterfall Asset Management",
@@ -1462,7 +1460,7 @@
    "ok": true
   },
   {
-   "company": "Robeco",
+   "company": "U.S. Bank",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -1476,7 +1474,7 @@
    "ok": true
   },
   {
-   "company": "U.S. Bank",
+   "company": "Visa",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -1488,6 +1486,13 @@
    "ats": "greenhouse",
    "found": 0,
    "ok": true
+  },
+  {
+   "company": "Triton Partners",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
    "company": "Clearview Healthcare",
@@ -1509,20 +1514,6 @@
    "ats": "greenhouse",
    "found": 0,
    "ok": true
-  },
-  {
-   "company": "Visa",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
-   "company": "Triton Partners",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
   },
   {
    "company": "Interpath Advisory",
@@ -1553,18 +1544,18 @@
    "ok": true
   },
   {
-   "company": "Sweeney Conrad",
-   "token": "sweeneyconrad",
-   "ats": "greenhouse",
-   "found": 0,
-   "ok": true
-  },
-  {
    "company": "Baker Tilly",
    "ats": "workday",
    "found": 0,
    "ok": false,
    "error": "HTTP 429"
+  },
+  {
+   "company": "Sweeney Conrad",
+   "token": "sweeneyconrad",
+   "ats": "greenhouse",
+   "found": 0,
+   "ok": true
   },
   {
    "company": "Thoughtworks",
@@ -1588,11 +1579,25 @@
    "ok": true
   },
   {
-   "company": "Agicap",
-   "token": "agicap",
-   "ats": "lever",
+   "company": "Gartner",
+   "ats": "workday",
    "found": 0,
-   "ok": true
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
+   "company": "Guidehouse",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
+   "company": "Accenture",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
    "company": "Airtable",
@@ -1616,16 +1621,16 @@
    "ok": true
   },
   {
-   "company": "Anthropic",
-   "token": "anthropic",
-   "ats": "greenhouse",
+   "company": "Ankorstore",
+   "token": "ankorstore",
+   "ats": "ashby",
    "found": 0,
    "ok": true
   },
   {
-   "company": "Ankorstore",
-   "token": "ankorstore",
-   "ats": "ashby",
+   "company": "Anthropic",
+   "token": "anthropic",
+   "ats": "greenhouse",
    "found": 0,
    "ok": true
   },
@@ -1651,20 +1656,6 @@
    "ok": true
   },
   {
-   "company": "Gartner",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
-   "company": "Accenture",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
    "company": "Audax Group",
    "token": "audaxgroup",
    "ats": "greenhouse",
@@ -1672,7 +1663,21 @@
    "ok": true
   },
   {
-   "company": "Guidehouse",
+   "company": "Agicap",
+   "token": "agicap",
+   "ats": "lever",
+   "found": 0,
+   "ok": true
+  },
+  {
+   "company": "Autodesk",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
+   "company": "Stout",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -1693,21 +1698,7 @@
    "ok": true
   },
   {
-   "company": "Bessemer Venture Partners",
-   "token": "bessemerventurepartners",
-   "ats": "greenhouse",
-   "found": 0,
-   "ok": true
-  },
-  {
-   "company": "Box",
-   "token": "boxinc",
-   "ats": "greenhouse",
-   "found": 0,
-   "ok": true
-  },
-  {
-   "company": "Stout",
+   "company": "AVEVA",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -1721,6 +1712,27 @@
    "error": "HTTP 429"
   },
   {
+   "company": "Bessemer Venture Partners",
+   "token": "bessemerventurepartners",
+   "ats": "greenhouse",
+   "found": 0,
+   "ok": true
+  },
+  {
+   "company": "Baillie Gifford",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
+   "company": "Box",
+   "token": "boxinc",
+   "ats": "greenhouse",
+   "found": 0,
+   "ok": true
+  },
+  {
    "company": "Browserbase",
    "token": "browserbase",
    "ats": "ashby",
@@ -1728,14 +1740,14 @@
    "ok": true
   },
   {
-   "company": "Autodesk",
+   "company": "Cadence",
    "ats": "workday",
    "found": 0,
    "ok": false,
    "error": "HTTP 429"
   },
   {
-   "company": "Baker Hughes",
+   "company": "BBVA",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -1756,14 +1768,7 @@
    "ok": true
   },
   {
-   "company": "Brown Gibbons Lang & Company",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
-   "company": "AVEVA",
+   "company": "Baker Hughes",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -1777,6 +1782,13 @@
    "ok": true
   },
   {
+   "company": "Cboe Global Markets",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
    "company": "Cohere",
    "token": "cohere",
    "ats": "ashby",
@@ -1784,16 +1796,16 @@
    "ok": true
   },
   {
+   "company": "Brown Gibbons Lang & Company",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
    "company": "Confluent",
    "token": "confluent",
    "ats": "ashby",
-   "found": 0,
-   "ok": true
-  },
-  {
-   "company": "Contentsquare",
-   "token": "contentsquare",
-   "ats": "lever",
    "found": 0,
    "ok": true
   },
@@ -1812,11 +1824,11 @@
    "ok": true
   },
   {
-   "company": "Cadence",
-   "ats": "workday",
+   "company": "Contentsquare",
+   "token": "contentsquare",
+   "ats": "lever",
    "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
+   "ok": true
   },
   {
    "company": "Cursor (Anysphere)",
@@ -1824,13 +1836,6 @@
    "ats": "ashby",
    "found": 0,
    "ok": true
-  },
-  {
-   "company": "Cboe Global Markets",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
   },
   {
    "company": "Decagon",
@@ -1882,6 +1887,13 @@
    "ok": true
   },
   {
+   "company": "Centrica",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
    "company": "Ducera Partners",
    "token": "ducerapartners",
    "ats": "greenhouse",
@@ -1903,7 +1915,7 @@
    "ok": true
   },
   {
-   "company": "Centrica",
+   "company": "Crowdstrike",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -1936,13 +1948,6 @@
    "ats": "greenhouse",
    "found": 0,
    "ok": true
-  },
-  {
-   "company": "Crowdstrike",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
   },
   {
    "company": "Gearset",
@@ -1994,6 +1999,13 @@
    "error": "HTTP 429"
   },
   {
+   "company": "eBay",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
    "company": "GoCardless",
    "token": "gocardless",
    "ats": "greenhouse",
@@ -2006,27 +2018,6 @@
    "ats": "greenhouse",
    "found": 0,
    "ok": true
-  },
-  {
-   "company": "eBay",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
-   "company": "BBVA",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
-   "company": "Baillie Gifford",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
   },
   {
    "company": "Global Atlantic",
@@ -2043,11 +2034,39 @@
    "error": "HTTP 429"
   },
   {
+   "company": "Global Infrastructure Advisors",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
+   "company": "Frontier Economics",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
    "company": "Gusto",
    "token": "gusto",
    "ats": "greenhouse",
    "found": 0,
    "ok": true
+  },
+  {
+   "company": "Guggenheim Partners",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
+   "company": "Greystar",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
    "company": "Harris Associates",
@@ -2062,13 +2081,6 @@
    "ats": "ashby",
    "found": 0,
    "ok": true
-  },
-  {
-   "company": "Global Infrastructure Advisors",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
   },
   {
    "company": "Honeycomb",
@@ -2092,14 +2104,14 @@
    "ok": true
   },
   {
-   "company": "Frontier Economics",
+   "company": "HarbourVest",
    "ats": "workday",
    "found": 0,
    "ok": false,
    "error": "HTTP 429"
   },
   {
-   "company": "Greystar",
+   "company": "Grosvenor",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -2120,7 +2132,7 @@
    "ok": true
   },
   {
-   "company": "Guggenheim Partners",
+   "company": "Gunvor",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -2134,14 +2146,14 @@
    "ok": true
   },
   {
-   "company": "HarbourVest",
+   "company": "Leerink Partners",
    "ats": "workday",
    "found": 0,
    "ok": false,
    "error": "HTTP 429"
   },
   {
-   "company": "Grosvenor",
+   "company": "Hiscox",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -2162,6 +2174,13 @@
    "ok": true
   },
   {
+   "company": "Julius Baer",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
    "company": "Lovable",
    "token": "lovable",
    "ats": "ashby",
@@ -2174,6 +2193,13 @@
    "ats": "ashby",
    "found": 0,
    "ok": true
+  },
+  {
+   "company": "Just",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
    "company": "Marqeta",
@@ -2190,13 +2216,6 @@
    "ok": true
   },
   {
-   "company": "Gunvor",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
    "company": "Maxwell Locke & Ritter",
    "token": "maxwell",
    "ats": "greenhouse",
@@ -2204,7 +2223,7 @@
    "ok": true
   },
   {
-   "company": "Leerink Partners",
+   "company": "Knight Frank",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -2232,13 +2251,6 @@
    "ok": true
   },
   {
-   "company": "Julius Baer",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
    "company": "N26",
    "token": "n26",
    "ats": "greenhouse",
@@ -2246,7 +2258,7 @@
    "ok": true
   },
   {
-   "company": "Hiscox",
+   "company": "Motorola Solutions",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -2260,7 +2272,7 @@
    "ok": true
   },
   {
-   "company": "Knight Frank",
+   "company": "NASDAQ",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -2272,6 +2284,13 @@
    "ats": "greenhouse",
    "found": 0,
    "ok": true
+  },
+  {
+   "company": "Liberty Global",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
    "company": "Netlify",
@@ -2295,7 +2314,14 @@
    "ok": true
   },
   {
-   "company": "Just",
+   "company": "MBDA",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
+   "company": "Mizuho",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -2309,25 +2335,11 @@
    "ok": true
   },
   {
-   "company": "Liberty Global",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
    "company": "OpenAI",
    "token": "openai",
    "ats": "ashby",
    "found": 0,
    "ok": true
-  },
-  {
-   "company": "Mizuho",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
   },
   {
    "company": "Oyster",
@@ -2344,25 +2356,11 @@
    "ok": true
   },
   {
-   "company": "Motorola Solutions",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
    "company": "Pennylane",
    "token": "pennylane",
    "ats": "ashby",
    "found": 0,
    "ok": true
-  },
-  {
-   "company": "NASDAQ",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
   },
   {
    "company": "Pinecone",
@@ -2379,13 +2377,6 @@
    "ok": true
   },
   {
-   "company": "NCR Atleos",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
    "company": "Proxima",
    "token": "proxima",
    "ats": "ashby",
@@ -2393,22 +2384,15 @@
    "ok": true
   },
   {
-   "company": "Quilter",
-   "token": "quilter",
-   "ats": "ashby",
-   "found": 0,
-   "ok": true
-  },
-  {
-   "company": "MBDA",
+   "company": "NCR Atleos",
    "ats": "workday",
    "found": 0,
    "ok": false,
    "error": "HTTP 429"
   },
   {
-   "company": "Railway",
-   "token": "railway",
+   "company": "Quilter",
+   "token": "quilter",
    "ats": "ashby",
    "found": 0,
    "ok": true
@@ -2419,6 +2403,20 @@
    "ats": "ashby",
    "found": 0,
    "ok": true
+  },
+  {
+   "company": "Railway",
+   "token": "railway",
+   "ats": "ashby",
+   "found": 0,
+   "ok": true
+  },
+  {
+   "company": "Nordic Semiconductor",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
    "company": "Reddit",
@@ -2435,13 +2433,6 @@
    "ok": true
   },
   {
-   "company": "Replit",
-   "token": "replit",
-   "ats": "ashby",
-   "found": 0,
-   "ok": true
-  },
-  {
    "company": "Render",
    "token": "render",
    "ats": "ashby",
@@ -2449,29 +2440,8 @@
    "ok": true
   },
   {
-   "company": "Nordic Semiconductor",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
-   "company": "Runna",
-   "token": "runna",
-   "ats": "ashby",
-   "found": 0,
-   "ok": true
-  },
-  {
-   "company": "Runway",
-   "token": "runway",
-   "ats": "ashby",
-   "found": 0,
-   "ok": true
-  },
-  {
-   "company": "Sardine",
-   "token": "sardine",
+   "company": "Replit",
+   "token": "replit",
    "ats": "ashby",
    "found": 0,
    "ok": true
@@ -2489,6 +2459,27 @@
    "found": 0,
    "ok": false,
    "error": "HTTP 429"
+  },
+  {
+   "company": "Runway",
+   "token": "runway",
+   "ats": "ashby",
+   "found": 0,
+   "ok": true
+  },
+  {
+   "company": "Runna",
+   "token": "runna",
+   "ats": "ashby",
+   "found": 0,
+   "ok": true
+  },
+  {
+   "company": "Sardine",
+   "token": "sardine",
+   "ats": "ashby",
+   "found": 0,
+   "ok": true
   },
   {
    "company": "Sentry",
@@ -2533,11 +2524,11 @@
    "ok": true
   },
   {
-   "company": "Spotify",
-   "token": "spotify",
-   "ats": "lever",
+   "company": "Ryan",
+   "ats": "workday",
    "found": 0,
-   "ok": true
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
    "company": "Squarespace",
@@ -2554,11 +2545,18 @@
    "error": "HTTP 429"
   },
   {
-   "company": "Ryan",
+   "company": "Santander",
    "ats": "workday",
    "found": 0,
    "ok": false,
    "error": "HTTP 429"
+  },
+  {
+   "company": "Sumo Logic",
+   "token": "sumologic",
+   "ats": "greenhouse",
+   "found": 0,
+   "ok": true
   },
   {
    "company": "Suno",
@@ -2575,8 +2573,9 @@
    "ok": true
   },
   {
-   "company": "Qualcomm",
-   "ats": "workday",
+   "company": "Swile",
+   "token": "swile",
+   "ats": "lever",
    "found": 0,
    "ok": true
   },
@@ -2602,38 +2601,16 @@
    "error": "HTTP 429"
   },
   {
-   "company": "Swile",
-   "token": "swile",
-   "ats": "lever",
-   "found": 0,
-   "ok": true
-  },
-  {
-   "company": "Santander",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
-   "company": "Sumo Logic",
-   "token": "sumologic",
-   "ats": "greenhouse",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
-   "company": "Thought Machine",
-   "token": "thought-machine",
-   "ats": "ashby",
-   "found": 0,
-   "ok": true
-  },
-  {
    "company": "Symphony",
    "token": "symphony",
    "ats": "greenhouse",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
+   "company": "T. Rowe Price",
+   "ats": "workday",
    "found": 0,
    "ok": false,
    "error": "HTTP 429"
@@ -2647,8 +2624,23 @@
    "error": "HTTP 429"
   },
   {
-   "company": "T. Rowe Price",
+   "company": "Thought Machine",
+   "token": "thought-machine",
+   "ats": "ashby",
+   "found": 0,
+   "ok": true
+  },
+  {
+   "company": "Tencent",
    "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
+   "company": "The Trade Desk",
+   "token": "thetradedesk",
+   "ats": "greenhouse",
    "found": 0,
    "ok": false,
    "error": "HTTP 429"
@@ -2668,20 +2660,26 @@
    "ok": true
   },
   {
-   "company": "The Trade Desk",
-   "token": "thetradedesk",
-   "ats": "greenhouse",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
    "company": "Together AI",
    "token": "togetherai",
    "ats": "greenhouse",
    "found": 0,
    "ok": false,
    "error": "HTTP 429"
+  },
+  {
+   "company": "Spotify",
+   "token": "spotify",
+   "ats": "lever",
+   "found": 0,
+   "ok": true
+  },
+  {
+   "company": "Cascadia Capital",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "The operation was aborted due to timeout"
   },
   {
    "company": "UiPath",
@@ -2721,14 +2719,6 @@
    "ok": true
   },
   {
-   "company": "Udemy",
-   "token": "udemy",
-   "ats": "greenhouse",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
    "company": "Tokio Marine Kiln",
    "ats": "workday",
    "found": 0,
@@ -2736,17 +2726,12 @@
    "error": "HTTP 429"
   },
   {
-   "company": "UserTesting",
-   "ats": "workday",
+   "company": "Udemy",
+   "token": "udemy",
+   "ats": "greenhouse",
    "found": 0,
-   "ok": true
-  },
-  {
-   "company": "Weaviate",
-   "token": "weaviate",
-   "ats": "ashby",
-   "found": 0,
-   "ok": true
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
    "company": "UVIMCO",
@@ -2757,8 +2742,31 @@
    "error": "HTTP 429"
   },
   {
+   "company": "Weaviate",
+   "token": "weaviate",
+   "ats": "ashby",
+   "found": 0,
+   "ok": true
+  },
+  {
    "company": "Vercel",
    "token": "vercel",
+   "ats": "greenhouse",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
+   "company": "Verkada",
+   "token": "verkada",
+   "ats": "greenhouse",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
+   "company": "Waymo",
+   "token": "waymo",
    "ats": "greenhouse",
    "found": 0,
    "ok": false,
@@ -2772,23 +2780,23 @@
    "ok": true
   },
   {
-   "company": "Verkada",
-   "token": "verkada",
+   "company": "Wise",
+   "token": "wise",
    "ats": "greenhouse",
    "found": 0,
    "ok": false,
    "error": "HTTP 429"
   },
   {
-   "company": "Younited",
-   "token": "younited",
-   "ats": "lever",
+   "company": "Capital One",
+   "ats": "workday",
    "found": 0,
-   "ok": true
+   "ok": false,
+   "error": "HTTP 502"
   },
   {
-   "company": "Waymo",
-   "token": "waymo",
+   "company": "Wiz",
+   "token": "wizinc",
    "ats": "greenhouse",
    "found": 0,
    "ok": false,
@@ -2800,29 +2808,6 @@
    "ats": "lever",
    "found": 0,
    "ok": true
-  },
-  {
-   "company": "Tencent",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
-   "company": "Wise",
-   "token": "wise",
-   "ats": "greenhouse",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
-   "company": "Wiz",
-   "token": "wizinc",
-   "ats": "greenhouse",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
   },
   {
    "company": "Xantium",
@@ -2839,6 +2824,25 @@
    "found": 0,
    "ok": false,
    "error": "HTTP 429"
+  },
+  {
+   "company": "UserTesting",
+   "ats": "workday",
+   "found": 0,
+   "ok": true
+  },
+  {
+   "company": "Younited",
+   "token": "younited",
+   "ats": "lever",
+   "found": 0,
+   "ok": true
+  },
+  {
+   "company": "Qualcomm",
+   "ats": "workday",
+   "found": 0,
+   "ok": true
   }
  ],
  "offers": [
@@ -3551,54 +3555,6 @@
    "hasDeadlineHint": false
   },
   {
-   "id": "wd-capitalone-R1007201",
-   "company": "Capital One",
-   "ats": "workday",
-   "title": "Intern, Backend Software Engineer - Team Customer Acquisitions App Experience - Summer 2027",
-   "location": "Toronto, ON",
-   "regions": [
-    "canada"
-   ],
-   "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Backend-Software-Engineer---Team-Customer-Acquisitions-App-Experience---Summer-2027_R1007201",
-   "postedAt": "2026-12-18",
-   "department": "",
-   "kind": "internship",
-   "year": 2027,
-   "yearSource": "title",
-   "season": "summer",
-   "track": "engineering",
-   "industry": "finance",
-   "tags": [],
-   "cycle": 2027,
-   "cycleSource": "title",
-   "excerpt": "161 Bay Street (93021), Canada, Toronto,Toronto, Ontario, Intern, Backend Software Engineer - Team Customer Acquisitions App Experience - Summer 2027 MUST INCLUDE YOUR RESUME AND UNOFFICIAL TRANSCRIPT IN ONE PDF DOCUMENT IN THE ATTACHMENT SECTION UNDER RESUME/CV WHEN YOU CREATE YOUR PROFILE TO APPLY. About Capital One ",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "wd-capitalone-R1007266",
-   "company": "Capital One",
-   "ats": "workday",
-   "title": "Intern, Full Stack Software Engineer - Team Integrated Storefront - Summer 2027",
-   "location": "Toronto, ON",
-   "regions": [
-    "canada"
-   ],
-   "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Full-Stack-Software-Engineer---Team-Integrated-Storefront---Summer-2027_R1007266",
-   "postedAt": "2026-12-18",
-   "department": "",
-   "kind": "internship",
-   "year": 2027,
-   "yearSource": "title",
-   "season": "summer",
-   "track": "engineering",
-   "industry": "finance",
-   "tags": [],
-   "cycle": 2027,
-   "cycleSource": "title",
-   "excerpt": "161 Bay Street (93021), Canada, Toronto,Toronto, Ontario, Intern, Full Stack Software Engineer - Team Integrated Storefront - Summer 2027 MUST INCLUDE YOUR RESUME AND UNOFFICIAL TRANSCRIPT IN ONE PDF DOCUMENT IN THE ATTACHMENT SECTION UNDER RESUME/CV WHEN YOU CREATE YOUR PROFILE TO APPLY. About Capital One Canada For 3",
-   "hasDeadlineHint": false
-  },
-  {
    "id": "gh-thirdbridge-5071819101",
    "company": "Third Bridge",
    "ats": "greenhouse",
@@ -3764,7 +3720,7 @@
    ],
    "url": "https://stripe.com/jobs/search?gh_jid=8496305",
    "postedAt": "2026-12-17T13:01:49-05:00",
-   "department": "",
+   "department": "6441 Corporate F&S",
    "kind": "internship",
    "year": null,
    "yearSource": null,
@@ -3776,8 +3732,8 @@
    ],
    "cycle": 2027,
    "cycleSource": "posting-date",
-   "excerpt": "",
-   "hasDeadlineHint": false
+   "excerpt": "<h2><strong>Please note: application window closes on January 29, 2027. </strong></h2> <h3><strong>About Stripe</strong></h3> <p>Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most ambitious startups—use Stripe to accept payments, grow the",
+   "hasDeadlineHint": true
   },
   {
    "id": "gh-manGroup-5082551101",
@@ -3935,32 +3891,6 @@
    "hasDeadlineHint": false
   },
   {
-   "id": "gh-spacex-8854394002",
-   "company": "SpaceX",
-   "ats": "greenhouse",
-   "title": "New Graduate Engineer, Software (Starfall)",
-   "location": "Hawthorne, CA",
-   "regions": [
-    "us"
-   ],
-   "url": "https://boards.greenhouse.io/spacex/jobs/8854394002?gh_jid=8854394002",
-   "postedAt": "2026-12-16T13:34:50-05:00",
-   "department": "",
-   "kind": "graduate",
-   "year": null,
-   "yearSource": null,
-   "season": null,
-   "track": "engineering",
-   "industry": "tech",
-   "tags": [
-    "hardware"
-   ],
-   "cycle": 2027,
-   "cycleSource": "posting-date",
-   "excerpt": "",
-   "hasDeadlineHint": false
-  },
-  {
    "id": "gh-alixpartners-8226901003",
    "company": "AlixPartners",
    "ats": "greenhouse",
@@ -4107,656 +4037,6 @@
    "hasDeadlineHint": false
   },
   {
-   "id": "gh-stripe-8333074",
-   "company": "Stripe",
-   "ats": "greenhouse",
-   "title": "Master's Machine Learning Engineer, Intern",
-   "location": "San Francisco, New York City, Seattle",
-   "regions": [
-    "us"
-   ],
-   "url": "https://stripe.com/jobs/search?gh_jid=8333074",
-   "postedAt": "2026-12-15T17:31:50-05:00",
-   "department": "",
-   "kind": "internship",
-   "year": null,
-   "yearSource": null,
-   "season": "summer",
-   "track": "ai-ml",
-   "industry": "tech",
-   "tags": [
-    "fintech"
-   ],
-   "cycle": 2027,
-   "cycleSource": "posting-date",
-   "excerpt": "",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-stripe-8328662",
-   "company": "Stripe",
-   "ats": "greenhouse",
-   "title": "PhD Machine Learning Engineer, Intern",
-   "location": "San Francisco, New York City, Seattle",
-   "regions": [
-    "us"
-   ],
-   "url": "https://stripe.com/jobs/search?gh_jid=8328662",
-   "postedAt": "2026-12-15T17:31:50-05:00",
-   "department": "",
-   "kind": "internship",
-   "year": null,
-   "yearSource": null,
-   "season": "summer",
-   "track": "ai-ml",
-   "industry": "tech",
-   "tags": [
-    "fintech"
-   ],
-   "cycle": 2027,
-   "cycleSource": "posting-date",
-   "excerpt": "",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-stripe-8332681",
-   "company": "Stripe",
-   "ats": "greenhouse",
-   "title": "Product Design Intern",
-   "location": "San Francisco, Seattle, New York City",
-   "regions": [
-    "us"
-   ],
-   "url": "https://stripe.com/jobs/search?gh_jid=8332681",
-   "postedAt": "2026-12-15T17:31:50-05:00",
-   "department": "",
-   "kind": "internship",
-   "year": null,
-   "yearSource": null,
-   "season": "summer",
-   "track": "design",
-   "industry": "tech",
-   "tags": [
-    "fintech"
-   ],
-   "cycle": 2027,
-   "cycleSource": "posting-date",
-   "excerpt": "",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-stripe-8128745",
-   "company": "Stripe",
-   "ats": "greenhouse",
-   "title": "Software Engineer, Intern (Summer)",
-   "location": "San Francisco, Seattle, New York City",
-   "regions": [
-    "us"
-   ],
-   "url": "https://stripe.com/jobs/search?gh_jid=8128745",
-   "postedAt": "2026-12-15T17:31:45-05:00",
-   "department": "",
-   "kind": "internship",
-   "year": null,
-   "yearSource": null,
-   "season": "summer",
-   "track": "engineering",
-   "industry": "tech",
-   "tags": [
-    "fintech"
-   ],
-   "cycle": 2027,
-   "cycleSource": "posting-date",
-   "excerpt": "",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-stripe-8128744",
-   "company": "Stripe",
-   "ats": "greenhouse",
-   "title": "Software Engineer, New Grad",
-   "location": "San Francisco, Seattle, New York",
-   "regions": [
-    "us"
-   ],
-   "url": "https://stripe.com/jobs/search?gh_jid=8128744",
-   "postedAt": "2026-12-15T17:31:45-05:00",
-   "department": "",
-   "kind": "graduate",
-   "year": null,
-   "yearSource": null,
-   "season": null,
-   "track": "engineering",
-   "industry": "tech",
-   "tags": [
-    "fintech"
-   ],
-   "cycle": 2027,
-   "cycleSource": "posting-date",
-   "excerpt": "",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-stripe-8241260",
-   "company": "Stripe",
-   "ats": "greenhouse",
-   "title": "High School Internship, Software Engineering (Summer 2027)",
-   "location": "Seattle, San Francisco",
-   "regions": [
-    "us"
-   ],
-   "url": "https://stripe.com/jobs/search?gh_jid=8241260",
-   "postedAt": "2026-12-15T17:31:44-05:00",
-   "department": "",
-   "kind": "internship",
-   "year": 2027,
-   "yearSource": "title",
-   "season": "summer",
-   "track": "engineering",
-   "industry": "tech",
-   "tags": [
-    "fintech"
-   ],
-   "cycle": 2027,
-   "cycleSource": "title",
-   "excerpt": "",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-stripe-7737124",
-   "company": "Stripe",
-   "ats": "greenhouse",
-   "title": "Product Manager: New Grad Accelerator",
-   "location": "San Francisco, New York City, Seattle",
-   "regions": [
-    "us"
-   ],
-   "url": "https://stripe.com/jobs/search?gh_jid=7737124",
-   "postedAt": "2026-12-15T17:31:42-05:00",
-   "department": "",
-   "kind": "graduate",
-   "year": null,
-   "yearSource": null,
-   "season": null,
-   "track": "product",
-   "industry": "tech",
-   "tags": [
-    "fintech"
-   ],
-   "cycle": 2027,
-   "cycleSource": "posting-date",
-   "excerpt": "",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-stripe-8333122",
-   "company": "Stripe",
-   "ats": "greenhouse",
-   "title": "Master's Machine Learning Engineer, Intern",
-   "location": "Toronto",
-   "regions": [
-    "canada"
-   ],
-   "url": "https://stripe.com/jobs/search?gh_jid=8333122",
-   "postedAt": "2026-12-15T17:30:29-05:00",
-   "department": "",
-   "kind": "internship",
-   "year": null,
-   "yearSource": null,
-   "season": "summer",
-   "track": "ai-ml",
-   "industry": "tech",
-   "tags": [
-    "fintech"
-   ],
-   "cycle": 2027,
-   "cycleSource": "posting-date",
-   "excerpt": "",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-stripe-8328664",
-   "company": "Stripe",
-   "ats": "greenhouse",
-   "title": "PhD Machine Learning Engineer, Intern",
-   "location": "Toronto",
-   "regions": [
-    "canada"
-   ],
-   "url": "https://stripe.com/jobs/search?gh_jid=8328664",
-   "postedAt": "2026-12-15T17:30:29-05:00",
-   "department": "",
-   "kind": "internship",
-   "year": null,
-   "yearSource": null,
-   "season": "summer",
-   "track": "ai-ml",
-   "industry": "tech",
-   "tags": [
-    "fintech"
-   ],
-   "cycle": 2027,
-   "cycleSource": "posting-date",
-   "excerpt": "",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-stripe-8332683",
-   "company": "Stripe",
-   "ats": "greenhouse",
-   "title": "Product Design Intern",
-   "location": "Toronto",
-   "regions": [
-    "canada"
-   ],
-   "url": "https://stripe.com/jobs/search?gh_jid=8332683",
-   "postedAt": "2026-12-15T17:30:29-05:00",
-   "department": "",
-   "kind": "internship",
-   "year": null,
-   "yearSource": null,
-   "season": "summer",
-   "track": "design",
-   "industry": "tech",
-   "tags": [
-    "fintech"
-   ],
-   "cycle": 2027,
-   "cycleSource": "posting-date",
-   "excerpt": "",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-stripe-8257892",
-   "company": "Stripe",
-   "ats": "greenhouse",
-   "title": "Security Engineer, New Grad",
-   "location": "Dublin",
-   "regions": [
-    "europe"
-   ],
-   "url": "https://stripe.com/jobs/search?gh_jid=8257892",
-   "postedAt": "2026-12-15T17:30:25-05:00",
-   "department": "",
-   "kind": "graduate",
-   "year": null,
-   "yearSource": null,
-   "season": null,
-   "track": "engineering",
-   "industry": "tech",
-   "tags": [
-    "fintech"
-   ],
-   "cycle": 2027,
-   "cycleSource": "posting-date",
-   "excerpt": "",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-stripe-8202299",
-   "company": "Stripe",
-   "ats": "greenhouse",
-   "title": "Software Engineer, New Grad",
-   "location": "Taiwan",
-   "regions": [
-    "other"
-   ],
-   "url": "https://stripe.com/jobs/search?gh_jid=8202299",
-   "postedAt": "2026-12-15T17:30:22-05:00",
-   "department": "",
-   "kind": "graduate",
-   "year": null,
-   "yearSource": null,
-   "season": null,
-   "track": "engineering",
-   "industry": "tech",
-   "tags": [
-    "fintech"
-   ],
-   "cycle": 2027,
-   "cycleSource": "posting-date",
-   "excerpt": "",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-stripe-8186442",
-   "company": "Stripe",
-   "ats": "greenhouse",
-   "title": "Financial Data Analyst Intern, Technical Operations",
-   "location": "Singapore",
-   "regions": [
-    "apac"
-   ],
-   "url": "https://stripe.com/jobs/search?gh_jid=8186442",
-   "postedAt": "2026-12-15T17:30:21-05:00",
-   "department": "",
-   "kind": "internship",
-   "year": null,
-   "yearSource": null,
-   "season": "summer",
-   "track": "business",
-   "industry": "tech",
-   "tags": [
-    "fintech"
-   ],
-   "cycle": 2027,
-   "cycleSource": "posting-date",
-   "excerpt": "",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-stripe-8212517",
-   "company": "Stripe",
-   "ats": "greenhouse",
-   "title": "Software Engineer, Early Career — Immediate Start",
-   "location": "Toronto",
-   "regions": [
-    "canada"
-   ],
-   "url": "https://stripe.com/jobs/search?gh_jid=8212517",
-   "postedAt": "2026-12-15T17:30:18-05:00",
-   "department": "",
-   "kind": "early-career",
-   "year": null,
-   "yearSource": null,
-   "season": null,
-   "track": "engineering",
-   "industry": "tech",
-   "tags": [
-    "fintech"
-   ],
-   "cycle": 2027,
-   "cycleSource": "posting-date",
-   "excerpt": "",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-stripe-8157838",
-   "company": "Stripe",
-   "ats": "greenhouse",
-   "title": "Software Engineer, New Grad",
-   "location": "Toronto",
-   "regions": [
-    "canada"
-   ],
-   "url": "https://stripe.com/jobs/search?gh_jid=8157838",
-   "postedAt": "2026-12-15T17:30:18-05:00",
-   "department": "",
-   "kind": "graduate",
-   "year": null,
-   "yearSource": null,
-   "season": null,
-   "track": "engineering",
-   "industry": "tech",
-   "tags": [
-    "fintech"
-   ],
-   "cycle": 2027,
-   "cycleSource": "posting-date",
-   "excerpt": "",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-stripe-8130883",
-   "company": "Stripe",
-   "ats": "greenhouse",
-   "title": "Software Engineer, Intern",
-   "location": "Singapore",
-   "regions": [
-    "apac"
-   ],
-   "url": "https://stripe.com/jobs/search?gh_jid=8130883",
-   "postedAt": "2026-12-15T17:30:17-05:00",
-   "department": "",
-   "kind": "internship",
-   "year": null,
-   "yearSource": null,
-   "season": "summer",
-   "track": "engineering",
-   "industry": "tech",
-   "tags": [
-    "fintech"
-   ],
-   "cycle": 2027,
-   "cycleSource": "posting-date",
-   "excerpt": "",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-stripe-8130807",
-   "company": "Stripe",
-   "ats": "greenhouse",
-   "title": "Software Engineer, Intern",
-   "location": "Bucharest",
-   "regions": [
-    "europe"
-   ],
-   "url": "https://stripe.com/jobs/search?gh_jid=8130807",
-   "postedAt": "2026-12-15T17:30:17-05:00",
-   "department": "",
-   "kind": "internship",
-   "year": null,
-   "yearSource": null,
-   "season": "summer",
-   "track": "engineering",
-   "industry": "tech",
-   "tags": [
-    "fintech"
-   ],
-   "cycle": 2027,
-   "cycleSource": "posting-date",
-   "excerpt": "",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-stripe-8130922",
-   "company": "Stripe",
-   "ats": "greenhouse",
-   "title": "Software Engineer, New Grad",
-   "location": "Bucharest",
-   "regions": [
-    "europe"
-   ],
-   "url": "https://stripe.com/jobs/search?gh_jid=8130922",
-   "postedAt": "2026-12-15T17:30:17-05:00",
-   "department": "",
-   "kind": "graduate",
-   "year": null,
-   "yearSource": null,
-   "season": null,
-   "track": "engineering",
-   "industry": "tech",
-   "tags": [
-    "fintech"
-   ],
-   "cycle": 2027,
-   "cycleSource": "posting-date",
-   "excerpt": "",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-stripe-8130881",
-   "company": "Stripe",
-   "ats": "greenhouse",
-   "title": "Software Engineer, New Grad",
-   "location": "Dublin",
-   "regions": [
-    "europe"
-   ],
-   "url": "https://stripe.com/jobs/search?gh_jid=8130881",
-   "postedAt": "2026-12-15T17:30:17-05:00",
-   "department": "",
-   "kind": "graduate",
-   "year": null,
-   "yearSource": null,
-   "season": null,
-   "track": "engineering",
-   "industry": "tech",
-   "tags": [
-    "fintech"
-   ],
-   "cycle": 2027,
-   "cycleSource": "posting-date",
-   "excerpt": "",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-stripe-8130927",
-   "company": "Stripe",
-   "ats": "greenhouse",
-   "title": "Software Engineer, New Grad - Frontend",
-   "location": "Barcelona",
-   "regions": [
-    "europe"
-   ],
-   "url": "https://stripe.com/jobs/search?gh_jid=8130927",
-   "postedAt": "2026-12-15T17:30:17-05:00",
-   "department": "",
-   "kind": "graduate",
-   "year": null,
-   "yearSource": null,
-   "season": null,
-   "track": "engineering",
-   "industry": "tech",
-   "tags": [
-    "fintech"
-   ],
-   "cycle": 2027,
-   "cycleSource": "posting-date",
-   "excerpt": "",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-stripe-8130867",
-   "company": "Stripe",
-   "ats": "greenhouse",
-   "title": "Software Engineer, Intern",
-   "location": "London",
-   "regions": [
-    "uk"
-   ],
-   "url": "https://stripe.com/jobs/search?gh_jid=8130867",
-   "postedAt": "2026-12-15T17:30:16-05:00",
-   "department": "",
-   "kind": "internship",
-   "year": null,
-   "yearSource": null,
-   "season": "summer",
-   "track": "engineering",
-   "industry": "tech",
-   "tags": [
-    "fintech"
-   ],
-   "cycle": 2027,
-   "cycleSource": "posting-date",
-   "excerpt": "",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-stripe-8130805",
-   "company": "Stripe",
-   "ats": "greenhouse",
-   "title": "Software Engineer, Intern (Summer)",
-   "location": "Toronto",
-   "regions": [
-    "canada"
-   ],
-   "url": "https://stripe.com/jobs/search?gh_jid=8130805",
-   "postedAt": "2026-12-15T17:30:16-05:00",
-   "department": "",
-   "kind": "internship",
-   "year": null,
-   "yearSource": null,
-   "season": "summer",
-   "track": "engineering",
-   "industry": "tech",
-   "tags": [
-    "fintech"
-   ],
-   "cycle": 2027,
-   "cycleSource": "posting-date",
-   "excerpt": "",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-stripe-8097801",
-   "company": "Stripe",
-   "ats": "greenhouse",
-   "title": "Software Engineer, Intern (Summer or Winter)",
-   "location": "Dublin",
-   "regions": [
-    "europe"
-   ],
-   "url": "https://stripe.com/jobs/search?gh_jid=8097801",
-   "postedAt": "2026-12-15T17:30:16-05:00",
-   "department": "",
-   "kind": "internship",
-   "year": null,
-   "yearSource": null,
-   "season": "summer",
-   "track": "engineering",
-   "industry": "tech",
-   "tags": [
-    "fintech"
-   ],
-   "cycle": 2027,
-   "cycleSource": "posting-date",
-   "excerpt": "",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-stripe-7718947",
-   "company": "Stripe",
-   "ats": "greenhouse",
-   "title": "Tech Operations Associate, New Grad (Mexico)",
-   "location": "Mexico City, Mexico",
-   "regions": [
-    "latam"
-   ],
-   "url": "https://stripe.com/jobs/search?gh_jid=7718947",
-   "postedAt": "2026-12-15T17:30:07-05:00",
-   "department": "",
-   "kind": "graduate",
-   "year": null,
-   "yearSource": null,
-   "season": null,
-   "track": "business",
-   "industry": "tech",
-   "tags": [
-    "fintech"
-   ],
-   "cycle": 2027,
-   "cycleSource": "posting-date",
-   "excerpt": "",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-stripe-7544547",
-   "company": "Stripe",
-   "ats": "greenhouse",
-   "title": "Operations Associate, New Grad (Mexico)",
-   "location": "Mexico City, Mexico",
-   "regions": [
-    "latam"
-   ],
-   "url": "https://stripe.com/jobs/search?gh_jid=7544547",
-   "postedAt": "2026-12-15T17:30:06-05:00",
-   "department": "",
-   "kind": "graduate",
-   "year": null,
-   "yearSource": null,
-   "season": null,
-   "track": "business",
-   "industry": "tech",
-   "tags": [
-    "fintech"
-   ],
-   "cycle": 2027,
-   "cycleSource": "posting-date",
-   "excerpt": "",
-   "hasDeadlineHint": false
-  },
-  {
    "id": "gh-instacart-8487902",
    "company": "Instacart",
    "ats": "greenhouse",
@@ -4832,32 +4112,6 @@
    "cycle": 2027,
    "cycleSource": "posting-date",
    "excerpt": "<div class= content-intro ><p><strong>About Us</strong></p> <div data-page-id= HladdPLXIoNz4nxkqkCuk4rAs8v data-lark-html-role= root data-docx-has-block-data= false > <div class= ace-line ace-line old-record-id-XCikdRR2xoZIjdxtCKcuOflrs8d >Established in 2018, Bybit is one of the world’s leading cryptocurrency exchange",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-spacex-8696986002",
-   "company": "SpaceX",
-   "ats": "greenhouse",
-   "title": "New Graduate Engineer, Mechanical - '26/'27 (Starlink)",
-   "location": "Redmond, WA",
-   "regions": [
-    "us"
-   ],
-   "url": "https://boards.greenhouse.io/spacex/jobs/8696986002?gh_jid=8696986002",
-   "postedAt": "2026-12-14T18:21:48-05:00",
-   "department": "",
-   "kind": "graduate",
-   "year": null,
-   "yearSource": null,
-   "season": null,
-   "track": "engineering",
-   "industry": "tech",
-   "tags": [
-    "hardware"
-   ],
-   "cycle": 2027,
-   "cycleSource": "posting-date",
-   "excerpt": "",
    "hasDeadlineHint": false
   },
   {
@@ -5014,1168 +4268,6 @@
    "hasDeadlineHint": false
   },
   {
-   "id": "wd-capitalone-R1007273",
-   "company": "Capital One",
-   "ats": "workday",
-   "title": "Intern, Full Stack Software Engineer - Team Tachyon One - Summer 2027",
-   "location": "Toronto, ON",
-   "regions": [
-    "canada"
-   ],
-   "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Full-Stack-Software-Engineer---Team-Tachyon-One---Summer-2027_R1007273",
-   "postedAt": "2026-12-14",
-   "department": "",
-   "kind": "internship",
-   "year": 2027,
-   "yearSource": "title",
-   "season": "summer",
-   "track": "engineering",
-   "industry": "finance",
-   "tags": [],
-   "cycle": 2027,
-   "cycleSource": "title",
-   "excerpt": "161 Bay Street (93021), Canada, Toronto,Toronto, Ontario, Intern, Full Stack Software Engineer - Team Tachyon One - Summer 2027 MUST INCLUDE YOUR RESUME AND UNOFFICIAL TRANSCRIPT IN ONE PDF DOCUMENT IN THE ATTACHMENT SECTION UNDER RESUME/CV WHEN YOU CREATE YOUR PROFILE TO APPLY. About Capital One Canada For 30 years, w",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "wd-capitalone-R1007271",
-   "company": "Capital One",
-   "ats": "workday",
-   "title": "Intern, Backend Software Engineer - Team BackToTheCRedit - Summer 2027",
-   "location": "Toronto, ON",
-   "regions": [
-    "canada"
-   ],
-   "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Backend-Software-Engineer---Team-BackToTheCRedit---Summer-2027_R1007271",
-   "postedAt": "2026-12-14",
-   "department": "",
-   "kind": "internship",
-   "year": 2027,
-   "yearSource": "title",
-   "season": "summer",
-   "track": "engineering",
-   "industry": "finance",
-   "tags": [],
-   "cycle": 2027,
-   "cycleSource": "title",
-   "excerpt": "161 Bay Street (93021), Canada, Toronto,Toronto, Ontario, Intern, Backend Software Engineer - Team BackToTheCRedit - Summer 2027 MUST INCLUDE YOUR RESUME AND UNOFFICIAL TRANSCRIPT IN ONE PDF DOCUMENT IN THE ATTACHMENT SECTION UNDER RESUME/CV WHEN YOU CREATE YOUR PROFILE TO APPLY. About Capital One Canada For 30 years, ",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "wd-capitalone-R1007269",
-   "company": "Capital One",
-   "ats": "workday",
-   "title": "Intern, Full Stack Software Engineer - Team Pickle - Summer 2027",
-   "location": "Toronto, ON",
-   "regions": [
-    "canada"
-   ],
-   "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Full-Stack-Software-Engineer---Team-Pickle---Summer-2027_R1007269",
-   "postedAt": "2026-12-14",
-   "department": "",
-   "kind": "internship",
-   "year": 2027,
-   "yearSource": "title",
-   "season": "summer",
-   "track": "engineering",
-   "industry": "finance",
-   "tags": [],
-   "cycle": 2027,
-   "cycleSource": "title",
-   "excerpt": "161 Bay Street (93021), Canada, Toronto,Toronto, Ontario, Intern, Full Stack Software Engineer - Team Pickle - Summer 2027 MUST INCLUDE YOUR RESUME AND UNOFFICIAL TRANSCRIPT IN ONE PDF DOCUMENT IN THE ATTACHMENT SECTION UNDER RESUME/CV WHEN YOU CREATE YOUR PROFILE TO APPLY. About Capital One Canada For 30 years, we’ve ",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "wd-capitalone-R1007268",
-   "company": "Capital One",
-   "ats": "workday",
-   "title": "Intern, Full Stack Software Engineer - Team Sprout - Summer 2027",
-   "location": "Toronto, ON",
-   "regions": [
-    "canada"
-   ],
-   "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Full-Stack-Software-Engineer---Team-Sprout---Summer-2027_R1007268",
-   "postedAt": "2026-12-14",
-   "department": "",
-   "kind": "internship",
-   "year": 2027,
-   "yearSource": "title",
-   "season": "summer",
-   "track": "engineering",
-   "industry": "finance",
-   "tags": [],
-   "cycle": 2027,
-   "cycleSource": "title",
-   "excerpt": "161 Bay Street (93021), Canada, Toronto,Toronto, Ontario, Intern, Full Stack Software Engineer - Team Sprout - Summer 2027 MUST INCLUDE YOUR RESUME AND UNOFFICIAL TRANSCRIPT IN ONE PDF DOCUMENT IN THE ATTACHMENT SECTION UNDER RESUME/CV WHEN YOU CREATE YOUR PROFILE TO APPLY. About Capital One Canada For 30 years, we’ve ",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-spacex-8696105002",
-   "company": "SpaceX",
-   "ats": "greenhouse",
-   "title": "New Graduate Engineer, GNC- '26/'27 (Starlink)",
-   "location": "Redmond, WA",
-   "regions": [
-    "us"
-   ],
-   "url": "https://boards.greenhouse.io/spacex/jobs/8696105002?gh_jid=8696105002",
-   "postedAt": "2026-12-12T18:48:43-05:00",
-   "department": "",
-   "kind": "graduate",
-   "year": null,
-   "yearSource": null,
-   "season": null,
-   "track": "engineering",
-   "industry": "tech",
-   "tags": [
-    "hardware"
-   ],
-   "cycle": 2027,
-   "cycleSource": "posting-date",
-   "excerpt": "",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-spacex-8893406002",
-   "company": "SpaceX",
-   "ats": "greenhouse",
-   "title": "New Graduate Engineer, Infrastructure",
-   "location": "Starbase, TX",
-   "regions": [
-    "us"
-   ],
-   "url": "https://boards.greenhouse.io/spacex/jobs/8893406002?gh_jid=8893406002",
-   "postedAt": "2026-12-12T18:48:43-05:00",
-   "department": "",
-   "kind": "graduate",
-   "year": null,
-   "yearSource": null,
-   "season": null,
-   "track": "engineering",
-   "industry": "tech",
-   "tags": [
-    "hardware"
-   ],
-   "cycle": 2027,
-   "cycleSource": "posting-date",
-   "excerpt": "",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-spacex-8578087002",
-   "company": "SpaceX",
-   "ats": "greenhouse",
-   "title": "New Graduate Engineer, Launch & Test (Starship)",
-   "location": "Starbase, TX",
-   "regions": [
-    "us"
-   ],
-   "url": "https://boards.greenhouse.io/spacex/jobs/8578087002?gh_jid=8578087002",
-   "postedAt": "2026-12-12T18:48:43-05:00",
-   "department": "",
-   "kind": "graduate",
-   "year": null,
-   "yearSource": null,
-   "season": null,
-   "track": "engineering",
-   "industry": "tech",
-   "tags": [
-    "hardware"
-   ],
-   "cycle": 2027,
-   "cycleSource": "posting-date",
-   "excerpt": "",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-spacex-8752547002",
-   "company": "SpaceX",
-   "ats": "greenhouse",
-   "title": "New Graduate Engineer, Manufacturing (Starshield)",
-   "location": "Hawthorne, CA",
-   "regions": [
-    "us"
-   ],
-   "url": "https://boards.greenhouse.io/spacex/jobs/8752547002?gh_jid=8752547002",
-   "postedAt": "2026-12-12T18:48:43-05:00",
-   "department": "",
-   "kind": "graduate",
-   "year": null,
-   "yearSource": null,
-   "season": null,
-   "track": "engineering",
-   "industry": "tech",
-   "tags": [
-    "hardware"
-   ],
-   "cycle": 2027,
-   "cycleSource": "posting-date",
-   "excerpt": "",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-spacex-8729120002",
-   "company": "SpaceX",
-   "ats": "greenhouse",
-   "title": "New Graduate Engineer, Manufacturing (Starship)",
-   "location": "Starbase, TX",
-   "regions": [
-    "us"
-   ],
-   "url": "https://boards.greenhouse.io/spacex/jobs/8729120002?gh_jid=8729120002",
-   "postedAt": "2026-12-12T18:48:43-05:00",
-   "department": "",
-   "kind": "graduate",
-   "year": null,
-   "yearSource": null,
-   "season": null,
-   "track": "engineering",
-   "industry": "tech",
-   "tags": [
-    "hardware"
-   ],
-   "cycle": 2027,
-   "cycleSource": "posting-date",
-   "excerpt": "",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-spacex-8933711002",
-   "company": "SpaceX",
-   "ats": "greenhouse",
-   "title": "New Graduate Engineer, Mechanical",
-   "location": "McGregor, TX",
-   "regions": [
-    "us"
-   ],
-   "url": "https://boards.greenhouse.io/spacex/jobs/8933711002?gh_jid=8933711002",
-   "postedAt": "2026-12-12T18:48:43-05:00",
-   "department": "",
-   "kind": "graduate",
-   "year": null,
-   "yearSource": null,
-   "season": null,
-   "track": "engineering",
-   "industry": "tech",
-   "tags": [
-    "hardware"
-   ],
-   "cycle": 2027,
-   "cycleSource": "posting-date",
-   "excerpt": "",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-spacex-8930094002",
-   "company": "SpaceX",
-   "ats": "greenhouse",
-   "title": "New Graduate Engineer, Mechanical - '26/'27 (Starlink/Starmind)",
-   "location": "Bastrop, TX",
-   "regions": [
-    "us"
-   ],
-   "url": "https://boards.greenhouse.io/spacex/jobs/8930094002?gh_jid=8930094002",
-   "postedAt": "2026-12-12T18:48:43-05:00",
-   "department": "",
-   "kind": "graduate",
-   "year": null,
-   "yearSource": null,
-   "season": null,
-   "track": "engineering",
-   "industry": "tech",
-   "tags": [
-    "hardware"
-   ],
-   "cycle": 2027,
-   "cycleSource": "posting-date",
-   "excerpt": "",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-spacex-8622574002",
-   "company": "SpaceX",
-   "ats": "greenhouse",
-   "title": "New Graduate Engineer, Mechanical (Cape Canaveral)",
-   "location": "Cape Canaveral, FL",
-   "regions": [
-    "us"
-   ],
-   "url": "https://boards.greenhouse.io/spacex/jobs/8622574002?gh_jid=8622574002",
-   "postedAt": "2026-12-12T18:48:43-05:00",
-   "department": "",
-   "kind": "graduate",
-   "year": null,
-   "yearSource": null,
-   "season": null,
-   "track": "engineering",
-   "industry": "tech",
-   "tags": [
-    "hardware"
-   ],
-   "cycle": 2027,
-   "cycleSource": "posting-date",
-   "excerpt": "",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-spacex-8766964002",
-   "company": "SpaceX",
-   "ats": "greenhouse",
-   "title": "New Graduate Engineer, Mechanical Design (Starshield)",
-   "location": "Hawthorne, CA",
-   "regions": [
-    "us"
-   ],
-   "url": "https://boards.greenhouse.io/spacex/jobs/8766964002?gh_jid=8766964002",
-   "postedAt": "2026-12-12T18:48:43-05:00",
-   "department": "",
-   "kind": "graduate",
-   "year": null,
-   "yearSource": null,
-   "season": null,
-   "track": "engineering",
-   "industry": "tech",
-   "tags": [
-    "hardware"
-   ],
-   "cycle": 2027,
-   "cycleSource": "posting-date",
-   "excerpt": "",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-spacex-8931509002",
-   "company": "SpaceX",
-   "ats": "greenhouse",
-   "title": "New Graduate Engineer, Mechanical - Satellites (Starlink)",
-   "location": "Redmond, WA",
-   "regions": [
-    "us"
-   ],
-   "url": "https://boards.greenhouse.io/spacex/jobs/8931509002?gh_jid=8931509002",
-   "postedAt": "2026-12-12T18:48:43-05:00",
-   "department": "",
-   "kind": "graduate",
-   "year": null,
-   "yearSource": null,
-   "season": null,
-   "track": "engineering",
-   "industry": "tech",
-   "tags": [
-    "hardware"
-   ],
-   "cycle": 2027,
-   "cycleSource": "posting-date",
-   "excerpt": "",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-spacex-8729117002",
-   "company": "SpaceX",
-   "ats": "greenhouse",
-   "title": "New Graduate Engineer, Mechanical (Starship)",
-   "location": "Starbase, TX",
-   "regions": [
-    "us"
-   ],
-   "url": "https://boards.greenhouse.io/spacex/jobs/8729117002?gh_jid=8729117002",
-   "postedAt": "2026-12-12T18:48:43-05:00",
-   "department": "",
-   "kind": "graduate",
-   "year": null,
-   "yearSource": null,
-   "season": null,
-   "track": "engineering",
-   "industry": "tech",
-   "tags": [
-    "hardware"
-   ],
-   "cycle": 2027,
-   "cycleSource": "posting-date",
-   "excerpt": "",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-spacex-8803009002",
-   "company": "SpaceX",
-   "ats": "greenhouse",
-   "title": "New Graduate Engineer, Power Generation (Starship)",
-   "location": "Starbase, TX",
-   "regions": [
-    "us"
-   ],
-   "url": "https://boards.greenhouse.io/spacex/jobs/8803009002?gh_jid=8803009002",
-   "postedAt": "2026-12-12T18:48:43-05:00",
-   "department": "",
-   "kind": "graduate",
-   "year": null,
-   "yearSource": null,
-   "season": null,
-   "track": "engineering",
-   "industry": "tech",
-   "tags": [
-    "hardware"
-   ],
-   "cycle": 2027,
-   "cycleSource": "posting-date",
-   "excerpt": "",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-spacex-8957363002",
-   "company": "SpaceX",
-   "ats": "greenhouse",
-   "title": "New Graduate Engineer, Propulsion (Raptor)",
-   "location": "Hawthorne, CA",
-   "regions": [
-    "us"
-   ],
-   "url": "https://boards.greenhouse.io/spacex/jobs/8957363002?gh_jid=8957363002",
-   "postedAt": "2026-12-12T18:48:43-05:00",
-   "department": "",
-   "kind": "graduate",
-   "year": null,
-   "yearSource": null,
-   "season": null,
-   "track": "engineering",
-   "industry": "tech",
-   "tags": [
-    "hardware"
-   ],
-   "cycle": 2027,
-   "cycleSource": "posting-date",
-   "excerpt": "",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-spacex-8729085002",
-   "company": "SpaceX",
-   "ats": "greenhouse",
-   "title": "New Graduate Engineer, Propulsion (Starship)",
-   "location": "Starbase, TX",
-   "regions": [
-    "us"
-   ],
-   "url": "https://boards.greenhouse.io/spacex/jobs/8729085002?gh_jid=8729085002",
-   "postedAt": "2026-12-12T18:48:43-05:00",
-   "department": "",
-   "kind": "graduate",
-   "year": null,
-   "yearSource": null,
-   "season": null,
-   "track": "engineering",
-   "industry": "tech",
-   "tags": [
-    "hardware"
-   ],
-   "cycle": 2027,
-   "cycleSource": "posting-date",
-   "excerpt": "",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-spacex-8802882002",
-   "company": "SpaceX",
-   "ats": "greenhouse",
-   "title": "New Graduate Engineer, Security Software (Starshield)",
-   "location": "Hawthorne, CA",
-   "regions": [
-    "us"
-   ],
-   "url": "https://boards.greenhouse.io/spacex/jobs/8802882002?gh_jid=8802882002",
-   "postedAt": "2026-12-12T18:48:43-05:00",
-   "department": "",
-   "kind": "graduate",
-   "year": null,
-   "yearSource": null,
-   "season": null,
-   "track": "engineering",
-   "industry": "tech",
-   "tags": [
-    "hardware"
-   ],
-   "cycle": 2027,
-   "cycleSource": "posting-date",
-   "excerpt": "",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-spacex-8802897002",
-   "company": "SpaceX",
-   "ats": "greenhouse",
-   "title": "New Graduate Engineer, Security Software (Starshield)",
-   "location": "Washington, DC",
-   "regions": [
-    "us"
-   ],
-   "url": "https://boards.greenhouse.io/spacex/jobs/8802897002?gh_jid=8802897002",
-   "postedAt": "2026-12-12T18:48:43-05:00",
-   "department": "",
-   "kind": "graduate",
-   "year": null,
-   "yearSource": null,
-   "season": null,
-   "track": "engineering",
-   "industry": "tech",
-   "tags": [
-    "hardware"
-   ],
-   "cycle": 2027,
-   "cycleSource": "posting-date",
-   "excerpt": "",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-spacex-8696097002",
-   "company": "SpaceX",
-   "ats": "greenhouse",
-   "title": "New Graduate Engineer, Software  - '26/'27  (Starlink)",
-   "location": "Bastrop, TX",
-   "regions": [
-    "us"
-   ],
-   "url": "https://boards.greenhouse.io/spacex/jobs/8696097002?gh_jid=8696097002",
-   "postedAt": "2026-12-12T18:48:43-05:00",
-   "department": "",
-   "kind": "graduate",
-   "year": null,
-   "yearSource": null,
-   "season": null,
-   "track": "engineering",
-   "industry": "tech",
-   "tags": [
-    "hardware"
-   ],
-   "cycle": 2027,
-   "cycleSource": "posting-date",
-   "excerpt": "",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-spacex-8696080002",
-   "company": "SpaceX",
-   "ats": "greenhouse",
-   "title": "New Graduate Engineer, Software - '26/'27 (Starlink)",
-   "location": "Palo Alto, CA",
-   "regions": [
-    "us"
-   ],
-   "url": "https://boards.greenhouse.io/spacex/jobs/8696080002?gh_jid=8696080002",
-   "postedAt": "2026-12-12T18:48:43-05:00",
-   "department": "",
-   "kind": "graduate",
-   "year": null,
-   "yearSource": null,
-   "season": null,
-   "track": "engineering",
-   "industry": "tech",
-   "tags": [
-    "hardware"
-   ],
-   "cycle": 2027,
-   "cycleSource": "posting-date",
-   "excerpt": "",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-spacex-8696058002",
-   "company": "SpaceX",
-   "ats": "greenhouse",
-   "title": "New Graduate Engineer, Software - '26/'27 (Starlink)",
-   "location": "Redmond, WA",
-   "regions": [
-    "us"
-   ],
-   "url": "https://boards.greenhouse.io/spacex/jobs/8696058002?gh_jid=8696058002",
-   "postedAt": "2026-12-12T18:48:43-05:00",
-   "department": "",
-   "kind": "graduate",
-   "year": null,
-   "yearSource": null,
-   "season": null,
-   "track": "engineering",
-   "industry": "tech",
-   "tags": [
-    "hardware"
-   ],
-   "cycle": 2027,
-   "cycleSource": "posting-date",
-   "excerpt": "",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-spacex-8730567002",
-   "company": "SpaceX",
-   "ats": "greenhouse",
-   "title": "New Graduate Engineer, Software (Application Software)",
-   "location": "Hawthorne, CA",
-   "regions": [
-    "us"
-   ],
-   "url": "https://boards.greenhouse.io/spacex/jobs/8730567002?gh_jid=8730567002",
-   "postedAt": "2026-12-12T18:48:43-05:00",
-   "department": "",
-   "kind": "graduate",
-   "year": null,
-   "yearSource": null,
-   "season": null,
-   "track": "engineering",
-   "industry": "tech",
-   "tags": [
-    "hardware"
-   ],
-   "cycle": 2027,
-   "cycleSource": "posting-date",
-   "excerpt": "",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-spacex-8724316002",
-   "company": "SpaceX",
-   "ats": "greenhouse",
-   "title": "New Graduate Engineer, Software Security - '26/'27 (Starlink)",
-   "location": "Hawthorne, CA",
-   "regions": [
-    "us"
-   ],
-   "url": "https://boards.greenhouse.io/spacex/jobs/8724316002?gh_jid=8724316002",
-   "postedAt": "2026-12-12T18:48:43-05:00",
-   "department": "",
-   "kind": "graduate",
-   "year": null,
-   "yearSource": null,
-   "season": null,
-   "track": "engineering",
-   "industry": "tech",
-   "tags": [
-    "hardware"
-   ],
-   "cycle": 2027,
-   "cycleSource": "posting-date",
-   "excerpt": "",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-spacex-8696156002",
-   "company": "SpaceX",
-   "ats": "greenhouse",
-   "title": "New Graduate Engineer, Software Security - '26/'27 (Starlink)",
-   "location": "Bastrop, TX",
-   "regions": [
-    "us"
-   ],
-   "url": "https://boards.greenhouse.io/spacex/jobs/8696156002?gh_jid=8696156002",
-   "postedAt": "2026-12-12T18:48:43-05:00",
-   "department": "",
-   "kind": "graduate",
-   "year": null,
-   "yearSource": null,
-   "season": null,
-   "track": "engineering",
-   "industry": "tech",
-   "tags": [
-    "hardware"
-   ],
-   "cycle": 2027,
-   "cycleSource": "posting-date",
-   "excerpt": "",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-spacex-8696158002",
-   "company": "SpaceX",
-   "ats": "greenhouse",
-   "title": "New Graduate Engineer, Software Security - '26/'27 (Starlink)",
-   "location": "Palo Alto, CA",
-   "regions": [
-    "us"
-   ],
-   "url": "https://boards.greenhouse.io/spacex/jobs/8696158002?gh_jid=8696158002",
-   "postedAt": "2026-12-12T18:48:43-05:00",
-   "department": "",
-   "kind": "graduate",
-   "year": null,
-   "yearSource": null,
-   "season": null,
-   "track": "engineering",
-   "industry": "tech",
-   "tags": [
-    "hardware"
-   ],
-   "cycle": 2027,
-   "cycleSource": "posting-date",
-   "excerpt": "",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-spacex-8696143002",
-   "company": "SpaceX",
-   "ats": "greenhouse",
-   "title": "New Graduate Engineer, Software Security - '26/'27 (Starlink)",
-   "location": "Redmond, WA",
-   "regions": [
-    "us"
-   ],
-   "url": "https://boards.greenhouse.io/spacex/jobs/8696143002?gh_jid=8696143002",
-   "postedAt": "2026-12-12T18:48:43-05:00",
-   "department": "",
-   "kind": "graduate",
-   "year": null,
-   "yearSource": null,
-   "season": null,
-   "track": "engineering",
-   "industry": "tech",
-   "tags": [
-    "hardware"
-   ],
-   "cycle": 2027,
-   "cycleSource": "posting-date",
-   "excerpt": "",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-spacex-8743362002",
-   "company": "SpaceX",
-   "ats": "greenhouse",
-   "title": "New Graduate Engineer, Software (Starship)",
-   "location": "Hawthorne, CA",
-   "regions": [
-    "us"
-   ],
-   "url": "https://boards.greenhouse.io/spacex/jobs/8743362002?gh_jid=8743362002",
-   "postedAt": "2026-12-12T18:48:43-05:00",
-   "department": "",
-   "kind": "graduate",
-   "year": null,
-   "yearSource": null,
-   "season": null,
-   "track": "engineering",
-   "industry": "tech",
-   "tags": [
-    "hardware"
-   ],
-   "cycle": 2027,
-   "cycleSource": "posting-date",
-   "excerpt": "",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-spacex-8729121002",
-   "company": "SpaceX",
-   "ats": "greenhouse",
-   "title": "New Graduate Engineer, Software (Starship)",
-   "location": "Starbase, TX",
-   "regions": [
-    "us"
-   ],
-   "url": "https://boards.greenhouse.io/spacex/jobs/8729121002?gh_jid=8729121002",
-   "postedAt": "2026-12-12T18:48:43-05:00",
-   "department": "",
-   "kind": "graduate",
-   "year": null,
-   "yearSource": null,
-   "season": null,
-   "track": "engineering",
-   "industry": "tech",
-   "tags": [
-    "hardware"
-   ],
-   "cycle": 2027,
-   "cycleSource": "posting-date",
-   "excerpt": "",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-spacex-8783046002",
-   "company": "SpaceX",
-   "ats": "greenhouse",
-   "title": "New Graduate Engineer, Starship Components",
-   "location": "Hawthorne, CA",
-   "regions": [
-    "us"
-   ],
-   "url": "https://boards.greenhouse.io/spacex/jobs/8783046002?gh_jid=8783046002",
-   "postedAt": "2026-12-12T18:48:43-05:00",
-   "department": "",
-   "kind": "graduate",
-   "year": null,
-   "yearSource": null,
-   "season": null,
-   "track": "engineering",
-   "industry": "tech",
-   "tags": [
-    "hardware"
-   ],
-   "cycle": 2027,
-   "cycleSource": "posting-date",
-   "excerpt": "",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-spacex-8743440002",
-   "company": "SpaceX",
-   "ats": "greenhouse",
-   "title": "New Graduate Software Engineer (Starshield)",
-   "location": "Hawthorne, CA",
-   "regions": [
-    "us"
-   ],
-   "url": "https://boards.greenhouse.io/spacex/jobs/8743440002?gh_jid=8743440002",
-   "postedAt": "2026-12-12T18:48:43-05:00",
-   "department": "",
-   "kind": "graduate",
-   "year": null,
-   "yearSource": null,
-   "season": null,
-   "track": "engineering",
-   "industry": "tech",
-   "tags": [
-    "hardware"
-   ],
-   "cycle": 2027,
-   "cycleSource": "posting-date",
-   "excerpt": "",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-spacex-8621770002",
-   "company": "SpaceX",
-   "ats": "greenhouse",
-   "title": "Spring 2027 Business Operations Internship/Co-op",
-   "location": "Flexible - Any SpaceX Site",
-   "regions": [
-    "other"
-   ],
-   "url": "https://boards.greenhouse.io/spacex/jobs/8621770002?gh_jid=8621770002",
-   "postedAt": "2026-12-12T18:48:43-05:00",
-   "department": "",
-   "kind": "internship",
-   "year": 2027,
-   "yearSource": "title",
-   "season": "spring",
-   "track": "business",
-   "industry": "tech",
-   "tags": [
-    "hardware"
-   ],
-   "cycle": 2027,
-   "cycleSource": "title",
-   "excerpt": "",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-spacex-8636143002",
-   "company": "SpaceX",
-   "ats": "greenhouse",
-   "title": "Spring 2027 Civil Engineering Internship",
-   "location": "Flexible - Any SpaceX Site",
-   "regions": [
-    "other"
-   ],
-   "url": "https://boards.greenhouse.io/spacex/jobs/8636143002?gh_jid=8636143002",
-   "postedAt": "2026-12-12T18:48:43-05:00",
-   "department": "",
-   "kind": "internship",
-   "year": 2027,
-   "yearSource": "title",
-   "season": "spring",
-   "track": "engineering",
-   "industry": "tech",
-   "tags": [
-    "hardware"
-   ],
-   "cycle": 2027,
-   "cycleSource": "title",
-   "excerpt": "",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-spacex-8616338002",
-   "company": "SpaceX",
-   "ats": "greenhouse",
-   "title": "Spring 2027 Engineering Internship/Co-op",
-   "location": "Flexible - Any SpaceX Site",
-   "regions": [
-    "other"
-   ],
-   "url": "https://boards.greenhouse.io/spacex/jobs/8616338002?gh_jid=8616338002",
-   "postedAt": "2026-12-12T18:48:43-05:00",
-   "department": "",
-   "kind": "internship",
-   "year": 2027,
-   "yearSource": "title",
-   "season": "spring",
-   "track": "engineering",
-   "industry": "tech",
-   "tags": [
-    "hardware"
-   ],
-   "cycle": 2027,
-   "cycleSource": "title",
-   "excerpt": "",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-spacex-8621749002",
-   "company": "SpaceX",
-   "ats": "greenhouse",
-   "title": "Spring 2027 Graduate Engineer Internship/Co-op",
-   "location": "Flexible - Any SpaceX Site",
-   "regions": [
-    "other"
-   ],
-   "url": "https://boards.greenhouse.io/spacex/jobs/8621749002?gh_jid=8621749002",
-   "postedAt": "2026-12-12T18:48:43-05:00",
-   "department": "",
-   "kind": "internship",
-   "year": 2027,
-   "yearSource": "title",
-   "season": "spring",
-   "track": "engineering",
-   "industry": "tech",
-   "tags": [
-    "hardware"
-   ],
-   "cycle": 2027,
-   "cycleSource": "title",
-   "excerpt": "",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-spacex-8636134002",
-   "company": "SpaceX",
-   "ats": "greenhouse",
-   "title": "Spring 2027 Silicon Engineering Internship/Co-op",
-   "location": "Flexible - Any SpaceX Site",
-   "regions": [
-    "other"
-   ],
-   "url": "https://boards.greenhouse.io/spacex/jobs/8636134002?gh_jid=8636134002",
-   "postedAt": "2026-12-12T18:48:43-05:00",
-   "department": "",
-   "kind": "internship",
-   "year": 2027,
-   "yearSource": "title",
-   "season": "spring",
-   "track": "engineering",
-   "industry": "tech",
-   "tags": [
-    "hardware"
-   ],
-   "cycle": 2027,
-   "cycleSource": "title",
-   "excerpt": "",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-spacex-8621756002",
-   "company": "SpaceX",
-   "ats": "greenhouse",
-   "title": "Spring 2027 Software Engineering Internship/Co-op",
-   "location": "Flexible - Any SpaceX Site",
-   "regions": [
-    "other"
-   ],
-   "url": "https://boards.greenhouse.io/spacex/jobs/8621756002?gh_jid=8621756002",
-   "postedAt": "2026-12-12T18:48:43-05:00",
-   "department": "",
-   "kind": "internship",
-   "year": 2027,
-   "yearSource": "title",
-   "season": "spring",
-   "track": "engineering",
-   "industry": "tech",
-   "tags": [
-    "hardware"
-   ],
-   "cycle": 2027,
-   "cycleSource": "title",
-   "excerpt": "",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-spacex-8621771002",
-   "company": "SpaceX",
-   "ats": "greenhouse",
-   "title": "Summer 2027 Business Operations Internship/Co-op",
-   "location": "Flexible - Any SpaceX Site",
-   "regions": [
-    "other"
-   ],
-   "url": "https://boards.greenhouse.io/spacex/jobs/8621771002?gh_jid=8621771002",
-   "postedAt": "2026-12-12T18:48:43-05:00",
-   "department": "",
-   "kind": "internship",
-   "year": 2027,
-   "yearSource": "title",
-   "season": "summer",
-   "track": "business",
-   "industry": "tech",
-   "tags": [
-    "hardware"
-   ],
-   "cycle": 2027,
-   "cycleSource": "title",
-   "excerpt": "",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-spacex-8636144002",
-   "company": "SpaceX",
-   "ats": "greenhouse",
-   "title": "Summer 2027 Civil Engineering Internship",
-   "location": "Flexible - Any SpaceX Site",
-   "regions": [
-    "other"
-   ],
-   "url": "https://boards.greenhouse.io/spacex/jobs/8636144002?gh_jid=8636144002",
-   "postedAt": "2026-12-12T18:48:43-05:00",
-   "department": "",
-   "kind": "internship",
-   "year": 2027,
-   "yearSource": "title",
-   "season": "summer",
-   "track": "engineering",
-   "industry": "tech",
-   "tags": [
-    "hardware"
-   ],
-   "cycle": 2027,
-   "cycleSource": "title",
-   "excerpt": "",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-spacex-8621740002",
-   "company": "SpaceX",
-   "ats": "greenhouse",
-   "title": "Summer 2027 Engineering Internship/Co-op",
-   "location": "Flexible - Any SpaceX Site",
-   "regions": [
-    "other"
-   ],
-   "url": "https://boards.greenhouse.io/spacex/jobs/8621740002?gh_jid=8621740002",
-   "postedAt": "2026-12-12T18:48:43-05:00",
-   "department": "",
-   "kind": "internship",
-   "year": 2027,
-   "yearSource": "title",
-   "season": "summer",
-   "track": "engineering",
-   "industry": "tech",
-   "tags": [
-    "hardware"
-   ],
-   "cycle": 2027,
-   "cycleSource": "title",
-   "excerpt": "",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-spacex-8621753002",
-   "company": "SpaceX",
-   "ats": "greenhouse",
-   "title": "Summer 2027 Graduate Engineer Internship/Co-op",
-   "location": "Flexible - Any SpaceX Site",
-   "regions": [
-    "other"
-   ],
-   "url": "https://boards.greenhouse.io/spacex/jobs/8621753002?gh_jid=8621753002",
-   "postedAt": "2026-12-12T18:48:43-05:00",
-   "department": "",
-   "kind": "internship",
-   "year": 2027,
-   "yearSource": "title",
-   "season": "summer",
-   "track": "engineering",
-   "industry": "tech",
-   "tags": [
-    "hardware"
-   ],
-   "cycle": 2027,
-   "cycleSource": "title",
-   "excerpt": "",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-spacex-8694573002",
-   "company": "SpaceX",
-   "ats": "greenhouse",
-   "title": "Summer 2027 Internship/Co-op",
-   "location": "Flexible - Any SpaceX Site",
-   "regions": [
-    "other"
-   ],
-   "url": "https://boards.greenhouse.io/spacex/jobs/8694573002?gh_jid=8694573002",
-   "postedAt": "2026-12-12T18:48:43-05:00",
-   "department": "",
-   "kind": "internship",
-   "year": 2027,
-   "yearSource": "title",
-   "season": "summer",
-   "track": "other",
-   "industry": "tech",
-   "tags": [
-    "hardware"
-   ],
-   "cycle": 2027,
-   "cycleSource": "title",
-   "excerpt": "",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-spacex-8621763002",
-   "company": "SpaceX",
-   "ats": "greenhouse",
-   "title": "Summer 2027 Silicon Engineering Internship/Co-op",
-   "location": "Flexible - Any SpaceX Site",
-   "regions": [
-    "other"
-   ],
-   "url": "https://boards.greenhouse.io/spacex/jobs/8621763002?gh_jid=8621763002",
-   "postedAt": "2026-12-12T18:48:43-05:00",
-   "department": "",
-   "kind": "internship",
-   "year": 2027,
-   "yearSource": "title",
-   "season": "summer",
-   "track": "engineering",
-   "industry": "tech",
-   "tags": [
-    "hardware"
-   ],
-   "cycle": 2027,
-   "cycleSource": "title",
-   "excerpt": "",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-spacex-8621757002",
-   "company": "SpaceX",
-   "ats": "greenhouse",
-   "title": "Summer 2027 Software Engineering Internship/Co-op",
-   "location": "Flexible - Any SpaceX Site",
-   "regions": [
-    "other"
-   ],
-   "url": "https://boards.greenhouse.io/spacex/jobs/8621757002?gh_jid=8621757002",
-   "postedAt": "2026-12-12T18:48:43-05:00",
-   "department": "",
-   "kind": "internship",
-   "year": 2027,
-   "yearSource": "title",
-   "season": "summer",
-   "track": "engineering",
-   "industry": "tech",
-   "tags": [
-    "hardware"
-   ],
-   "cycle": 2027,
-   "cycleSource": "title",
-   "excerpt": "",
-   "hasDeadlineHint": false
-  },
-  {
    "id": "gh-pinterest-8443069",
    "company": "Pinterest",
    "ats": "greenhouse",
@@ -6225,6 +4317,32 @@
    "cycle": 2027,
    "cycleSource": "title",
    "excerpt": "<div class= content-intro ><h2>Join us in building the future of finance.</h2> <p>Our mission is to democratize finance for all. <a href= https://www.cerulli.com/press-releases/cerulli-anticipates-124-trillion-in-wealth-will-transfer-through-2048 target= _blank >An estimated $124 trillion of assets</a> will be inherite",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-spacex-8743440002",
+   "company": "SpaceX",
+   "ats": "greenhouse",
+   "title": "New Graduate Software Engineer (Starshield)",
+   "location": "Hawthorne, CA",
+   "regions": [
+    "us"
+   ],
+   "url": "https://boards.greenhouse.io/spacex/jobs/8743440002?gh_jid=8743440002",
+   "postedAt": "2026-12-11T18:28:17-05:00",
+   "department": "Starshield Software Engineering",
+   "kind": "graduate",
+   "year": null,
+   "yearSource": null,
+   "season": null,
+   "track": "engineering",
+   "industry": "tech",
+   "tags": [
+    "hardware"
+   ],
+   "cycle": 2027,
+   "cycleSource": "posting-date",
+   "excerpt": "<div class= content-intro ><p>SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.</p></div>",
    "hasDeadlineHint": false
   },
   {
@@ -6456,6 +4574,32 @@
    "hasDeadlineHint": false
   },
   {
+   "id": "gh-spacex-8694573002",
+   "company": "SpaceX",
+   "ats": "greenhouse",
+   "title": "Summer 2027 Internship/Co-op",
+   "location": "Flexible - Any SpaceX Site",
+   "regions": [
+    "other"
+   ],
+   "url": "https://boards.greenhouse.io/spacex/jobs/8694573002?gh_jid=8694573002",
+   "postedAt": "2026-12-10T14:54:09-05:00",
+   "department": "Internships",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "engineering",
+   "industry": "tech",
+   "tags": [
+    "hardware"
+   ],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "<div class= content-intro ><p>SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.</p></div>",
+   "hasDeadlineHint": false
+  },
+  {
    "id": "ab-mollie-222e098a-60a3-4af8-85b7-a992a65212dc",
    "company": "Mollie",
    "ats": "ashby",
@@ -6559,54 +4703,6 @@
    "cycle": 2027,
    "cycleSource": "title",
    "excerpt": "<div class= content-intro ><p>Lincoln International, Inc. (NYSE: LCLN) is a trusted investment banking advisor to business owners and senior executives of leading private equity firms and their portfolio companies and to public and privately held companies. Our services include mergers and acquisitions advisory, privat",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "wd-capitalone-R1006563",
-   "company": "Capital One",
-   "ats": "workday",
-   "title": "Intern, Data Analytics Engineering - Summer 2027",
-   "location": "Toronto, ON",
-   "regions": [
-    "canada"
-   ],
-   "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Data-Analytics-Engineering---Summer-2027_R1006563-1",
-   "postedAt": "2026-12-10",
-   "department": "",
-   "kind": "internship",
-   "year": 2027,
-   "yearSource": "title",
-   "season": "summer",
-   "track": "engineering",
-   "industry": "finance",
-   "tags": [],
-   "cycle": 2027,
-   "cycleSource": "title",
-   "excerpt": "161 Bay Street (93021), Canada, Toronto,Toronto, Ontario, Intern, Data Analytics Engineering - Summer 2027 MUST INCLUDE YOUR RESUME AND UNOFFICIAL TRANSCRIPT IN ONE PDF DOCUMENT IN THE ATTACHMENT SECTION WHEN YOU CREATE YOUR PROFILE TO APPLY. About Capital One Canada For 30 years, we’ve been on a mission to change bank",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "wd-capitalone-R1002165",
-   "company": "Capital One",
-   "ats": "workday",
-   "title": "Intern, Data Scientist - Summer 2027",
-   "location": "Toronto, ON",
-   "regions": [
-    "canada"
-   ],
-   "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Data-Scientist---Summer-2027_R1002165-1",
-   "postedAt": "2026-12-10",
-   "department": "",
-   "kind": "internship",
-   "year": 2027,
-   "yearSource": "title",
-   "season": "summer",
-   "track": "other",
-   "industry": "finance",
-   "tags": [],
-   "cycle": 2027,
-   "cycleSource": "title",
-   "excerpt": "161 Bay Street (93021), Canada, Toronto,Toronto, Ontario, Intern, Data Scientist - Summer 2027 MUST INCLUDE YOUR RESUME AND UNOFFICIAL TRANSCRIPT IN ONE PDF DOCUMENT IN THE ATTACHMENT SECTION WHEN YOU CREATE YOUR PROFILE TO APPLY. About Capital One Canada For 30 years, we’ve been on a mission to change banking for good",
    "hasDeadlineHint": false
   },
   {
@@ -7128,30 +5224,6 @@
    "hasDeadlineHint": false
   },
   {
-   "id": "wd-capitalone-R1006509",
-   "company": "Capital One",
-   "ats": "workday",
-   "title": "Intern, Financial Analyst - Summer 2027 (4 Month)",
-   "location": "Toronto, ON",
-   "regions": [
-    "canada"
-   ],
-   "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Financial-Analyst---Summer-2027--4-Month-_R1006509",
-   "postedAt": "2026-12-03",
-   "department": "",
-   "kind": "internship",
-   "year": 2027,
-   "yearSource": "title",
-   "season": "summer",
-   "track": "other",
-   "industry": "finance",
-   "tags": [],
-   "cycle": 2027,
-   "cycleSource": "title",
-   "excerpt": "161 Bay Street (93021), Canada, Toronto,Toronto, Ontario, Intern, Financial Analyst - Summer 2027 (4 Month) MUST INCLUDE YOUR RESUME AND UNOFFICIAL TRANSCRIPT IN ONE PDF DOCUMENT IN THE ATTACHMENT SECTION WHEN YOU CREATE YOUR PROFILE TO APPLY. About Capital One Canada. For 30 years, we’ve been on a mission to change ba",
-   "hasDeadlineHint": false
-  },
-  {
    "id": "gh-stepstone-8438276",
    "company": "StepStone Group",
    "ats": "greenhouse",
@@ -7250,30 +5322,6 @@
    "cycle": 2027,
    "cycleSource": "title",
    "excerpt": "Texas Capital is the premier full-service financial services firm founded and headquartered in Texas, delivering customized solutions to institutions, businesses, entrepreneurs and individual customers across the United States. Founded in 1998, Texas Capital is headquartered in Dallas with offices in Austin, Fort Worth",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "wd-raymondjames-PA - Pittsburgh - 301 Grant St Fl 27",
-   "company": "Raymond James",
-   "ats": "workday",
-   "title": "2027 TriState Capital – Legal Summer Associate – Pittsburgh, PA",
-   "location": "Non précisé",
-   "regions": [
-    "us"
-   ],
-   "url": "https://raymondjames.wd1.myworkdayjobs.com/RaymondJamesEarlyCareers/job/PA---Pittsburgh---301-Grant-St-Fl-27/XMLNAME-2027-TriState-Capital---Legal-Summer-Associate---Pittsburgh--PA_R-0014000",
-   "postedAt": "2026-12-02",
-   "department": "",
-   "kind": "internship",
-   "year": 2027,
-   "yearSource": "title",
-   "season": "summer",
-   "track": "business",
-   "industry": "finance",
-   "tags": [],
-   "cycle": 2027,
-   "cycleSource": "title",
-   "excerpt": "Job Description Summary Follow established procedures to perform tasks and receive general guidance and direction to perform other work with substantial variety and varied complexity. Some judgment is required to adapt procedures, processes, and techniques to apply to more complex assignments. Job Description TriState ",
    "hasDeadlineHint": false
   },
   {
@@ -8080,54 +6128,6 @@
    "hasDeadlineHint": false
   },
   {
-   "id": "wd-capitalone-R244287",
-   "company": "Capital One",
-   "ats": "workday",
-   "title": "Current PhD - Data Science Internship - Summer 2027",
-   "location": "8 Locations",
-   "regions": [
-    "other"
-   ],
-   "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Current-PhD---Data-Science-Internship---Summer-2027_R244287-1",
-   "postedAt": "2026-11-30",
-   "department": "",
-   "kind": "internship",
-   "year": 2027,
-   "yearSource": "title",
-   "season": "summer",
-   "track": "other",
-   "industry": "finance",
-   "tags": [],
-   "cycle": 2027,
-   "cycleSource": "title",
-   "excerpt": "Current PhD - Data Science Internship - Summer 2027 Key Role Details This is a full-time paid internship program spanning ten weeks from June through August 2027. Participation in the internship requires that you are located in the continental United States with in-person attendance at your assigned location, in accord",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "wd-capitalone-R244285",
-   "company": "Capital One",
-   "ats": "workday",
-   "title": "Current Master's - Data Science Internship - Summer 2027",
-   "location": "8 Locations",
-   "regions": [
-    "other"
-   ],
-   "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Current-Master-s---Data-Science-Internship---Summer-2027_R244285-1",
-   "postedAt": "2026-11-30",
-   "department": "",
-   "kind": "internship",
-   "year": 2027,
-   "yearSource": "title",
-   "season": "summer",
-   "track": "other",
-   "industry": "finance",
-   "tags": [],
-   "cycle": 2027,
-   "cycleSource": "title",
-   "excerpt": "Current Master's - Data Science Internship - Summer 2027 Key Role Details This is a full-time paid internship program spanning ten weeks from June through August 2027. Participation in the internship requires that you are located in the continental United States with in-person attendance at your assigned location, in a",
-   "hasDeadlineHint": false
-  },
-  {
    "id": "lv-veepee-05fec099-decc-41b7-a24a-2b6f6b1138ca",
    "company": "Veepee",
    "ats": "lever",
@@ -8561,6 +6561,32 @@
    "cycle": 2027,
    "cycleSource": "title",
    "excerpt": "About Our Internship Program Zoox’s internship program offers hands-on experience with cutting-edge technology, mentorship from some of the industry’s brightest minds, and the opportunity to make meaningful contributions to real projects. We seek interns who demonstrate strong academic performance, engagement beyond th",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-spacex-8957363002",
+   "company": "SpaceX",
+   "ats": "greenhouse",
+   "title": "New Graduate Engineer, Propulsion (Raptor)",
+   "location": "Hawthorne, CA",
+   "regions": [
+    "us"
+   ],
+   "url": "https://boards.greenhouse.io/spacex/jobs/8957363002?gh_jid=8957363002",
+   "postedAt": "2026-11-20T20:06:04-05:00",
+   "department": "Raptor Combustion Devices - Engineering",
+   "kind": "graduate",
+   "year": null,
+   "yearSource": null,
+   "season": null,
+   "track": "engineering",
+   "industry": "tech",
+   "tags": [
+    "hardware"
+   ],
+   "cycle": 2027,
+   "cycleSource": "posting-date",
+   "excerpt": "<div class= content-intro ><p>SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.</p></div>",
    "hasDeadlineHint": false
   },
   {
@@ -10170,6 +8196,32 @@
    "hasDeadlineHint": false
   },
   {
+   "id": "gh-spacex-8933711002",
+   "company": "SpaceX",
+   "ats": "greenhouse",
+   "title": "New Graduate Engineer, Mechanical",
+   "location": "McGregor, TX",
+   "regions": [
+    "us"
+   ],
+   "url": "https://boards.greenhouse.io/spacex/jobs/8933711002?gh_jid=8933711002",
+   "postedAt": "2026-11-06T18:44:16-05:00",
+   "department": "Texas - Test Hardware Engineering",
+   "kind": "graduate",
+   "year": null,
+   "yearSource": null,
+   "season": null,
+   "track": "engineering",
+   "industry": "tech",
+   "tags": [
+    "hardware"
+   ],
+   "cycle": 2027,
+   "cycleSource": "posting-date",
+   "excerpt": "<div class= content-intro ><p>SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.</p></div>",
+   "hasDeadlineHint": false
+  },
+  {
    "id": "ab-notion-43ffba97-b64a-4c6a-ac13-c803253c9413",
    "company": "Notion",
    "ats": "ashby",
@@ -10719,6 +8771,58 @@
    "hasDeadlineHint": false
   },
   {
+   "id": "gh-stripe-8332683",
+   "company": "Stripe",
+   "ats": "greenhouse",
+   "title": "Product Design Intern",
+   "location": "Toronto",
+   "regions": [
+    "canada"
+   ],
+   "url": "https://stripe.com/jobs/search?gh_jid=8332683",
+   "postedAt": "2026-11-05T18:57:43-05:00",
+   "department": "8811 Product Design",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "description",
+   "season": "summer",
+   "track": "design",
+   "industry": "tech",
+   "tags": [
+    "fintech"
+   ],
+   "cycle": 2027,
+   "cycleSource": "description",
+   "excerpt": "<h3 style= line-height: 1.4; ><strong>About Stripe</strong></h3> <p style= line-height: 1.4; >Stripe is a technology company focused on improving the conditions for economic growth and prosperity. We build programmable financial infrastructure, rethinking from first principles how financial services should work, to mak",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-stripe-8332681",
+   "company": "Stripe",
+   "ats": "greenhouse",
+   "title": "Product Design Intern",
+   "location": "San Francisco, Seattle, New York City",
+   "regions": [
+    "us"
+   ],
+   "url": "https://stripe.com/jobs/search?gh_jid=8332681",
+   "postedAt": "2026-11-05T18:57:20-05:00",
+   "department": "8811 Product Design",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "description",
+   "season": "summer",
+   "track": "design",
+   "industry": "tech",
+   "tags": [
+    "fintech"
+   ],
+   "cycle": 2027,
+   "cycleSource": "description",
+   "excerpt": "<h3 style= line-height: 1.4; ><strong>About Stripe</strong></h3> <p style= line-height: 1.4; >Stripe is a technology company focused on improving the conditions for economic growth and prosperity. We build programmable financial infrastructure, rethinking from first principles how financial services should work, to mak",
+   "hasDeadlineHint": false
+  },
+  {
    "id": "lv-palantir-40840cef-bbd7-4557-bb21-cbdcf4be616e",
    "company": "Palantir",
    "ats": "lever",
@@ -10768,6 +8872,32 @@
    "cycle": 2027,
    "cycleSource": "posting-date",
    "excerpt": "A World-Changing Company Palantir builds the world’s leading software for data-driven decisions and operations. By bringing the right data to the people who need it, our platforms empower our partners to develop lifesaving drugs, forecast supply chain disruptions, locate missing children, and more. The Role As a Softwa",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-spacex-8931509002",
+   "company": "SpaceX",
+   "ats": "greenhouse",
+   "title": "New Graduate Engineer, Mechanical - Satellites (Starlink)",
+   "location": "Redmond, WA",
+   "regions": [
+    "us"
+   ],
+   "url": "https://boards.greenhouse.io/spacex/jobs/8931509002?gh_jid=8931509002",
+   "postedAt": "2026-11-05T14:10:39-05:00",
+   "department": "Satellite Bus Engineering",
+   "kind": "graduate",
+   "year": null,
+   "yearSource": null,
+   "season": null,
+   "track": "engineering",
+   "industry": "tech",
+   "tags": [
+    "hardware"
+   ],
+   "cycle": 2027,
+   "cycleSource": "posting-date",
+   "excerpt": "<div class= content-intro ><p>SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.</p></div>",
    "hasDeadlineHint": false
   },
   {
@@ -10848,6 +8978,32 @@
    "cycle": 2027,
    "cycleSource": "posting-date",
    "excerpt": "<div class= content-intro ><p><strong>About Man Group</strong></p> <p>Man Group is a global alternative investment management firm focused on pursuing outperformance for sophisticated clients via our Systematic, Discretionary and Solutions offerings. Powered by talent and advanced technology, our single and multi-manag",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-spacex-8930094002",
+   "company": "SpaceX",
+   "ats": "greenhouse",
+   "title": "New Graduate Engineer, Mechanical - '26/'27 (Starlink/Starmind)",
+   "location": "Bastrop, TX",
+   "regions": [
+    "us"
+   ],
+   "url": "https://boards.greenhouse.io/spacex/jobs/8930094002?gh_jid=8930094002",
+   "postedAt": "2026-11-04T20:42:30-05:00",
+   "department": "Starlink Product Engineering",
+   "kind": "graduate",
+   "year": null,
+   "yearSource": null,
+   "season": null,
+   "track": "engineering",
+   "industry": "tech",
+   "tags": [
+    "hardware"
+   ],
+   "cycle": 2027,
+   "cycleSource": "posting-date",
+   "excerpt": "<div class= content-intro ><p>SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.</p></div>",
    "hasDeadlineHint": false
   },
   {
@@ -11235,30 +9391,6 @@
    "hasDeadlineHint": false
   },
   {
-   "id": "wd-capitalone-R1004783",
-   "company": "Capital One",
-   "ats": "workday",
-   "title": "Technology Internship Program - Mexico - 2027",
-   "location": "Mexico City, Mexico",
-   "regions": [
-    "latam"
-   ],
-   "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Mexico-City-Mexico/Technology-Internship-Program---Mexico---2027_R1004783",
-   "postedAt": "2026-11-02",
-   "department": "",
-   "kind": "internship",
-   "year": 2027,
-   "yearSource": "title",
-   "season": "summer",
-   "track": "other",
-   "industry": "finance",
-   "tags": [],
-   "cycle": 2027,
-   "cycleSource": "title",
-   "excerpt": "Recruiting: Mexico City, Mex, Mexico, Ciudad de Mexico, Ciudad de Mexico Technology Internship Program - Mexico - 2027 Key Role Details This is a part-time paid Academic Year internship program spanning eight months from August 2027 through March 2028. Participation in the internship requires that you are located in Me",
-   "hasDeadlineHint": false
-  },
-  {
    "id": "ab-sierra-ef896ee9-e903-4a1f-84c2-537373cb9081",
    "company": "Sierra",
    "ats": "ashby",
@@ -11414,6 +9546,110 @@
    "cycle": 2027,
    "cycleSource": "title",
    "excerpt": "<p><span style= font-family: verdana, geneva, sans-serif; ><span style= font-size: 13.3333px; ><strong>O Programa:</strong></span></span></p> <div>O <strong>BTG Summer Undergrad</strong> é voltado para estudantes universitários que cursam graduação fora do Brasil e têm interesse em realizar um estágio no BTG Pactual en",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-stripe-8328662",
+   "company": "Stripe",
+   "ats": "greenhouse",
+   "title": "PhD Machine Learning Engineer, Intern",
+   "location": "San Francisco, New York City, Seattle",
+   "regions": [
+    "us"
+   ],
+   "url": "https://stripe.com/jobs/search?gh_jid=8328662",
+   "postedAt": "2026-10-30T12:19:28-04:00",
+   "department": "5112 General University",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "description",
+   "season": "summer",
+   "track": "ai-ml",
+   "industry": "tech",
+   "tags": [
+    "fintech"
+   ],
+   "cycle": 2027,
+   "cycleSource": "description",
+   "excerpt": "<h2><strong>Who we are</strong></h2> <h3><strong>About Stripe</strong></h3> <p>Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunit",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-stripe-8333074",
+   "company": "Stripe",
+   "ats": "greenhouse",
+   "title": "Master's Machine Learning Engineer, Intern",
+   "location": "San Francisco, New York City, Seattle",
+   "regions": [
+    "us"
+   ],
+   "url": "https://stripe.com/jobs/search?gh_jid=8333074",
+   "postedAt": "2026-10-30T12:19:26-04:00",
+   "department": "5112 General University",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "description",
+   "season": "summer",
+   "track": "ai-ml",
+   "industry": "tech",
+   "tags": [
+    "fintech"
+   ],
+   "cycle": 2027,
+   "cycleSource": "description",
+   "excerpt": "<h2><strong>Who we are</strong></h2> <h3><strong>About Stripe</strong></h3> <p>Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunit",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-stripe-8328664",
+   "company": "Stripe",
+   "ats": "greenhouse",
+   "title": "PhD Machine Learning Engineer, Intern",
+   "location": "Toronto",
+   "regions": [
+    "canada"
+   ],
+   "url": "https://stripe.com/jobs/search?gh_jid=8328664",
+   "postedAt": "2026-10-30T12:19:24-04:00",
+   "department": "5112 General University",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "description",
+   "season": "summer",
+   "track": "ai-ml",
+   "industry": "tech",
+   "tags": [
+    "fintech"
+   ],
+   "cycle": 2027,
+   "cycleSource": "description",
+   "excerpt": "<h2><strong>Who we are</strong></h2> <h3><strong>About Stripe</strong></h3> <p>Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunit",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-stripe-8333122",
+   "company": "Stripe",
+   "ats": "greenhouse",
+   "title": "Master's Machine Learning Engineer, Intern",
+   "location": "Toronto",
+   "regions": [
+    "canada"
+   ],
+   "url": "https://stripe.com/jobs/search?gh_jid=8333122",
+   "postedAt": "2026-10-30T12:19:21-04:00",
+   "department": "5112 General University",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "description",
+   "season": "summer",
+   "track": "ai-ml",
+   "industry": "tech",
+   "tags": [
+    "fintech"
+   ],
+   "cycle": 2027,
+   "cycleSource": "description",
+   "excerpt": "<h2><strong>Who we are</strong></h2> <h3><strong>About Stripe</strong></h3> <p>Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunit",
    "hasDeadlineHint": false
   },
   {
@@ -11857,6 +10093,32 @@
    "hasDeadlineHint": false
   },
   {
+   "id": "gh-stripe-8202299",
+   "company": "Stripe",
+   "ats": "greenhouse",
+   "title": "Software Engineer, New Grad",
+   "location": "Taiwan",
+   "regions": [
+    "other"
+   ],
+   "url": "https://stripe.com/jobs/search?gh_jid=8202299",
+   "postedAt": "2026-10-22T23:22:57-04:00",
+   "department": "5112 General University",
+   "kind": "graduate",
+   "year": null,
+   "yearSource": null,
+   "season": null,
+   "track": "engineering",
+   "industry": "tech",
+   "tags": [
+    "fintech"
+   ],
+   "cycle": 2027,
+   "cycleSource": "posting-date",
+   "excerpt": "<h2><strong>Who we are</strong></h2> <h3><strong>About Stripe</strong></h3> <p>Stripe is a technology company focused on improving the conditions for economic growth and prosperity. We build programmable financial infrastructure, rethinking from first principles how financial services should work, to make it easier and",
+   "hasDeadlineHint": false
+  },
+  {
    "id": "lv-palantir-b3d81928-6c26-432f-8a0a-36602c2eefcb",
    "company": "Palantir",
    "ats": "lever",
@@ -12246,6 +10508,32 @@
    "cycle": 2027,
    "cycleSource": "posting-date",
    "excerpt": "<p>Tower Research Capital is a leading quantitative trading firm founded in 1998. Tower has built its business on a high-performance platform and independent trading teams. We have a 25+ year track record of innovation and a reputation for discovering unique market opportunities.</p> <p>Tower is home to some of the wor",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-spacex-8893406002",
+   "company": "SpaceX",
+   "ats": "greenhouse",
+   "title": "New Graduate Engineer, Infrastructure",
+   "location": "Starbase, TX",
+   "regions": [
+    "us"
+   ],
+   "url": "https://boards.greenhouse.io/spacex/jobs/8893406002?gh_jid=8893406002",
+   "postedAt": "2026-10-15T21:17:49-04:00",
+   "department": "Launch Infrastructure - Starbase",
+   "kind": "graduate",
+   "year": null,
+   "yearSource": null,
+   "season": null,
+   "track": "engineering",
+   "industry": "tech",
+   "tags": [
+    "hardware"
+   ],
+   "cycle": 2027,
+   "cycleSource": "posting-date",
+   "excerpt": "<div class= content-intro ><p>SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.</p></div>",
    "hasDeadlineHint": false
   },
   {
@@ -12929,6 +11217,32 @@
    "cycle": 2027,
    "cycleSource": "title",
    "excerpt": "<p><strong><span data-contrast= auto >Eligibility: </span></strong><span data-contrast= auto >Current </span><span data-contrast= auto >PhD</span><span data-contrast= auto > or Postdoc in</span><strong> </strong><span data-contrast= auto >Math, Science, Engineering and other relevant disciplines</span><span data-contra",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-stripe-8257892",
+   "company": "Stripe",
+   "ats": "greenhouse",
+   "title": "Security Engineer, New Grad",
+   "location": "Dublin",
+   "regions": [
+    "europe"
+   ],
+   "url": "https://stripe.com/jobs/search?gh_jid=8257892",
+   "postedAt": "2026-10-07T04:45:47-04:00",
+   "department": "5112 General University",
+   "kind": "graduate",
+   "year": null,
+   "yearSource": null,
+   "season": null,
+   "track": "engineering",
+   "industry": "tech",
+   "tags": [
+    "fintech"
+   ],
+   "cycle": 2027,
+   "cycleSource": "posting-date",
+   "excerpt": "<div>Who we are:<br><br>About Stripe<br>Stripe is a financial infrastructure platform for businesses. Millions of companies - from the world’s largest enterprises to the most ambitious startups - use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the",
    "hasDeadlineHint": false
   },
   {
@@ -13639,6 +11953,32 @@
    "hasDeadlineHint": false
   },
   {
+   "id": "gh-stripe-8241260",
+   "company": "Stripe",
+   "ats": "greenhouse",
+   "title": "High School Internship, Software Engineering (Summer 2027)",
+   "location": "Seattle, San Francisco",
+   "regions": [
+    "us"
+   ],
+   "url": "https://stripe.com/jobs/search?gh_jid=8241260",
+   "postedAt": "2026-09-30T11:38:09-04:00",
+   "department": "5112 General University",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "engineering",
+   "industry": "tech",
+   "tags": [
+    "fintech"
+   ],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "<h2><strong>This role is intended for current high school students graduating in 2027 or later.</strong></h2> <h2> </h2> <h2><strong>Who we are </strong></h2> <h3><strong>About Stripe</strong></h3> <p>Stripe is a technology company focused on improving the conditions for economic growth and prosperity. We build program",
+   "hasDeadlineHint": false
+  },
+  {
    "id": "gh-schonfeld-8238451",
    "company": "Schonfeld",
    "ats": "greenhouse",
@@ -13800,6 +12140,32 @@
    "hasDeadlineHint": false
   },
   {
+   "id": "gh-spacex-8854394002",
+   "company": "SpaceX",
+   "ats": "greenhouse",
+   "title": "New Graduate Engineer, Software (Starfall)",
+   "location": "Hawthorne, CA",
+   "regions": [
+    "us"
+   ],
+   "url": "https://boards.greenhouse.io/spacex/jobs/8854394002?gh_jid=8854394002",
+   "postedAt": "2026-09-28T21:09:01-04:00",
+   "department": "Falcon and Dragon Avionics & Software Engineering",
+   "kind": "graduate",
+   "year": null,
+   "yearSource": null,
+   "season": null,
+   "track": "engineering",
+   "industry": "tech",
+   "tags": [
+    "hardware"
+   ],
+   "cycle": 2027,
+   "cycleSource": "posting-date",
+   "excerpt": "<div class= content-intro ><p>SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.</p></div>",
+   "hasDeadlineHint": false
+  },
+  {
    "id": "gh-moloco-8007407003",
    "company": "Moloco",
    "ats": "greenhouse",
@@ -13954,6 +12320,32 @@
    "cycle": 2027,
    "cycleSource": "posting-date",
    "excerpt": "<div class= content-intro ><h3>About Winton</h3> <p>Winton is a research-based investment management company with a specialist focus on statistical and mathematical inference in financial markets. The firm researches and trades quantitative investment strategies, which are implemented systematically via thousands of se",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-stripe-8186442",
+   "company": "Stripe",
+   "ats": "greenhouse",
+   "title": "Financial Data Analyst Intern, Technical Operations",
+   "location": "Singapore",
+   "regions": [
+    "apac"
+   ],
+   "url": "https://stripe.com/jobs/search?gh_jid=8186442",
+   "postedAt": "2026-09-24T17:24:36-04:00",
+   "department": "8548 Payins - Eng",
+   "kind": "internship",
+   "year": null,
+   "yearSource": null,
+   "season": "summer",
+   "track": "business",
+   "industry": "tech",
+   "tags": [
+    "fintech"
+   ],
+   "cycle": 2027,
+   "cycleSource": "posting-date",
+   "excerpt": "<h2><strong>Who we are</strong></h2> <h3><strong>About Stripe</strong></h3> <p>Stripe is a technology company focused on improving the conditions for economic growth and prosperity. We build programmable financial infrastructure, rethinking from first principles how financial services should work, to make it easier and",
    "hasDeadlineHint": false
   },
   {
@@ -14510,6 +12902,32 @@
    "cycle": 2027,
    "cycleSource": "posting-date",
    "excerpt": "<p>Flow Traders is looking for a PhD Graduate Quantitative Researcher to join the quantitative trading team at our Hong Kong office. This is a unique opportunity to join a leading proprietary trading firm, working alongside some of the brightest minds in the industry. As a firm, we are committed to leveraging advances ",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-stripe-8212517",
+   "company": "Stripe",
+   "ats": "greenhouse",
+   "title": "Software Engineer, Early Career — Immediate Start",
+   "location": "Toronto",
+   "regions": [
+    "canada"
+   ],
+   "url": "https://stripe.com/jobs/search?gh_jid=8212517",
+   "postedAt": "2026-09-17T19:35:28-04:00",
+   "department": "5112 General University",
+   "kind": "early-career",
+   "year": null,
+   "yearSource": null,
+   "season": null,
+   "track": "engineering",
+   "industry": "tech",
+   "tags": [
+    "fintech"
+   ],
+   "cycle": 2027,
+   "cycleSource": "posting-date",
+   "excerpt": "<h2><strong>This role is for applicants actively looking to start before December 1, 2026.</strong></h2> <h2><strong>Who we are</strong></h2> <h3><strong>About Stripe</strong></h3> <p>Stripe is a technology company focused on improving the conditions for economic growth and prosperity. We build programmable financial i",
    "hasDeadlineHint": false
   },
   {
@@ -15093,6 +13511,84 @@
    "hasDeadlineHint": false
   },
   {
+   "id": "gh-spacex-8802897002",
+   "company": "SpaceX",
+   "ats": "greenhouse",
+   "title": "New Graduate Engineer, Security Software (Starshield)",
+   "location": "Washington, DC",
+   "regions": [
+    "us"
+   ],
+   "url": "https://boards.greenhouse.io/spacex/jobs/8802897002?gh_jid=8802897002",
+   "postedAt": "2026-09-11T19:36:47-04:00",
+   "department": "Starshield Software Engineering",
+   "kind": "graduate",
+   "year": null,
+   "yearSource": null,
+   "season": null,
+   "track": "engineering",
+   "industry": "tech",
+   "tags": [
+    "hardware"
+   ],
+   "cycle": 2027,
+   "cycleSource": "posting-date",
+   "excerpt": "<div class= content-intro ><p>SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.</p></div>",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-spacex-8802882002",
+   "company": "SpaceX",
+   "ats": "greenhouse",
+   "title": "New Graduate Engineer, Security Software (Starshield)",
+   "location": "Hawthorne, CA",
+   "regions": [
+    "us"
+   ],
+   "url": "https://boards.greenhouse.io/spacex/jobs/8802882002?gh_jid=8802882002",
+   "postedAt": "2026-09-11T19:36:45-04:00",
+   "department": "Starshield Software Engineering",
+   "kind": "graduate",
+   "year": null,
+   "yearSource": null,
+   "season": null,
+   "track": "engineering",
+   "industry": "tech",
+   "tags": [
+    "hardware"
+   ],
+   "cycle": 2027,
+   "cycleSource": "posting-date",
+   "excerpt": "<div class= content-intro ><p>SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.</p></div>",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-spacex-8803009002",
+   "company": "SpaceX",
+   "ats": "greenhouse",
+   "title": "New Graduate Engineer, Power Generation (Starship)",
+   "location": "Starbase, TX",
+   "regions": [
+    "us"
+   ],
+   "url": "https://boards.greenhouse.io/spacex/jobs/8803009002?gh_jid=8803009002",
+   "postedAt": "2026-09-11T18:30:05-04:00",
+   "department": "Starship Avionics Engineering",
+   "kind": "graduate",
+   "year": null,
+   "yearSource": null,
+   "season": null,
+   "track": "engineering",
+   "industry": "tech",
+   "tags": [
+    "hardware"
+   ],
+   "cycle": 2027,
+   "cycleSource": "posting-date",
+   "excerpt": "<div class= content-intro ><p>SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.</p></div>",
+   "hasDeadlineHint": false
+  },
+  {
    "id": "gh-lyft-8802332002",
    "company": "Lyft",
    "ats": "greenhouse",
@@ -15488,6 +13984,32 @@
    "hasDeadlineHint": false
   },
   {
+   "id": "gh-spacex-8766964002",
+   "company": "SpaceX",
+   "ats": "greenhouse",
+   "title": "New Graduate Engineer, Mechanical Design (Starshield)",
+   "location": "Hawthorne, CA",
+   "regions": [
+    "us"
+   ],
+   "url": "https://boards.greenhouse.io/spacex/jobs/8766964002?gh_jid=8766964002",
+   "postedAt": "2026-09-10T12:05:51-04:00",
+   "department": "Starshield Hardware Engineering",
+   "kind": "graduate",
+   "year": null,
+   "yearSource": null,
+   "season": null,
+   "track": "engineering",
+   "industry": "tech",
+   "tags": [
+    "hardware"
+   ],
+   "cycle": 2027,
+   "cycleSource": "posting-date",
+   "excerpt": "<div class= content-intro ><p>SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.</p></div>",
+   "hasDeadlineHint": false
+  },
+  {
    "id": "gh-dvtrading-4732700005",
    "company": "DV Trading",
    "ats": "greenhouse",
@@ -15731,6 +14253,32 @@
    "hasDeadlineHint": false
   },
   {
+   "id": "gh-spacex-8743362002",
+   "company": "SpaceX",
+   "ats": "greenhouse",
+   "title": "New Graduate Engineer, Software (Starship)",
+   "location": "Hawthorne, CA",
+   "regions": [
+    "us"
+   ],
+   "url": "https://boards.greenhouse.io/spacex/jobs/8743362002?gh_jid=8743362002",
+   "postedAt": "2026-09-08T17:27:54-04:00",
+   "department": "Starship Software Engineering",
+   "kind": "graduate",
+   "year": null,
+   "yearSource": null,
+   "season": null,
+   "track": "engineering",
+   "industry": "tech",
+   "tags": [
+    "hardware"
+   ],
+   "cycle": 2027,
+   "cycleSource": "posting-date",
+   "excerpt": "<div class= content-intro ><p>SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.</p></div>",
+   "hasDeadlineHint": false
+  },
+  {
    "id": "gh-thirdbridge-4971073101",
    "company": "Third Bridge",
    "ats": "greenhouse",
@@ -15914,30 +14462,6 @@
    "hasDeadlineHint": false
   },
   {
-   "id": "wd-capitalone-R244323",
-   "company": "Capital One",
-   "ats": "workday",
-   "title": "Current PhD, Applied Research Internship Program - Summer 2027",
-   "location": "3 Locations",
-   "regions": [
-    "other"
-   ],
-   "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/New-York-NY/Current-PhD--Applied-Research-Internship-Program---Summer-2027_R244323-1",
-   "postedAt": "2026-09-08",
-   "department": "",
-   "kind": "internship",
-   "year": 2027,
-   "yearSource": "title",
-   "season": "summer",
-   "track": "ai-ml",
-   "industry": "finance",
-   "tags": [],
-   "cycle": 2027,
-   "cycleSource": "title",
-   "excerpt": "Current PhD, Applied Research Internship Program - Summer 2027 At Capital One, we are creating trustworthy and reliable AI systems, changing banking for good. For years, Capital One has been leading the industry in using machine learning to create real-time, intelligent, automated customer experiences. From informing c",
-   "hasDeadlineHint": false
-  },
-  {
    "id": "ab-backmarket-2551ba06-5d98-4441-8919-e20e844cc15a",
    "company": "Back Market",
    "ats": "ashby",
@@ -16040,6 +14564,32 @@
    "cycle": 2027,
    "cycleSource": "title",
    "excerpt": "About us Sierra is the leading platform for customer-facing AI agents, working with many of the world's biggest brands — including The GAP, Rocket Mortgage, SoFi, Sutter Health, and SoftBank — to transform how they serve customers and grow their businesses. We are primarily an in-person company based in San Francisco, ",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-stripe-8130883",
+   "company": "Stripe",
+   "ats": "greenhouse",
+   "title": "Software Engineer, Intern",
+   "location": "Singapore",
+   "regions": [
+    "apac"
+   ],
+   "url": "https://stripe.com/jobs/search?gh_jid=8130883",
+   "postedAt": "2026-09-07T01:44:20-04:00",
+   "department": "5112 General University",
+   "kind": "internship",
+   "year": null,
+   "yearSource": null,
+   "season": "summer",
+   "track": "engineering",
+   "industry": "tech",
+   "tags": [
+    "fintech"
+   ],
+   "cycle": 2027,
+   "cycleSource": "posting-date",
+   "excerpt": "<h2><strong>Who we are</strong></h2> <h3><strong>About Stripe</strong></h3> <p>Stripe is a technology company focused on improving the conditions for economic growth and prosperity. We build programmable financial infrastructure, rethinking from first principles how financial services should work, to make it easier and",
    "hasDeadlineHint": false
   },
   {
@@ -16195,6 +14745,32 @@
    "cycle": 2027,
    "cycleSource": "posting-date",
    "excerpt": "At Snowflake, we are powering the era of the agentic enterprise. To usher in this new era, we seek AI-native thinkers across every function who are energized by the opportunity to reinvent how they work. You don’t just use tools; you possess an innate curiosity, treating AI as a high-trust collaborator that is core to ",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-spacex-8783046002",
+   "company": "SpaceX",
+   "ats": "greenhouse",
+   "title": "New Graduate Engineer, Starship Components",
+   "location": "Hawthorne, CA",
+   "regions": [
+    "us"
+   ],
+   "url": "https://boards.greenhouse.io/spacex/jobs/8783046002?gh_jid=8783046002",
+   "postedAt": "2026-09-03T18:50:09-04:00",
+   "department": "Starship Components Design",
+   "kind": "graduate",
+   "year": null,
+   "yearSource": null,
+   "season": null,
+   "track": "engineering",
+   "industry": "tech",
+   "tags": [
+    "hardware"
+   ],
+   "cycle": 2027,
+   "cycleSource": "posting-date",
+   "excerpt": "<div class= content-intro ><p>SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.</p></div>",
    "hasDeadlineHint": false
   },
   {
@@ -16410,6 +14986,240 @@
    "hasDeadlineHint": false
   },
   {
+   "id": "gh-stripe-8130805",
+   "company": "Stripe",
+   "ats": "greenhouse",
+   "title": "Software Engineer, Intern (Summer)",
+   "location": "Toronto",
+   "regions": [
+    "canada"
+   ],
+   "url": "https://stripe.com/jobs/search?gh_jid=8130805",
+   "postedAt": "2026-08-31T19:21:48-04:00",
+   "department": "5112 General University",
+   "kind": "internship",
+   "year": null,
+   "yearSource": null,
+   "season": "summer",
+   "track": "engineering",
+   "industry": "tech",
+   "tags": [
+    "fintech"
+   ],
+   "cycle": 2027,
+   "cycleSource": "posting-date",
+   "excerpt": "<h2><strong>Who we are</strong></h2> <h3><strong>About Stripe</strong></h3> <p>Stripe is a technology company focused on improving the conditions for economic growth and prosperity. We build programmable financial infrastructure, rethinking from first principles how financial services should work, to make it easier and",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-stripe-8157838",
+   "company": "Stripe",
+   "ats": "greenhouse",
+   "title": "Software Engineer, New Grad",
+   "location": "Toronto",
+   "regions": [
+    "canada"
+   ],
+   "url": "https://stripe.com/jobs/search?gh_jid=8157838",
+   "postedAt": "2026-08-31T19:16:04-04:00",
+   "department": "5112 General University",
+   "kind": "graduate",
+   "year": null,
+   "yearSource": null,
+   "season": null,
+   "track": "engineering",
+   "industry": "tech",
+   "tags": [
+    "fintech"
+   ],
+   "cycle": 2027,
+   "cycleSource": "posting-date",
+   "excerpt": "<h2><strong>Who we are</strong></h2> <h3><strong>About Stripe</strong></h3> <p>Stripe is a technology company focused on improving the conditions for economic growth and prosperity. We build programmable financial infrastructure, rethinking from first principles how financial services should work, to make it easier and",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-stripe-8130881",
+   "company": "Stripe",
+   "ats": "greenhouse",
+   "title": "Software Engineer, New Grad",
+   "location": "Dublin",
+   "regions": [
+    "europe"
+   ],
+   "url": "https://stripe.com/jobs/search?gh_jid=8130881",
+   "postedAt": "2026-08-31T19:07:03-04:00",
+   "department": "5112 General University",
+   "kind": "graduate",
+   "year": null,
+   "yearSource": null,
+   "season": null,
+   "track": "engineering",
+   "industry": "tech",
+   "tags": [
+    "fintech"
+   ],
+   "cycle": 2027,
+   "cycleSource": "posting-date",
+   "excerpt": "<h2><strong>Who we are</strong></h2> <h3><strong>About Stripe</strong></h3> <p>Stripe is a technology company focused on improving the conditions for economic growth and prosperity. We build programmable financial infrastructure, rethinking from first principles how financial services should work, to make it easier and",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-stripe-8130922",
+   "company": "Stripe",
+   "ats": "greenhouse",
+   "title": "Software Engineer, New Grad",
+   "location": "Bucharest",
+   "regions": [
+    "europe"
+   ],
+   "url": "https://stripe.com/jobs/search?gh_jid=8130922",
+   "postedAt": "2026-08-31T19:03:34-04:00",
+   "department": "5112 General University",
+   "kind": "graduate",
+   "year": null,
+   "yearSource": null,
+   "season": null,
+   "track": "engineering",
+   "industry": "tech",
+   "tags": [
+    "fintech"
+   ],
+   "cycle": 2027,
+   "cycleSource": "posting-date",
+   "excerpt": "<h2><strong>Who we are</strong></h2> <h3><strong>About Stripe</strong></h3> <p>Stripe is a technology company focused on improving the conditions for economic growth and prosperity. We build programmable financial infrastructure, rethinking from first principles how financial services should work, to make it easier and",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-stripe-8130807",
+   "company": "Stripe",
+   "ats": "greenhouse",
+   "title": "Software Engineer, Intern",
+   "location": "Bucharest",
+   "regions": [
+    "europe"
+   ],
+   "url": "https://stripe.com/jobs/search?gh_jid=8130807",
+   "postedAt": "2026-08-31T18:56:01-04:00",
+   "department": "5112 General University",
+   "kind": "internship",
+   "year": null,
+   "yearSource": null,
+   "season": "summer",
+   "track": "engineering",
+   "industry": "tech",
+   "tags": [
+    "fintech"
+   ],
+   "cycle": 2027,
+   "cycleSource": "posting-date",
+   "excerpt": "<h2><strong>Who we are</strong></h2> <h3><strong>About Stripe</strong></h3> <p>Stripe is a technology company focused on improving the conditions for economic growth and prosperity. We build programmable financial infrastructure, rethinking from first principles how financial services should work, to make it easier and",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-stripe-8130927",
+   "company": "Stripe",
+   "ats": "greenhouse",
+   "title": "Software Engineer, New Grad - Frontend",
+   "location": "Barcelona",
+   "regions": [
+    "europe"
+   ],
+   "url": "https://stripe.com/jobs/search?gh_jid=8130927",
+   "postedAt": "2026-08-31T18:35:45-04:00",
+   "department": "5112 General University",
+   "kind": "graduate",
+   "year": null,
+   "yearSource": null,
+   "season": null,
+   "track": "engineering",
+   "industry": "tech",
+   "tags": [
+    "fintech"
+   ],
+   "cycle": 2027,
+   "cycleSource": "posting-date",
+   "excerpt": "<h2><strong>Who we are</strong></h2> <h3><strong>About Stripe</strong></h3> <p>Stripe is a technology company focused on improving the conditions for economic growth and prosperity. We build programmable financial infrastructure, rethinking from first principles how financial services should work, to make it easier and",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-stripe-8130867",
+   "company": "Stripe",
+   "ats": "greenhouse",
+   "title": "Software Engineer, Intern",
+   "location": "London",
+   "regions": [
+    "uk"
+   ],
+   "url": "https://stripe.com/jobs/search?gh_jid=8130867",
+   "postedAt": "2026-08-31T18:30:38-04:00",
+   "department": "5112 General University",
+   "kind": "internship",
+   "year": null,
+   "yearSource": null,
+   "season": "summer",
+   "track": "engineering",
+   "industry": "tech",
+   "tags": [
+    "fintech"
+   ],
+   "cycle": 2027,
+   "cycleSource": "posting-date",
+   "excerpt": "<h2><strong>Who we are</strong></h2> <h3><strong>About Stripe</strong></h3> <p>Stripe is a technology company focused on improving the conditions for economic growth and prosperity. We build programmable financial infrastructure, rethinking from first principles how financial services should work, to make it easier and",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-stripe-8128744",
+   "company": "Stripe",
+   "ats": "greenhouse",
+   "title": "Software Engineer, New Grad",
+   "location": "San Francisco, Seattle, New York",
+   "regions": [
+    "us"
+   ],
+   "url": "https://stripe.com/jobs/search?gh_jid=8128744",
+   "postedAt": "2026-08-31T18:22:27-04:00",
+   "department": "5112 General University",
+   "kind": "graduate",
+   "year": null,
+   "yearSource": null,
+   "season": null,
+   "track": "engineering",
+   "industry": "tech",
+   "tags": [
+    "fintech"
+   ],
+   "cycle": 2027,
+   "cycleSource": "posting-date",
+   "excerpt": "<h2><strong>Who we are</strong></h2> <h3><strong>About Stripe</strong></h3> <p>Stripe is a technology company focused on improving the conditions for economic growth and prosperity. We build programmable financial infrastructure, rethinking from first principles how financial services should work, to make it easier and",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-stripe-8128745",
+   "company": "Stripe",
+   "ats": "greenhouse",
+   "title": "Software Engineer, Intern (Summer)",
+   "location": "San Francisco, Seattle, New York City",
+   "regions": [
+    "us"
+   ],
+   "url": "https://stripe.com/jobs/search?gh_jid=8128745",
+   "postedAt": "2026-08-31T18:20:45-04:00",
+   "department": "5112 General University",
+   "kind": "internship",
+   "year": null,
+   "yearSource": null,
+   "season": "summer",
+   "track": "engineering",
+   "industry": "tech",
+   "tags": [
+    "fintech"
+   ],
+   "cycle": 2027,
+   "cycleSource": "posting-date",
+   "excerpt": "<h2><strong>Who we are</strong></h2> <h3><strong>About Stripe</strong></h3> <p>Stripe is a technology company focused on improving the conditions for economic growth and prosperity. We build programmable financial infrastructure, rethinking from first principles how financial services should work, to make it easier and",
+   "hasDeadlineHint": false
+  },
+  {
    "id": "ab-sierra-149f368c-52d5-408f-ba26-ad888f318a00",
    "company": "Sierra",
    "ats": "ashby",
@@ -16512,6 +15322,32 @@
    "cycle": 2027,
    "cycleSource": "posting-date",
    "excerpt": "A World-Changing Company Palantir builds the world’s leading software for data-driven decisions and operations. By bringing the right data to the people who need it, our platforms empower our partners to develop lifesaving drugs, forecast supply chain disruptions, locate missing children, and more. The Role We’re looki",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-spacex-8752547002",
+   "company": "SpaceX",
+   "ats": "greenhouse",
+   "title": "New Graduate Engineer, Manufacturing (Starshield)",
+   "location": "Hawthorne, CA",
+   "regions": [
+    "us"
+   ],
+   "url": "https://boards.greenhouse.io/spacex/jobs/8752547002?gh_jid=8752547002",
+   "postedAt": "2026-08-28T11:47:02-04:00",
+   "department": "Starshield Production",
+   "kind": "graduate",
+   "year": null,
+   "yearSource": null,
+   "season": null,
+   "track": "engineering",
+   "industry": "tech",
+   "tags": [
+    "hardware"
+   ],
+   "cycle": 2027,
+   "cycleSource": "posting-date",
+   "excerpt": "<div class= content-intro ><p>SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.</p></div>",
    "hasDeadlineHint": false
   },
   {
@@ -16907,6 +15743,58 @@
    "hasDeadlineHint": false
   },
   {
+   "id": "gh-spacex-8730567002",
+   "company": "SpaceX",
+   "ats": "greenhouse",
+   "title": "New Graduate Engineer, Software (Application Software)",
+   "location": "Hawthorne, CA",
+   "regions": [
+    "us"
+   ],
+   "url": "https://boards.greenhouse.io/spacex/jobs/8730567002?gh_jid=8730567002",
+   "postedAt": "2026-08-19T15:20:00-04:00",
+   "department": "Application Software",
+   "kind": "graduate",
+   "year": null,
+   "yearSource": null,
+   "season": null,
+   "track": "engineering",
+   "industry": "tech",
+   "tags": [
+    "hardware"
+   ],
+   "cycle": 2027,
+   "cycleSource": "posting-date",
+   "excerpt": "<div class= content-intro ><p>SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.</p></div>",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-spacex-8724316002",
+   "company": "SpaceX",
+   "ats": "greenhouse",
+   "title": "New Graduate Engineer, Software Security - '26/'27 (Starlink)",
+   "location": "Hawthorne, CA",
+   "regions": [
+    "us"
+   ],
+   "url": "https://boards.greenhouse.io/spacex/jobs/8724316002?gh_jid=8724316002",
+   "postedAt": "2026-08-19T11:08:34-04:00",
+   "department": "Product Security - Starlink",
+   "kind": "graduate",
+   "year": null,
+   "yearSource": null,
+   "season": null,
+   "track": "engineering",
+   "industry": "tech",
+   "tags": [
+    "hardware"
+   ],
+   "cycle": 2027,
+   "cycleSource": "posting-date",
+   "excerpt": "<div class= content-intro ><p>SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.</p></div>",
+   "hasDeadlineHint": false
+  },
+  {
    "id": "ab-mercor-11516609-e54b-4087-87c2-e84a8bafbb5a",
    "company": "Mercor",
    "ats": "ashby",
@@ -17013,6 +15901,110 @@
    "hasDeadlineHint": false
   },
   {
+   "id": "gh-spacex-8729121002",
+   "company": "SpaceX",
+   "ats": "greenhouse",
+   "title": "New Graduate Engineer, Software (Starship)",
+   "location": "Starbase, TX",
+   "regions": [
+    "us"
+   ],
+   "url": "https://boards.greenhouse.io/spacex/jobs/8729121002?gh_jid=8729121002",
+   "postedAt": "2026-08-19T00:48:14-04:00",
+   "department": "Starship Software Engineering",
+   "kind": "graduate",
+   "year": null,
+   "yearSource": null,
+   "season": null,
+   "track": "engineering",
+   "industry": "tech",
+   "tags": [
+    "hardware"
+   ],
+   "cycle": 2027,
+   "cycleSource": "posting-date",
+   "excerpt": "<div class= content-intro ><p>SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.</p></div>",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-spacex-8729117002",
+   "company": "SpaceX",
+   "ats": "greenhouse",
+   "title": "New Graduate Engineer, Mechanical (Starship)",
+   "location": "Starbase, TX",
+   "regions": [
+    "us"
+   ],
+   "url": "https://boards.greenhouse.io/spacex/jobs/8729117002?gh_jid=8729117002",
+   "postedAt": "2026-08-19T00:33:50-04:00",
+   "department": "Booster Structures Engineering",
+   "kind": "graduate",
+   "year": null,
+   "yearSource": null,
+   "season": null,
+   "track": "engineering",
+   "industry": "tech",
+   "tags": [
+    "hardware"
+   ],
+   "cycle": 2027,
+   "cycleSource": "posting-date",
+   "excerpt": "<div class= content-intro ><p>SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.</p></div>",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-spacex-8729120002",
+   "company": "SpaceX",
+   "ats": "greenhouse",
+   "title": "New Graduate Engineer, Manufacturing (Starship)",
+   "location": "Starbase, TX",
+   "regions": [
+    "us"
+   ],
+   "url": "https://boards.greenhouse.io/spacex/jobs/8729120002?gh_jid=8729120002",
+   "postedAt": "2026-08-19T00:33:49-04:00",
+   "department": "Booster Structures Engineering",
+   "kind": "graduate",
+   "year": null,
+   "yearSource": null,
+   "season": null,
+   "track": "engineering",
+   "industry": "tech",
+   "tags": [
+    "hardware"
+   ],
+   "cycle": 2027,
+   "cycleSource": "posting-date",
+   "excerpt": "<div class= content-intro ><p>SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.</p></div>",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-spacex-8729085002",
+   "company": "SpaceX",
+   "ats": "greenhouse",
+   "title": "New Graduate Engineer, Propulsion (Starship)",
+   "location": "Starbase, TX",
+   "regions": [
+    "us"
+   ],
+   "url": "https://boards.greenhouse.io/spacex/jobs/8729085002?gh_jid=8729085002",
+   "postedAt": "2026-08-19T00:06:50-04:00",
+   "department": "Ship Prop Systems Engineering",
+   "kind": "graduate",
+   "year": null,
+   "yearSource": null,
+   "season": null,
+   "track": "engineering",
+   "industry": "tech",
+   "tags": [
+    "hardware"
+   ],
+   "cycle": 2027,
+   "cycleSource": "posting-date",
+   "excerpt": "<div class= content-intro ><p>SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.</p></div>",
+   "hasDeadlineHint": false
+  },
+  {
    "id": "gh-towerresearchcapital-8138524",
    "company": "Tower Research Capital",
    "ats": "greenhouse",
@@ -17064,6 +16056,32 @@
    "hasDeadlineHint": false,
    "deadline": null,
    "manual": true
+  },
+  {
+   "id": "gh-stripe-8097801",
+   "company": "Stripe",
+   "ats": "greenhouse",
+   "title": "Software Engineer, Intern (Summer or Winter)",
+   "location": "Dublin",
+   "regions": [
+    "europe"
+   ],
+   "url": "https://stripe.com/jobs/search?gh_jid=8097801",
+   "postedAt": "2026-08-17T09:46:14-04:00",
+   "department": "5112 General University",
+   "kind": "internship",
+   "year": null,
+   "yearSource": null,
+   "season": "summer",
+   "track": "engineering",
+   "industry": "tech",
+   "tags": [
+    "fintech"
+   ],
+   "cycle": 2027,
+   "cycleSource": "posting-date",
+   "excerpt": "<h2><strong>Who we are</strong></h2> <h3><strong>About Stripe</strong></h3> <p>Stripe is a technology company focused on improving the conditions for economic growth and prosperity. We build programmable financial infrastructure, rethinking from first principles how financial services should work, to make it easier and",
+   "hasDeadlineHint": false
   },
   {
    "id": "gh-optiverus-8713775002",
@@ -17170,6 +16188,214 @@
    "cycle": 2027,
    "cycleSource": "title",
    "excerpt": "Who We Are Notion is the collaborative AI workspace where teams and agents think together . We're building one place where your knowledge, projects, meetings, and AI tools live side by side, so work is faster, clearer, and less fragmented. Millions of individuals, small teams, and large companies run their work on Noti",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-spacex-8696097002",
+   "company": "SpaceX",
+   "ats": "greenhouse",
+   "title": "New Graduate Engineer, Software  - '26/'27  (Starlink)",
+   "location": "Bastrop, TX",
+   "regions": [
+    "us"
+   ],
+   "url": "https://boards.greenhouse.io/spacex/jobs/8696097002?gh_jid=8696097002",
+   "postedAt": "2026-08-14T12:22:47-04:00",
+   "department": "Mesh Optical",
+   "kind": "graduate",
+   "year": null,
+   "yearSource": null,
+   "season": null,
+   "track": "engineering",
+   "industry": "tech",
+   "tags": [
+    "hardware"
+   ],
+   "cycle": 2027,
+   "cycleSource": "posting-date",
+   "excerpt": "<div class= content-intro ><p>SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.</p></div>",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-spacex-8696080002",
+   "company": "SpaceX",
+   "ats": "greenhouse",
+   "title": "New Graduate Engineer, Software - '26/'27 (Starlink)",
+   "location": "Palo Alto, CA",
+   "regions": [
+    "us"
+   ],
+   "url": "https://boards.greenhouse.io/spacex/jobs/8696080002?gh_jid=8696080002",
+   "postedAt": "2026-08-14T12:22:28-04:00",
+   "department": "Starlink Mobile Engineering",
+   "kind": "graduate",
+   "year": null,
+   "yearSource": null,
+   "season": null,
+   "track": "engineering",
+   "industry": "tech",
+   "tags": [
+    "hardware"
+   ],
+   "cycle": 2027,
+   "cycleSource": "posting-date",
+   "excerpt": "<div class= content-intro ><p>SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.</p></div>",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-spacex-8696058002",
+   "company": "SpaceX",
+   "ats": "greenhouse",
+   "title": "New Graduate Engineer, Software - '26/'27 (Starlink)",
+   "location": "Redmond, WA",
+   "regions": [
+    "us"
+   ],
+   "url": "https://boards.greenhouse.io/spacex/jobs/8696058002?gh_jid=8696058002",
+   "postedAt": "2026-08-14T12:22:04-04:00",
+   "department": "Starlink Satellite Flight Software",
+   "kind": "graduate",
+   "year": null,
+   "yearSource": null,
+   "season": null,
+   "track": "engineering",
+   "industry": "tech",
+   "tags": [
+    "hardware"
+   ],
+   "cycle": 2027,
+   "cycleSource": "posting-date",
+   "excerpt": "<div class= content-intro ><p>SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.</p></div>",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-spacex-8696158002",
+   "company": "SpaceX",
+   "ats": "greenhouse",
+   "title": "New Graduate Engineer, Software Security - '26/'27 (Starlink)",
+   "location": "Palo Alto, CA",
+   "regions": [
+    "us"
+   ],
+   "url": "https://boards.greenhouse.io/spacex/jobs/8696158002?gh_jid=8696158002",
+   "postedAt": "2026-08-14T12:21:38-04:00",
+   "department": "Product Security - Starlink",
+   "kind": "graduate",
+   "year": null,
+   "yearSource": null,
+   "season": null,
+   "track": "engineering",
+   "industry": "tech",
+   "tags": [
+    "hardware"
+   ],
+   "cycle": 2027,
+   "cycleSource": "posting-date",
+   "excerpt": "<div class= content-intro ><p>SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.</p></div>",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-spacex-8696156002",
+   "company": "SpaceX",
+   "ats": "greenhouse",
+   "title": "New Graduate Engineer, Software Security - '26/'27 (Starlink)",
+   "location": "Bastrop, TX",
+   "regions": [
+    "us"
+   ],
+   "url": "https://boards.greenhouse.io/spacex/jobs/8696156002?gh_jid=8696156002",
+   "postedAt": "2026-08-14T12:21:32-04:00",
+   "department": "Product Security - Starlink",
+   "kind": "graduate",
+   "year": null,
+   "yearSource": null,
+   "season": null,
+   "track": "engineering",
+   "industry": "tech",
+   "tags": [
+    "hardware"
+   ],
+   "cycle": 2027,
+   "cycleSource": "posting-date",
+   "excerpt": "<div class= content-intro ><p>SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.</p></div>",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-spacex-8696143002",
+   "company": "SpaceX",
+   "ats": "greenhouse",
+   "title": "New Graduate Engineer, Software Security - '26/'27 (Starlink)",
+   "location": "Redmond, WA",
+   "regions": [
+    "us"
+   ],
+   "url": "https://boards.greenhouse.io/spacex/jobs/8696143002?gh_jid=8696143002",
+   "postedAt": "2026-08-14T12:21:23-04:00",
+   "department": "Product Security - Starlink",
+   "kind": "graduate",
+   "year": null,
+   "yearSource": null,
+   "season": null,
+   "track": "engineering",
+   "industry": "tech",
+   "tags": [
+    "hardware"
+   ],
+   "cycle": 2027,
+   "cycleSource": "posting-date",
+   "excerpt": "<div class= content-intro ><p>SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.</p></div>",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-spacex-8696986002",
+   "company": "SpaceX",
+   "ats": "greenhouse",
+   "title": "New Graduate Engineer, Mechanical - '26/'27 (Starlink)",
+   "location": "Redmond, WA",
+   "regions": [
+    "us"
+   ],
+   "url": "https://boards.greenhouse.io/spacex/jobs/8696986002?gh_jid=8696986002",
+   "postedAt": "2026-08-14T12:21:00-04:00",
+   "department": "Satellite Bus Engineering",
+   "kind": "graduate",
+   "year": null,
+   "yearSource": null,
+   "season": null,
+   "track": "engineering",
+   "industry": "tech",
+   "tags": [
+    "hardware"
+   ],
+   "cycle": 2027,
+   "cycleSource": "posting-date",
+   "excerpt": "<div class= content-intro ><p>SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.</p></div>",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-spacex-8696105002",
+   "company": "SpaceX",
+   "ats": "greenhouse",
+   "title": "New Graduate Engineer, GNC- '26/'27 (Starlink)",
+   "location": "Redmond, WA",
+   "regions": [
+    "us"
+   ],
+   "url": "https://boards.greenhouse.io/spacex/jobs/8696105002?gh_jid=8696105002",
+   "postedAt": "2026-08-14T12:19:32-04:00",
+   "department": "Starlink Constellation Engineering",
+   "kind": "graduate",
+   "year": null,
+   "yearSource": null,
+   "season": null,
+   "track": "engineering",
+   "industry": "tech",
+   "tags": [
+    "hardware"
+   ],
+   "cycle": 2027,
+   "cycleSource": "posting-date",
+   "excerpt": "<div class= content-intro ><p>SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.</p></div>",
    "hasDeadlineHint": false
   },
   {
@@ -17618,6 +16844,318 @@
    "cycle": 2027,
    "cycleSource": "posting-date",
    "excerpt": "<p>Flow Traders is looking for entrepreneurial, competitive, and analytical students to join our Trading department as an Intern. What better way to find out if a career in Trading is something for you, than by experiencing it yourself as a Trading Intern!</p> <p>You will get a 360-degree view of our role in the financ",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-spacex-8636144002",
+   "company": "SpaceX",
+   "ats": "greenhouse",
+   "title": "Summer 2027 Civil Engineering Internship",
+   "location": "Flexible - Any SpaceX Site",
+   "regions": [
+    "other"
+   ],
+   "url": "https://boards.greenhouse.io/spacex/jobs/8636144002?gh_jid=8636144002",
+   "postedAt": "2026-08-03T13:42:56-04:00",
+   "department": "Internships",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "engineering",
+   "industry": "tech",
+   "tags": [
+    "hardware"
+   ],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "<div class= content-intro ><p>SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.</p></div>",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-spacex-8621771002",
+   "company": "SpaceX",
+   "ats": "greenhouse",
+   "title": "Summer 2027 Business Operations Internship/Co-op",
+   "location": "Flexible - Any SpaceX Site",
+   "regions": [
+    "other"
+   ],
+   "url": "https://boards.greenhouse.io/spacex/jobs/8621771002?gh_jid=8621771002",
+   "postedAt": "2026-08-03T13:42:41-04:00",
+   "department": "Internships",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "business",
+   "industry": "tech",
+   "tags": [
+    "hardware"
+   ],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "<div class= content-intro ><p>SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.</p></div>",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-spacex-8621763002",
+   "company": "SpaceX",
+   "ats": "greenhouse",
+   "title": "Summer 2027 Silicon Engineering Internship/Co-op",
+   "location": "Flexible - Any SpaceX Site",
+   "regions": [
+    "other"
+   ],
+   "url": "https://boards.greenhouse.io/spacex/jobs/8621763002?gh_jid=8621763002",
+   "postedAt": "2026-08-03T13:42:19-04:00",
+   "department": "Internships",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "engineering",
+   "industry": "tech",
+   "tags": [
+    "hardware"
+   ],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "<div class= content-intro ><p>SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.</p></div>",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-spacex-8621757002",
+   "company": "SpaceX",
+   "ats": "greenhouse",
+   "title": "Summer 2027 Software Engineering Internship/Co-op",
+   "location": "Flexible - Any SpaceX Site",
+   "regions": [
+    "other"
+   ],
+   "url": "https://boards.greenhouse.io/spacex/jobs/8621757002?gh_jid=8621757002",
+   "postedAt": "2026-08-03T13:41:40-04:00",
+   "department": "Internships",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "engineering",
+   "industry": "tech",
+   "tags": [
+    "hardware"
+   ],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "<div class= content-intro ><p>SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.</p></div>",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-spacex-8621753002",
+   "company": "SpaceX",
+   "ats": "greenhouse",
+   "title": "Summer 2027 Graduate Engineer Internship/Co-op",
+   "location": "Flexible - Any SpaceX Site",
+   "regions": [
+    "other"
+   ],
+   "url": "https://boards.greenhouse.io/spacex/jobs/8621753002?gh_jid=8621753002",
+   "postedAt": "2026-08-03T13:41:19-04:00",
+   "department": "Internships",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "engineering",
+   "industry": "tech",
+   "tags": [
+    "hardware"
+   ],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "<div class= content-intro ><p>SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.</p></div>",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-spacex-8621740002",
+   "company": "SpaceX",
+   "ats": "greenhouse",
+   "title": "Summer 2027 Engineering Internship/Co-op",
+   "location": "Flexible - Any SpaceX Site",
+   "regions": [
+    "other"
+   ],
+   "url": "https://boards.greenhouse.io/spacex/jobs/8621740002?gh_jid=8621740002",
+   "postedAt": "2026-08-03T13:40:55-04:00",
+   "department": "Internships",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "engineering",
+   "industry": "tech",
+   "tags": [
+    "hardware"
+   ],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "<div class= content-intro ><p>SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.</p></div>",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-spacex-8636143002",
+   "company": "SpaceX",
+   "ats": "greenhouse",
+   "title": "Spring 2027 Civil Engineering Internship",
+   "location": "Flexible - Any SpaceX Site",
+   "regions": [
+    "other"
+   ],
+   "url": "https://boards.greenhouse.io/spacex/jobs/8636143002?gh_jid=8636143002",
+   "postedAt": "2026-08-03T13:40:40-04:00",
+   "department": "Internships",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "spring",
+   "track": "engineering",
+   "industry": "tech",
+   "tags": [
+    "hardware"
+   ],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "<div class= content-intro ><p>SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.</p></div>",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-spacex-8621770002",
+   "company": "SpaceX",
+   "ats": "greenhouse",
+   "title": "Spring 2027 Business Operations Internship/Co-op",
+   "location": "Flexible - Any SpaceX Site",
+   "regions": [
+    "other"
+   ],
+   "url": "https://boards.greenhouse.io/spacex/jobs/8621770002?gh_jid=8621770002",
+   "postedAt": "2026-08-03T13:40:16-04:00",
+   "department": "Internships",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "spring",
+   "track": "business",
+   "industry": "tech",
+   "tags": [
+    "hardware"
+   ],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "<div class= content-intro ><p>SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.</p></div>",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-spacex-8636134002",
+   "company": "SpaceX",
+   "ats": "greenhouse",
+   "title": "Spring 2027 Silicon Engineering Internship/Co-op",
+   "location": "Flexible - Any SpaceX Site",
+   "regions": [
+    "other"
+   ],
+   "url": "https://boards.greenhouse.io/spacex/jobs/8636134002?gh_jid=8636134002",
+   "postedAt": "2026-08-03T13:27:30-04:00",
+   "department": "Internships",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "spring",
+   "track": "engineering",
+   "industry": "tech",
+   "tags": [
+    "hardware"
+   ],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "<div class= content-intro ><p>SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.</p></div>",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-spacex-8621756002",
+   "company": "SpaceX",
+   "ats": "greenhouse",
+   "title": "Spring 2027 Software Engineering Internship/Co-op",
+   "location": "Flexible - Any SpaceX Site",
+   "regions": [
+    "other"
+   ],
+   "url": "https://boards.greenhouse.io/spacex/jobs/8621756002?gh_jid=8621756002",
+   "postedAt": "2026-08-03T13:26:50-04:00",
+   "department": "Internships",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "spring",
+   "track": "engineering",
+   "industry": "tech",
+   "tags": [
+    "hardware"
+   ],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "<div class= content-intro ><p>SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.</p></div>",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-spacex-8621749002",
+   "company": "SpaceX",
+   "ats": "greenhouse",
+   "title": "Spring 2027 Graduate Engineer Internship/Co-op",
+   "location": "Flexible - Any SpaceX Site",
+   "regions": [
+    "other"
+   ],
+   "url": "https://boards.greenhouse.io/spacex/jobs/8621749002?gh_jid=8621749002",
+   "postedAt": "2026-08-03T13:26:33-04:00",
+   "department": "Internships",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "spring",
+   "track": "engineering",
+   "industry": "tech",
+   "tags": [
+    "hardware"
+   ],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "<div class= content-intro ><p>SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.</p></div>",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-spacex-8616338002",
+   "company": "SpaceX",
+   "ats": "greenhouse",
+   "title": "Spring 2027 Engineering Internship/Co-op",
+   "location": "Flexible - Any SpaceX Site",
+   "regions": [
+    "other"
+   ],
+   "url": "https://boards.greenhouse.io/spacex/jobs/8616338002?gh_jid=8616338002",
+   "postedAt": "2026-08-03T13:26:16-04:00",
+   "department": "Internships",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "spring",
+   "track": "engineering",
+   "industry": "tech",
+   "tags": [
+    "hardware"
+   ],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "<div class= content-intro ><p>SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.</p></div>",
    "hasDeadlineHint": false
   },
   {
@@ -19060,6 +18598,32 @@
    "hasDeadlineHint": false
   },
   {
+   "id": "gh-spacex-8622574002",
+   "company": "SpaceX",
+   "ats": "greenhouse",
+   "title": "New Graduate Engineer, Mechanical (Cape Canaveral)",
+   "location": "Cape Canaveral, FL",
+   "regions": [
+    "us"
+   ],
+   "url": "https://boards.greenhouse.io/spacex/jobs/8622574002?gh_jid=8622574002",
+   "postedAt": "2026-07-07T11:51:04-04:00",
+   "department": "Launch",
+   "kind": "graduate",
+   "year": null,
+   "yearSource": null,
+   "season": null,
+   "track": "engineering",
+   "industry": "tech",
+   "tags": [
+    "hardware"
+   ],
+   "cycle": 2027,
+   "cycleSource": "posting-date",
+   "excerpt": "<div class= content-intro ><p>SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.</p></div>",
+   "hasDeadlineHint": false
+  },
+  {
    "id": "ab-notion-85947779-6b87-466a-98bc-30a640448c28",
    "company": "Notion",
    "ats": "ashby",
@@ -19826,6 +19390,32 @@
    "cycle": 2027,
    "cycleSource": "posting-date",
    "excerpt": "<p><strong>Team:</strong> Apollo — Block Applied R D<br><strong>Location:</strong> Remote (US / Canada)<br><strong>Duration:</strong> Spring/Summer 2027 co-op — 8 months, flexible start February 2027<br><strong>Level:</strong> Graduate student (MS or PhD, returning to your program after the co-op)</p> <h4><strong>About",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-spacex-8578087002",
+   "company": "SpaceX",
+   "ats": "greenhouse",
+   "title": "New Graduate Engineer, Launch & Test (Starship)",
+   "location": "Starbase, TX",
+   "regions": [
+    "us"
+   ],
+   "url": "https://boards.greenhouse.io/spacex/jobs/8578087002?gh_jid=8578087002",
+   "postedAt": "2026-06-09T10:51:41-04:00",
+   "department": "Launch Mechanisms and Structures Engineering",
+   "kind": "graduate",
+   "year": null,
+   "yearSource": null,
+   "season": null,
+   "track": "engineering",
+   "industry": "tech",
+   "tags": [
+    "hardware"
+   ],
+   "cycle": 2027,
+   "cycleSource": "posting-date",
+   "excerpt": "<div class= content-intro ><p>SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.</p></div>",
    "hasDeadlineHint": false
   },
   {
@@ -20785,78 +20375,6 @@
    "cycle": 2027,
    "cycleSource": "title",
    "excerpt": "<p>Virtu is an industry-leading financial technology firm that operates both proprietary trading and client-facing businesses in the global financial marketplace. Our cutting edge, proprietary technology is core to everything we do. We trade in over 35 countries, across 235 financial exchanges and over 25% of retail or",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "wd-arrowstreetcapital-R1505",
-   "company": "Arrowstreet Capital",
-   "ats": "workday",
-   "title": "Quantitative Researcher Intern, Summer 2027",
-   "location": "Boston",
-   "regions": [
-    "us"
-   ],
-   "url": "https://arrowstreetcapital.wd5.myworkdayjobs.com/Campus_Careers/job/Boston/Quantitative-Researcher-Intern--Summer-2027_R1505",
-   "postedAt": null,
-   "department": "",
-   "kind": "internship",
-   "year": 2027,
-   "yearSource": "title",
-   "season": "summer",
-   "track": "quant",
-   "industry": "finance",
-   "tags": [],
-   "cycle": 2027,
-   "cycleSource": "title",
-   "excerpt": "",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "wd-arrowstreetcapital-R1561",
-   "company": "Arrowstreet Capital",
-   "ats": "workday",
-   "title": "Software Engineer Intern, Summer 2027",
-   "location": "Boston",
-   "regions": [
-    "us"
-   ],
-   "url": "https://arrowstreetcapital.wd5.myworkdayjobs.com/Campus_Careers/job/Boston/Software-Engineer-Intern--Summer-2027_R1561",
-   "postedAt": null,
-   "department": "",
-   "kind": "internship",
-   "year": 2027,
-   "yearSource": "title",
-   "season": "summer",
-   "track": "engineering",
-   "industry": "finance",
-   "tags": [],
-   "cycle": 2027,
-   "cycleSource": "title",
-   "excerpt": "",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "wd-raymondjames-PA - Pittsburgh - 301 Grant St Fl 27",
-   "company": "Raymond James",
-   "ats": "workday",
-   "title": "2027 TriState Capital - Internal Audit Summer Associate - Pittsburgh, PA",
-   "location": "Non précisé",
-   "regions": [
-    "us"
-   ],
-   "url": "https://raymondjames.wd1.myworkdayjobs.com/RaymondJamesEarlyCareers/job/PA---Pittsburgh---301-Grant-St-Fl-27/XMLNAME-2027-TriState-Capital---Internal-Audit-Summer-Associate---Pittsburgh--PA_R-0013979",
-   "postedAt": null,
-   "department": "",
-   "kind": "internship",
-   "year": 2027,
-   "yearSource": "title",
-   "season": "summer",
-   "track": "other",
-   "industry": "finance",
-   "tags": [],
-   "cycle": 2027,
-   "cycleSource": "title",
-   "excerpt": "",
    "hasDeadlineHint": false
   },
   {
@@ -22496,6 +22014,32 @@
    "hasDeadlineHint": false
   },
   {
+   "id": "gh-stripe-7718947",
+   "company": "Stripe",
+   "ats": "greenhouse",
+   "title": "Tech Operations Associate, New Grad (Mexico)",
+   "location": "Mexico City, Mexico",
+   "regions": [
+    "latam"
+   ],
+   "url": "https://stripe.com/jobs/search?gh_jid=7718947",
+   "postedAt": "2026-04-17T18:56:24-04:00",
+   "department": "4138 SDC - Tech Ops",
+   "kind": "graduate",
+   "year": null,
+   "yearSource": null,
+   "season": null,
+   "track": "business",
+   "industry": "tech",
+   "tags": [
+    "fintech"
+   ],
+   "cycle": null,
+   "cycleSource": null,
+   "excerpt": "<h2>Who we are</h2> <h3>About Stripe</h3> <p>Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world's largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase th",
+   "hasDeadlineHint": false
+  },
+  {
    "id": "ab-ramp-acf6b28d-767f-483f-8ff2-114620cd7e04",
    "company": "Ramp",
    "ats": "ashby",
@@ -22678,6 +22222,32 @@
    "hasDeadlineHint": false
   },
   {
+   "id": "gh-stripe-7737124",
+   "company": "Stripe",
+   "ats": "greenhouse",
+   "title": "Product Manager: New Grad Accelerator",
+   "location": "San Francisco, New York City, Seattle",
+   "regions": [
+    "us"
+   ],
+   "url": "https://stripe.com/jobs/search?gh_jid=7737124",
+   "postedAt": "2026-03-20T18:26:06-04:00",
+   "department": "5112 General University",
+   "kind": "graduate",
+   "year": null,
+   "yearSource": null,
+   "season": null,
+   "track": "product",
+   "industry": "tech",
+   "tags": [
+    "fintech"
+   ],
+   "cycle": null,
+   "cycleSource": null,
+   "excerpt": "<h2><strong>Who we are </strong></h2> <h3><strong>About Stripe</strong></h3> <p><span style= font-weight: 400; >Stripe is a financial infrastructure platform for businesses. Millions of companies - from the world’s largest enterprises to the most ambitious startups - use Stripe to accept payments, grow their revenue, a",
+   "hasDeadlineHint": false
+  },
+  {
    "id": "lv-palantir-ac0dc094-2480-43c2-8495-26ade227ff4f",
    "company": "Palantir",
    "ats": "lever",
@@ -22702,6 +22272,32 @@
    "cycle": null,
    "cycleSource": null,
    "excerpt": "A World-Changing Company Palantir builds the world’s leading software for data-driven decisions and operations. By bringing the right data to the people who need it, our platforms empower our partners to develop lifesaving drugs, forecast supply chain disruptions, locate missing children, and more. The Role Palantir ha",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-stripe-7544547",
+   "company": "Stripe",
+   "ats": "greenhouse",
+   "title": "Operations Associate, New Grad (Mexico)",
+   "location": "Mexico City, Mexico",
+   "regions": [
+    "latam"
+   ],
+   "url": "https://stripe.com/jobs/search?gh_jid=7544547",
+   "postedAt": "2026-01-28T14:00:36-05:00",
+   "department": "4378 SDC - Fraud Operations",
+   "kind": "graduate",
+   "year": null,
+   "yearSource": null,
+   "season": null,
+   "track": "business",
+   "industry": "tech",
+   "tags": [
+    "fintech"
+   ],
+   "cycle": null,
+   "cycleSource": null,
+   "excerpt": "<h2>Who we are</h2> <h3>About Stripe</h3> <p>Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world's largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase th",
    "hasDeadlineHint": false
   },
   {
@@ -23737,78 +23333,6 @@
    "cycle": null,
    "cycleSource": null,
    "excerpt": "<p><strong>Are you ready to unleash your entrepreneurial spirit and be a part of an exciting start-up revolution as the main driver for its growth and success?</strong></p> <p> </p> <p><strong>About us</strong></p> <p><a href= https://retailinsights.org/denmark/ >Retail Insights</a> is Northern Europe’s leading retail ",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "wd-cascadia-JR100918",
-   "company": "Cascadia Capital",
-   "ats": "workday",
-   "title": "Student Internship Opportunities",
-   "location": "Non précisé",
-   "regions": [
-    "other"
-   ],
-   "url": "https://cascadia.wd12.myworkdayjobs.com/cascadiahealth/job/Student-Internship-Opportunities_JR100918",
-   "postedAt": "2025-02-14",
-   "department": "",
-   "kind": "internship",
-   "year": null,
-   "yearSource": null,
-   "season": "summer",
-   "track": "other",
-   "industry": "finance",
-   "tags": [],
-   "cycle": null,
-   "cycleSource": null,
-   "excerpt": "Student Internship Opportunities Job Overview This is a general listing for currently enrolled students who are interested in internship opportunities at Cascadia Health. Cascadia Health’s internships are for individuals interested in careers in community-based integrated healthcare. Internships are designed to provide",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "wd-cascadia-JR100839",
-   "company": "Cascadia Capital",
-   "ats": "workday",
-   "title": "Internships, Practicum, and Rotation Placements",
-   "location": "Non précisé",
-   "regions": [
-    "other"
-   ],
-   "url": "https://cascadia.wd12.myworkdayjobs.com/cascadiahealth/job/Internships--Practicum--and-Rotation-Placements_JR100839",
-   "postedAt": "2025-01-27",
-   "department": "",
-   "kind": "internship",
-   "year": null,
-   "yearSource": null,
-   "season": "summer",
-   "track": "other",
-   "industry": "finance",
-   "tags": [],
-   "cycle": null,
-   "cycleSource": null,
-   "excerpt": "Internships, Practicum, and Rotation Placements Job Overview This is a general listing for currently enrolled students/medical residents who are interested in internship opportunities at Cascadia Health. Cascadia Health’s internships are for individuals interested in careers in community-based integrated healthcare and",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "wd-cascadia-JR100814",
-   "company": "Cascadia Capital",
-   "ats": "workday",
-   "title": "Medical Student Internships",
-   "location": "Non précisé",
-   "regions": [
-    "other"
-   ],
-   "url": "https://cascadia.wd12.myworkdayjobs.com/cascadiahealth/job/Medical-Student-Internships_JR100814",
-   "postedAt": "2025-01-13",
-   "department": "",
-   "kind": "internship",
-   "year": null,
-   "yearSource": null,
-   "season": "summer",
-   "track": "other",
-   "industry": "finance",
-   "tags": [],
-   "cycle": null,
-   "cycleSource": null,
-   "excerpt": "Medical Student Internships Job Overview T his is a general listing for Medical Student Internship placements. Specifics about the activities, responsibilities, and expectations are listed in the Affiliation Agreement between your educational institution and Cascadia Health and are also determined by your institution’s",
    "hasDeadlineHint": false
   },
   {
@@ -26162,30 +25686,6 @@
    "cycle": null,
    "cycleSource": null,
    "excerpt": "A World-Changing Company Palantir builds the world’s leading software for data-driven decisions and operations. By bringing the right data to the people who need it, our platforms empower our partners to develop lifesaving drugs, forecast supply chain disruptions, locate missing children, and more. The Role The Privacy",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "wd-raymondjames-New York, New York - United States",
-   "company": "Raymond James",
-   "ats": "workday",
-   "title": "2028 Investment Banking Summer Analyst Program Multiple Locations",
-   "location": "Non précisé",
-   "regions": [
-    "other"
-   ],
-   "url": "https://raymondjames.wd1.myworkdayjobs.com/RaymondJamesEarlyCareers/job/New-York-New-York---United-States/XMLNAME-2028-Investment-Banking-Summer-Analyst-Program-Multiple-Locations_R-0014150",
-   "postedAt": null,
-   "department": "",
-   "kind": "internship",
-   "year": 2028,
-   "yearSource": "title",
-   "season": "summer",
-   "track": "banking",
-   "industry": "finance",
-   "tags": [],
-   "cycle": 2028,
-   "cycleSource": "title",
-   "excerpt": "",
    "hasDeadlineHint": false
   }
  ]
