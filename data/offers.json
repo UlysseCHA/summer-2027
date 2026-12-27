@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T12:59:14.878Z",
+ "generatedAt": "2026-12-27T22:03:20.322Z",
  "target": {
   "year": 2027,
   "season": "summer",
@@ -7,28 +7,28 @@
   "windowEnd": "2027-07-31"
  },
  "counts": {
-  "total": 888,
+  "total": 957,
   "byYear": {
    "2026": 13,
-   "2027": 421,
-   "2028": 34,
-   "non precisee": 420
+   "2027": 444,
+   "2028": 35,
+   "non precisee": 465
   },
   "byCycle": {
    "2026": 13,
-   "2027": 688,
-   "2028": 34,
-   "non precisee": 153
+   "2027": 733,
+   "2028": 35,
+   "non precisee": 176
   },
   "byIndustry": {
    "finance": 275,
-   "tech": 540,
+   "tech": 609,
    "consulting": 73
   },
   "byKind": {
-   "internship": 647,
+   "internship": 678,
    "graduate": 206,
-   "early-career": 35
+   "early-career": 73
   }
  },
  "sources": [
@@ -58,6 +58,12 @@
    "token": "waymo",
    "ats": "greenhouse",
    "found": 39,
+   "ok": true
+  },
+  {
+   "company": "Greystar",
+   "ats": "workday",
+   "found": 38,
    "ok": true
   },
   {
@@ -140,6 +146,13 @@
   {
    "company": "Optiver",
    "token": "optiverus",
+   "ats": "greenhouse",
+   "found": 14,
+   "ok": true
+  },
+  {
+   "company": "Lyft",
+   "token": "lyft",
    "ats": "greenhouse",
    "found": 14,
    "ok": true
@@ -305,6 +318,13 @@
    "ok": true
   },
   {
+   "company": "MongoDB",
+   "token": "mongodb",
+   "ats": "greenhouse",
+   "found": 7,
+   "ok": true
+  },
+  {
    "company": "Notion",
    "token": "notion",
    "ats": "ashby",
@@ -409,6 +429,13 @@
    "ok": true
   },
   {
+   "company": "Datadog",
+   "token": "datadog",
+   "ats": "greenhouse",
+   "found": 4,
+   "ok": true
+  },
+  {
    "company": "Mercor",
    "token": "mercor",
    "ats": "ashby",
@@ -430,12 +457,6 @@
    "ok": true
   },
   {
-   "company": "Cascadia Capital",
-   "ats": "workday",
-   "found": 3,
-   "ok": true
-  },
-  {
    "company": "Eclipse Trading",
    "token": "eclipsetrading",
    "ats": "greenhouse",
@@ -446,6 +467,12 @@
    "company": "Geneva Trading",
    "token": "genevatrading",
    "ats": "greenhouse",
+   "found": 3,
+   "ok": true
+  },
+  {
+   "company": "Cascadia Capital",
+   "ats": "workday",
    "found": 3,
    "ok": true
   },
@@ -498,6 +525,20 @@
    "ok": true
   },
   {
+   "company": "Instacart",
+   "token": "instacart",
+   "ats": "greenhouse",
+   "found": 3,
+   "ok": true
+  },
+  {
+   "company": "Moloco",
+   "token": "moloco",
+   "ats": "greenhouse",
+   "found": 3,
+   "ok": true
+  },
+  {
    "company": "Engineers Gate",
    "token": "engineersgate",
    "ats": "greenhouse",
@@ -540,13 +581,6 @@
    "ok": true
   },
   {
-   "company": "BlaBlaCar",
-   "token": "blablacar",
-   "ats": "lever",
-   "found": 2,
-   "ok": true
-  },
-  {
    "company": "Block",
    "token": "block",
    "ats": "greenhouse",
@@ -561,8 +595,9 @@
    "ok": true
   },
   {
-   "company": "Gunvor",
-   "ats": "workday",
+   "company": "BlaBlaCar",
+   "token": "blablacar",
+   "ats": "lever",
    "found": 2,
    "ok": true
   },
@@ -609,13 +644,6 @@
    "ok": true
   },
   {
-   "company": "Amber Group",
-   "token": "ambergroup",
-   "ats": "lever",
-   "found": 1,
-   "ok": true
-  },
-  {
    "company": "AQR Capital",
    "token": "aqr",
    "ats": "greenhouse",
@@ -633,6 +661,13 @@
    "company": "BTG Pactual",
    "token": "btgpactual",
    "ats": "greenhouse",
+   "found": 1,
+   "ok": true
+  },
+  {
+   "company": "Amber Group",
+   "token": "ambergroup",
+   "ats": "lever",
    "found": 1,
    "ok": true
   },
@@ -693,16 +728,16 @@
    "ok": true
   },
   {
-   "company": "The Raine Group",
-   "token": "raine",
-   "ats": "lever",
+   "company": "The Riverside Company",
+   "token": "theriversidecompany",
+   "ats": "greenhouse",
    "found": 1,
    "ok": true
   },
   {
-   "company": "The Riverside Company",
-   "token": "theriversidecompany",
-   "ats": "greenhouse",
+   "company": "The Raine Group",
+   "token": "raine",
+   "ats": "lever",
    "found": 1,
    "ok": true
   },
@@ -777,9 +812,30 @@
    "ok": true
   },
   {
+   "company": "LionTree",
+   "token": "liontree",
+   "ats": "greenhouse",
+   "found": 1,
+   "ok": true
+  },
+  {
+   "company": "Mirakl",
+   "token": "mirakl",
+   "ats": "greenhouse",
+   "found": 1,
+   "ok": true
+  },
+  {
    "company": "Modal",
    "token": "modal",
    "ats": "ashby",
+   "found": 1,
+   "ok": true
+  },
+  {
+   "company": "Nuro",
+   "token": "nuro",
+   "ats": "greenhouse",
    "found": 1,
    "ok": true
   },
@@ -833,13 +889,6 @@
    "ok": true
   },
   {
-   "company": "Nuro",
-   "token": "nuro",
-   "ats": "greenhouse",
-   "found": 1,
-   "ok": true
-  },
-  {
    "company": "Secureframe",
    "token": "secureframe",
    "ats": "ashby",
@@ -851,6 +900,13 @@
    "token": "uvimco",
    "ats": "greenhouse",
    "found": 1,
+   "ok": true
+  },
+  {
+   "company": "3Red Partners",
+   "token": "3redpartners",
+   "ats": "greenhouse",
+   "found": 0,
    "ok": true
   },
   {
@@ -868,16 +924,16 @@
    "ok": true
   },
   {
-   "company": "3Red Partners",
-   "token": "3redpartners",
+   "company": "B2C2",
+   "token": "b2c2",
    "ats": "greenhouse",
    "found": 0,
    "ok": true
   },
   {
-   "company": "B2C2",
-   "token": "b2c2",
-   "ats": "greenhouse",
+   "company": "Anchorage Digital",
+   "token": "anchorage",
+   "ats": "lever",
    "found": 0,
    "ok": true
   },
@@ -889,7 +945,7 @@
    "error": "HTTP 429"
   },
   {
-   "company": "Arrowstreet Capital",
+   "company": "abrdn",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -903,7 +959,7 @@
    "ok": true
   },
   {
-   "company": "Bank of America",
+   "company": "Alantra",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -917,6 +973,13 @@
    "ok": true
   },
   {
+   "company": "Belvedere Trading",
+   "token": "belvederetrading",
+   "ats": "lever",
+   "found": 0,
+   "ok": true
+  },
+  {
    "company": "BlackEdge Capital",
    "token": "blackedgecapital",
    "ats": "greenhouse",
@@ -924,14 +987,7 @@
    "ok": true
   },
   {
-   "company": "Anchorage Digital",
-   "token": "anchorage",
-   "ats": "lever",
-   "found": 0,
-   "ok": true
-  },
-  {
-   "company": "abrdn",
+   "company": "Ardian",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -945,7 +1001,7 @@
    "ok": true
   },
   {
-   "company": "Alantra",
+   "company": "Bank of America",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -959,14 +1015,14 @@
    "ok": true
   },
   {
-   "company": "Belvedere Trading",
-   "token": "belvederetrading",
-   "ats": "lever",
+   "company": "Barclays",
+   "ats": "workday",
    "found": 0,
-   "ok": true
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
-   "company": "Ardian",
+   "company": "Barings",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -980,7 +1036,7 @@
    "ok": true
   },
   {
-   "company": "Barclays",
+   "company": "Arrowstreet Capital",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -994,14 +1050,7 @@
    "ok": true
   },
   {
-   "company": "Barings",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
-   "company": "BlackRock",
+   "company": "Blackstone",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -1022,11 +1071,25 @@
    "ok": true
   },
   {
-   "company": "Blackstone",
+   "company": "Blue Owl Capital",
    "ats": "workday",
    "found": 0,
    "ok": false,
    "error": "HTTP 429"
+  },
+  {
+   "company": "Cambridge Associates",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
+   "company": "Crypto com",
+   "token": "crypto",
+   "ats": "lever",
+   "found": 0,
+   "ok": true
   },
   {
    "company": "Dimensional Fund Advisors",
@@ -1036,7 +1099,7 @@
    "ok": true
   },
   {
-   "company": "Blue Owl Capital",
+   "company": "BlackRock",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -1057,13 +1120,6 @@
    "ok": true
   },
   {
-   "company": "Cambridge Associates",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
    "company": "Galaxy Digital",
    "token": "galaxy",
    "ats": "greenhouse",
@@ -1074,13 +1130,6 @@
    "company": "Gemini",
    "token": "gemini",
    "ats": "greenhouse",
-   "found": 0,
-   "ok": true
-  },
-  {
-   "company": "Genesis Quant Capital",
-   "token": "genesis",
-   "ats": "lever",
    "found": 0,
    "ok": true
   },
@@ -1106,16 +1155,16 @@
    "ok": true
   },
   {
-   "company": "CIBC",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
    "company": "Level Equity",
    "token": "levelequity",
    "ats": "greenhouse",
+   "found": 0,
+   "ok": true
+  },
+  {
+   "company": "Genesis Quant Capital",
+   "token": "genesis",
+   "ats": "lever",
    "found": 0,
    "ok": true
   },
@@ -1127,14 +1176,14 @@
    "ok": true
   },
   {
-   "company": "Houlihan Lokey",
+   "company": "CIBC",
    "ats": "workday",
    "found": 0,
    "ok": false,
    "error": "HTTP 429"
   },
   {
-   "company": "Invesco",
+   "company": "Houlihan Lokey",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -1169,11 +1218,11 @@
    "ok": true
   },
   {
-   "company": "Crypto com",
-   "token": "crypto",
-   "ats": "lever",
+   "company": "Invesco",
+   "ats": "workday",
    "found": 0,
-   "ok": true
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
    "company": "National Bank of Canada",
@@ -1183,14 +1232,14 @@
    "ok": true
   },
   {
-   "company": "Lloyds Banking Group",
+   "company": "KeyBank",
    "ats": "workday",
    "found": 0,
    "ok": false,
    "error": "HTTP 429"
   },
   {
-   "company": "Lombard Odier IM",
+   "company": "Fifth Third Bank",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -1202,13 +1251,6 @@
    "ats": "greenhouse",
    "found": 0,
    "ok": true
-  },
-  {
-   "company": "Moelis & Company",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
   },
   {
    "company": "OKX",
@@ -1239,18 +1281,25 @@
    "ok": true
   },
   {
-   "company": "Plaid",
-   "token": "plaid",
-   "ats": "ashby",
-   "found": 0,
-   "ok": true
-  },
-  {
    "company": "Mastercard",
    "ats": "workday",
    "found": 0,
    "ok": false,
    "error": "HTTP 429"
+  },
+  {
+   "company": "Moelis & Company",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
+   "company": "Plaid",
+   "token": "plaid",
+   "ats": "ashby",
+   "found": 0,
+   "ok": true
   },
   {
    "company": "Public",
@@ -1260,18 +1309,25 @@
    "ok": true
   },
   {
-   "company": "LSEG",
+   "company": "Quantbot Technologies",
+   "token": "quantbot-technologies",
+   "ats": "greenhouse",
+   "found": 0,
+   "ok": true
+  },
+  {
+   "company": "Lloyds Banking Group",
    "ats": "workday",
    "found": 0,
    "ok": false,
    "error": "HTTP 429"
   },
   {
-   "company": "Quantbot Technologies",
-   "token": "quantbot-technologies",
-   "ats": "greenhouse",
+   "company": "Lombard Odier IM",
+   "ats": "workday",
    "found": 0,
-   "ok": true
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
    "company": "Ripple",
@@ -1281,14 +1337,7 @@
    "ok": true
   },
   {
-   "company": "Nationwide",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
-   "company": "Fifth Third Bank",
+   "company": "LSEG",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -1303,7 +1352,7 @@
    "error": "HTTP 403"
   },
   {
-   "company": "KeyBank",
+   "company": "Northwestern Mutual",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -1317,13 +1366,6 @@
    "ok": true
   },
   {
-   "company": "Northwestern Mutual",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
    "company": "PJT Partners",
    "ats": "workday",
    "found": 0,
@@ -1331,11 +1373,11 @@
    "error": "HTTP 429"
   },
   {
-   "company": "Trade Republic",
-   "token": "traderepublic",
-   "ats": "greenhouse",
+   "company": "Nationwide",
+   "ats": "workday",
    "found": 0,
-   "ok": true
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
    "company": "Raymond James",
@@ -1350,6 +1392,13 @@
    "found": 0,
    "ok": false,
    "error": "HTTP 429"
+  },
+  {
+   "company": "Trade Republic",
+   "token": "traderepublic",
+   "ats": "greenhouse",
+   "found": 0,
+   "ok": true
   },
   {
    "company": "Unit",
@@ -1387,6 +1436,13 @@
    "error": "HTTP 429"
   },
   {
+   "company": "PSG Equity",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
    "company": "Wealthfront",
    "token": "wealthfront",
    "ats": "lever",
@@ -1401,18 +1457,11 @@
    "ok": true
   },
   {
-   "company": "PSG Equity",
-   "ats": "workday",
+   "company": "Waterfall Asset Management",
+   "token": "waterfall",
+   "ats": "lever",
    "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
-   "company": "U.S. Bank",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
+   "ok": true
   },
   {
    "company": "BCG",
@@ -1443,18 +1492,18 @@
    "ok": true
   },
   {
-   "company": "Visa",
+   "company": "U.S. Bank",
    "ats": "workday",
    "found": 0,
    "ok": false,
    "error": "HTTP 429"
   },
   {
-   "company": "Waterfall Asset Management",
-   "token": "waterfall",
-   "ats": "lever",
+   "company": "Visa",
+   "ats": "workday",
    "found": 0,
-   "ok": true
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
    "company": "Interpath Advisory",
@@ -1471,13 +1520,6 @@
    "error": "HTTP 429"
   },
   {
-   "company": "Oliver Wyman",
-   "token": "oliverwyman",
-   "ats": "lever",
-   "found": 0,
-   "ok": true
-  },
-  {
    "company": "Point B",
    "token": "pointb",
    "ats": "lever",
@@ -1490,13 +1532,6 @@
    "ats": "greenhouse",
    "found": 0,
    "ok": true
-  },
-  {
-   "company": "Baker Tilly",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
   },
   {
    "company": "Sweeney Conrad",
@@ -1525,6 +1560,20 @@
    "ats": "greenhouse",
    "found": 0,
    "ok": true
+  },
+  {
+   "company": "Agicap",
+   "token": "agicap",
+   "ats": "lever",
+   "found": 0,
+   "ok": true
+  },
+  {
+   "company": "Gartner",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
    "company": "Airtable",
@@ -1576,7 +1625,7 @@
    "ok": true
   },
   {
-   "company": "Gartner",
+   "company": "Guidehouse",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -1590,13 +1639,6 @@
    "ok": true
   },
   {
-   "company": "Agicap",
-   "token": "agicap",
-   "ats": "lever",
-   "found": 0,
-   "ok": true
-  },
-  {
    "company": "Audax Group",
    "token": "audaxgroup",
    "ats": "greenhouse",
@@ -1604,7 +1646,21 @@
    "ok": true
   },
   {
-   "company": "Guidehouse",
+   "company": "Accenture",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
+   "company": "Oliver Wyman",
+   "token": "oliverwyman",
+   "ats": "lever",
+   "found": 0,
+   "ok": true
+  },
+  {
+   "company": "Stout",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -1625,13 +1681,6 @@
    "ok": true
   },
   {
-   "company": "Stout",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
    "company": "Bessemer Venture Partners",
    "token": "bessemerventurepartners",
    "ats": "greenhouse",
@@ -1639,7 +1688,7 @@
    "ok": true
   },
   {
-   "company": "Accenture",
+   "company": "Baker Tilly",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -1660,18 +1709,18 @@
    "error": "HTTP 429"
   },
   {
-   "company": "Browserbase",
-   "token": "browserbase",
-   "ats": "ashby",
-   "found": 0,
-   "ok": true
-  },
-  {
    "company": "Autodesk",
    "ats": "workday",
    "found": 0,
    "ok": false,
    "error": "HTTP 429"
+  },
+  {
+   "company": "Browserbase",
+   "token": "browserbase",
+   "ats": "ashby",
+   "found": 0,
+   "ok": true
   },
   {
    "company": "Baker Hughes",
@@ -1688,18 +1737,18 @@
    "error": "HTTP 429"
   },
   {
-   "company": "Baillie Gifford",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
    "company": "Chime",
    "token": "chime",
    "ats": "greenhouse",
    "found": 0,
    "ok": true
+  },
+  {
+   "company": "Baillie Gifford",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
    "company": "ClickUp",
@@ -1744,25 +1793,18 @@
    "ok": true
   },
   {
-   "company": "Brown Gibbons Lang & Company",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
-   "company": "Brown Edwards",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
    "company": "Coursera",
    "token": "coursera",
    "ats": "greenhouse",
    "found": 0,
    "ok": true
+  },
+  {
+   "company": "Cboe Global Markets",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
    "company": "Cursor (Anysphere)",
@@ -1772,14 +1814,14 @@
    "ok": true
   },
   {
-   "company": "Cadence",
+   "company": "Centrica",
    "ats": "workday",
    "found": 0,
    "ok": false,
    "error": "HTTP 429"
   },
   {
-   "company": "Cboe Global Markets",
+   "company": "Cadence",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -1800,6 +1842,13 @@
    "ok": true
   },
   {
+   "company": "Brown Gibbons Lang & Company",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
    "company": "Ciena",
    "ats": "workday",
    "found": 0,
@@ -1807,22 +1856,14 @@
    "error": "HTTP 429"
   },
   {
-   "company": "Centrica",
+   "company": "Crowdstrike",
    "ats": "workday",
    "found": 0,
    "ok": false,
    "error": "HTTP 429"
   },
   {
-   "company": "Datadog",
-   "token": "datadog",
-   "ats": "greenhouse",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
-   "company": "Crowdstrike",
+   "company": "Brown Edwards",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -1839,13 +1880,6 @@
    "company": "Dataiku",
    "token": "dataiku",
    "ats": "greenhouse",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
-   "company": "Colliers",
-   "ats": "workday",
    "found": 0,
    "ok": false,
    "error": "HTTP 429"
@@ -1882,16 +1916,16 @@
    "ok": true
   },
   {
-   "company": "Dropbox",
-   "token": "dropbox",
-   "ats": "greenhouse",
+   "company": "Dow Jones",
+   "ats": "workday",
    "found": 0,
    "ok": false,
    "error": "HTTP 429"
   },
   {
-   "company": "Dow Jones",
-   "ats": "workday",
+   "company": "Dropbox",
+   "token": "dropbox",
+   "ats": "greenhouse",
    "found": 0,
    "ok": false,
    "error": "HTTP 429"
@@ -1905,13 +1939,6 @@
    "error": "HTTP 429"
   },
   {
-   "company": "Fleek",
-   "token": "fleek",
-   "ats": "ashby",
-   "found": 0,
-   "ok": true
-  },
-  {
    "company": "Duolingo",
    "token": "duolingo",
    "ats": "greenhouse",
@@ -1920,11 +1947,11 @@
    "error": "HTTP 429"
   },
   {
-   "company": "eBay",
-   "ats": "workday",
+   "company": "Fleek",
+   "token": "fleek",
+   "ats": "ashby",
    "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
+   "ok": true
   },
   {
    "company": "Elastic",
@@ -1943,13 +1970,6 @@
    "error": "HTTP 429"
   },
   {
-   "company": "Gearset",
-   "token": "gearset",
-   "ats": "ashby",
-   "found": 0,
-   "ok": true
-  },
-  {
    "company": "Evergreen Services Group",
    "token": "evergreenservicesgroup",
    "ats": "greenhouse",
@@ -1964,6 +1984,13 @@
    "found": 0,
    "ok": false,
    "error": "HTTP 429"
+  },
+  {
+   "company": "Gearset",
+   "token": "gearset",
+   "ats": "ashby",
+   "found": 0,
+   "ok": true
   },
   {
    "company": "Figma",
@@ -1990,6 +2017,13 @@
    "error": "HTTP 429"
   },
   {
+   "company": "eBay",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
    "company": "GCM Grosvenor",
    "token": "gcmgrosvenor",
    "ats": "greenhouse",
@@ -2006,9 +2040,8 @@
    "error": "HTTP 429"
   },
   {
-   "company": "General Electric",
-   "token": "general",
-   "ats": "greenhouse",
+   "company": "Colliers",
+   "ats": "workday",
    "found": 0,
    "ok": false,
    "error": "HTTP 429"
@@ -2016,6 +2049,14 @@
   {
    "company": "Frontier Economics",
    "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
+   "company": "General Electric",
+   "token": "general",
+   "ats": "greenhouse",
    "found": 0,
    "ok": false,
    "error": "HTTP 429"
@@ -2081,14 +2122,14 @@
    "ok": true
   },
   {
-   "company": "Greystar",
+   "company": "Guggenheim Partners",
    "ats": "workday",
    "found": 0,
    "ok": false,
    "error": "HTTP 429"
   },
   {
-   "company": "Guggenheim Partners",
+   "company": "Grosvenor",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -2098,13 +2139,6 @@
    "company": "Gusto",
    "token": "gusto",
    "ats": "greenhouse",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
-   "company": "Grosvenor",
-   "ats": "workday",
    "found": 0,
    "ok": false,
    "error": "HTTP 429"
@@ -2133,6 +2167,13 @@
    "error": "HTTP 429"
   },
   {
+   "company": "Gunvor",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
    "company": "Helsing",
    "token": "helsing",
    "ats": "greenhouse",
@@ -2149,27 +2190,18 @@
    "error": "HTTP 429"
   },
   {
-   "company": "Instacart",
-   "token": "instacart",
+   "company": "Khan Academy",
+   "token": "khanacademy",
    "ats": "greenhouse",
    "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
-   "company": "Hiscox",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
+   "ok": true
   },
   {
    "company": "Intercom",
    "token": "intercom",
    "ats": "greenhouse",
    "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
+   "ok": true
   },
   {
    "company": "Lambda Labs",
@@ -2179,20 +2211,18 @@
    "ok": true
   },
   {
-   "company": "JetBrains",
-   "token": "jetbrains",
-   "ats": "greenhouse",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
    "company": "Justworks",
    "token": "justworks",
    "ats": "greenhouse",
    "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
+   "ok": true
+  },
+  {
+   "company": "JetBrains",
+   "token": "jetbrains",
+   "ats": "greenhouse",
+   "found": 0,
+   "ok": true
   },
   {
    "company": "Linear",
@@ -2200,14 +2230,6 @@
    "ats": "ashby",
    "found": 0,
    "ok": true
-  },
-  {
-   "company": "Khan Academy",
-   "token": "khanacademy",
-   "ats": "greenhouse",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
   },
   {
    "company": "LlamaIndex",
@@ -2224,6 +2246,13 @@
    "ok": true
   },
   {
+   "company": "Hiscox",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
    "company": "Luma AI",
    "token": "lumaai",
    "ats": "ashby",
@@ -2231,18 +2260,11 @@
    "ok": true
   },
   {
-   "company": "Julius Baer",
-   "ats": "workday",
+   "company": "Marqeta",
+   "token": "marqeta",
+   "ats": "greenhouse",
    "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
-   "company": "Leerink Partners",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
+   "ok": true
   },
   {
    "company": "Marshmallow",
@@ -2252,14 +2274,14 @@
    "ok": true
   },
   {
-   "company": "Just",
-   "ats": "workday",
+   "company": "Maxwell Locke & Ritter",
+   "token": "maxwell",
+   "ats": "greenhouse",
    "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
+   "ok": true
   },
   {
-   "company": "Knight Frank",
+   "company": "Julius Baer",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -2273,77 +2295,14 @@
    "ok": true
   },
   {
-   "company": "LionTree",
-   "token": "liontree",
-   "ats": "greenhouse",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
-   "company": "Liberty Global",
+   "company": "Just",
    "ats": "workday",
    "found": 0,
    "ok": false,
    "error": "HTTP 429"
   },
   {
-   "company": "Lyft",
-   "token": "lyft",
-   "ats": "greenhouse",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
-   "company": "Marqeta",
-   "token": "marqeta",
-   "ats": "greenhouse",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
-   "company": "Maxwell Locke & Ritter",
-   "token": "maxwell",
-   "ats": "greenhouse",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
-   "company": "Mirakl",
-   "token": "mirakl",
-   "ats": "greenhouse",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
-   "company": "Mizuho",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
-   "company": "Moloco",
-   "token": "moloco",
-   "ats": "greenhouse",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
-   "company": "MongoDB",
-   "token": "mongodb",
-   "ats": "greenhouse",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
-   "company": "MBDA",
+   "company": "Leerink Partners",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -2354,13 +2313,88 @@
    "token": "monzo",
    "ats": "greenhouse",
    "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
+   "ok": true
   },
   {
    "company": "Motive",
    "token": "motive",
    "ats": "greenhouse",
+   "found": 0,
+   "ok": true
+  },
+  {
+   "company": "N26",
+   "token": "n26",
+   "ats": "greenhouse",
+   "found": 0,
+   "ok": true
+  },
+  {
+   "company": "National Gas",
+   "token": "national",
+   "ats": "greenhouse",
+   "found": 0,
+   "ok": true
+  },
+  {
+   "company": "Knight Frank",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
+   "company": "Netcraft",
+   "token": "netcraft",
+   "ats": "greenhouse",
+   "found": 0,
+   "ok": true
+  },
+  {
+   "company": "Netlify",
+   "token": "netlify",
+   "ats": "greenhouse",
+   "found": 0,
+   "ok": true
+  },
+  {
+   "company": "New Relic",
+   "token": "newrelic",
+   "ats": "greenhouse",
+   "found": 0,
+   "ok": true
+  },
+  {
+   "company": "Newton",
+   "token": "newton",
+   "ats": "lever",
+   "found": 0,
+   "ok": true
+  },
+  {
+   "company": "Liberty Global",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
+   "company": "Okta",
+   "token": "okta",
+   "ats": "greenhouse",
+   "found": 0,
+   "ok": true
+  },
+  {
+   "company": "OpenAI",
+   "token": "openai",
+   "ats": "ashby",
+   "found": 0,
+   "ok": true
+  },
+  {
+   "company": "Mizuho",
+   "ats": "workday",
    "found": 0,
    "ok": false,
    "error": "HTTP 429"
@@ -2373,61 +2407,8 @@
    "error": "HTTP 429"
   },
   {
-   "company": "N26",
-   "token": "n26",
-   "ats": "greenhouse",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
    "company": "NASDAQ",
    "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
-   "company": "National Gas",
-   "token": "national",
-   "ats": "greenhouse",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
-   "company": "Newton",
-   "token": "newton",
-   "ats": "lever",
-   "found": 0,
-   "ok": true
-  },
-  {
-   "company": "NCR Atleos",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
-   "company": "OpenAI",
-   "token": "openai",
-   "ats": "ashby",
-   "found": 0,
-   "ok": true
-  },
-  {
-   "company": "Netcraft",
-   "token": "netcraft",
-   "ats": "greenhouse",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
-   "company": "Netlify",
-   "token": "netlify",
-   "ats": "greenhouse",
    "found": 0,
    "ok": false,
    "error": "HTTP 429"
@@ -2440,12 +2421,11 @@
    "ok": true
   },
   {
-   "company": "New Relic",
-   "token": "newrelic",
+   "company": "PagerDuty",
+   "token": "pagerduty",
    "ats": "greenhouse",
    "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
+   "ok": true
   },
   {
    "company": "Pennylane",
@@ -2462,18 +2442,11 @@
    "ok": true
   },
   {
-   "company": "project44",
-   "token": "project44",
-   "ats": "greenhouse",
+   "company": "NCR Atleos",
+   "ats": "workday",
    "found": 0,
-   "ok": true
-  },
-  {
-   "company": "PagerDuty",
-   "token": "pagerduty",
-   "ats": "greenhouse",
-   "found": 0,
-   "ok": true
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
    "company": "Proxima",
@@ -2483,15 +2456,15 @@
    "ok": true
   },
   {
-   "company": "Quilter",
-   "token": "quilter",
-   "ats": "ashby",
+   "company": "project44",
+   "token": "project44",
+   "ats": "greenhouse",
    "found": 0,
    "ok": true
   },
   {
-   "company": "Quizlet",
-   "token": "quizlet-inc",
+   "company": "Quilter",
+   "token": "quilter",
    "ats": "ashby",
    "found": 0,
    "ok": true
@@ -2504,15 +2477,22 @@
    "ok": true
   },
   {
-   "company": "Reddit",
-   "token": "reddit",
-   "ats": "greenhouse",
+   "company": "Quizlet",
+   "token": "quizlet-inc",
+   "ats": "ashby",
    "found": 0,
    "ok": true
   },
   {
    "company": "Remote",
    "token": "remote",
+   "ats": "greenhouse",
+   "found": 0,
+   "ok": true
+  },
+  {
+   "company": "Reddit",
+   "token": "reddit",
    "ats": "greenhouse",
    "found": 0,
    "ok": true
@@ -2532,13 +2512,6 @@
    "ok": true
   },
   {
-   "company": "Nordic Semiconductor",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
    "company": "Runna",
    "token": "runna",
    "ats": "ashby",
@@ -2553,11 +2526,18 @@
    "ok": true
   },
   {
-   "company": "Okta",
-   "token": "okta",
-   "ats": "greenhouse",
+   "company": "Oxford Nanopore Technologies",
+   "ats": "workday",
    "found": 0,
-   "ok": true
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
+   "company": "MBDA",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
    "company": "Sardine",
@@ -2616,6 +2596,13 @@
    "error": "HTTP 429"
   },
   {
+   "company": "Nordic Semiconductor",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
    "company": "Squarespace",
    "token": "squarespace",
    "ats": "greenhouse",
@@ -2623,7 +2610,21 @@
    "ok": true
   },
   {
-   "company": "Oxford Nanopore Technologies",
+   "company": "Spotify",
+   "token": "spotify",
+   "ats": "lever",
+   "found": 0,
+   "ok": true
+  },
+  {
+   "company": "Ryan Specialty",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
+   "company": "Ryan",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -2665,12 +2666,6 @@
    "ok": true
   },
   {
-   "company": "Qualcomm",
-   "ats": "workday",
-   "found": 0,
-   "ok": true
-  },
-  {
    "company": "Tailscale",
    "token": "tailscale",
    "ats": "greenhouse",
@@ -2678,11 +2673,10 @@
    "ok": true
   },
   {
-   "company": "Santander",
+   "company": "Qualcomm",
    "ats": "workday",
    "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
+   "ok": true
   },
   {
    "company": "The Trade Desk",
@@ -2706,7 +2700,7 @@
    "ok": true
   },
   {
-   "company": "State Street",
+   "company": "Standard Chartered",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -2748,21 +2742,7 @@
    "ok": true
   },
   {
-   "company": "Standard Chartered",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
-   "company": "Ryan Specialty",
-   "ats": "workday",
-   "found": 0,
-   "ok": false,
-   "error": "HTTP 429"
-  },
-  {
-   "company": "Ryan",
+   "company": "State Street",
    "ats": "workday",
    "found": 0,
    "ok": false,
@@ -2781,6 +2761,13 @@
    "ats": "ashby",
    "found": 0,
    "ok": true
+  },
+  {
+   "company": "Santander",
+   "ats": "workday",
+   "found": 0,
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
    "company": "Vercel",
@@ -2804,6 +2791,13 @@
    "ok": true
   },
   {
+   "company": "Writer",
+   "token": "writer",
+   "ats": "ashby",
+   "found": 0,
+   "ok": true
+  },
+  {
    "company": "Wiz",
    "token": "wizinc",
    "ats": "greenhouse",
@@ -2811,9 +2805,16 @@
    "ok": true
   },
   {
-   "company": "Writer",
-   "token": "writer",
-   "ats": "ashby",
+   "company": "Younited",
+   "token": "younited",
+   "ats": "lever",
+   "found": 0,
+   "ok": true
+  },
+  {
+   "company": "Zscaler",
+   "token": "zscaler",
+   "ats": "greenhouse",
    "found": 0,
    "ok": true
   },
@@ -2825,18 +2826,18 @@
    "error": "HTTP 429"
   },
   {
-   "company": "Zscaler",
-   "token": "zscaler",
-   "ats": "greenhouse",
-   "found": 0,
-   "ok": true
-  },
-  {
    "company": "T. Rowe Price",
    "ats": "workday",
    "found": 0,
    "ok": false,
    "error": "HTTP 429"
+  },
+  {
+   "company": "Zopa",
+   "token": "zopa",
+   "ats": "lever",
+   "found": 0,
+   "ok": true
   },
   {
    "company": "Tokio Marine Kiln",
@@ -2848,27 +2849,6 @@
   {
    "company": "UserTesting",
    "ats": "workday",
-   "found": 0,
-   "ok": true
-  },
-  {
-   "company": "Spotify",
-   "token": "spotify",
-   "ats": "lever",
-   "found": 0,
-   "ok": true
-  },
-  {
-   "company": "Zopa",
-   "token": "zopa",
-   "ats": "lever",
-   "found": 0,
-   "ok": true
-  },
-  {
-   "company": "Younited",
-   "token": "younited",
-   "ats": "lever",
    "found": 0,
    "ok": true
   }
@@ -3029,6 +3009,54 @@
    "cycle": 2027,
    "cycleSource": "title",
    "excerpt": "<p><strong>Mission</strong></p> <p>The AI Forward Deployed Engineering (AI FDE) team is a highly specialized customer-facing AI team at Databricks. We help our customers design, build, and productionize first-of-its-kind AI applications, working at the intersection of software engineering, machine learning, data scienc",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-mongodb-8446170",
+   "company": "MongoDB",
+   "ats": "greenhouse",
+   "title": "2027 - Sales Intern, Toronto",
+   "location": "Toronto",
+   "regions": [
+    "canada"
+   ],
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8446170",
+   "postedAt": "2026-12-22T16:33:46-05:00",
+   "department": "Sales Development",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "business",
+   "industry": "tech",
+   "tags": [],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "<p>At MongoDB, our Sales Development team partners closely with Sales and Marketing to build fanatical customer enthusiasm and solve meaningful business and technology challenges. Sales interns are responsible for qualifying high value opportunities for our sales organization. We view our Sales Development program as t",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-mongodb-8446166",
+   "company": "MongoDB",
+   "ats": "greenhouse",
+   "title": "2027 - Sales Intern, US",
+   "location": "Austin; New York City",
+   "regions": [
+    "us"
+   ],
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8446166",
+   "postedAt": "2026-12-22T16:33:43-05:00",
+   "department": "Sales Development",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "business",
+   "industry": "tech",
+   "tags": [],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "<p>At MongoDB, our Sales Development team partners closely with Sales and Marketing to build fanatical customer enthusiasm and solve meaningful business and technology challenges. Sales interns are responsible for qualifying high value opportunities for our sales organization. We view our Sales Development program as t",
    "hasDeadlineHint": false
   },
   {
@@ -3375,6 +3403,78 @@
    "hasDeadlineHint": false
   },
   {
+   "id": "wd-greystar-R1226_0209250",
+   "company": "Greystar",
+   "ats": "workday",
+   "title": "Groundskeeper/Porter - Union Baseline/9Seventy (Student Living)",
+   "location": "2 Locations",
+   "regions": [
+    "other"
+   ],
+   "url": "https://greystar.wd1.myworkdayjobs.com/External/job/Union-Baseline-Boulder-CO/Groundskeeper-Porter---Union-Baseline-9Seventy--Student-Living-_R1226_0209250",
+   "postedAt": "2026-12-21",
+   "department": "",
+   "kind": "early-career",
+   "year": null,
+   "yearSource": null,
+   "season": null,
+   "track": "engineering",
+   "industry": "tech",
+   "tags": [],
+   "cycle": 2027,
+   "cycleSource": "posting-date",
+   "excerpt": "ABOUT GREYSTAR Greystar is a leading, fully integrated global real estate platform offering expertise in property management, investment management, development, and construction services in institutional-quality rental housing. Headquartered in Charleston, South Carolina, Greystar manages and operates over $350 billio",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "wd-greystar-R1226_0208869",
+   "company": "Greystar",
+   "ats": "workday",
+   "title": "Community Assistant - Union on San Antonio (Student Living)",
+   "location": "Union on San Antonio, Austin, TX",
+   "regions": [
+    "us"
+   ],
+   "url": "https://greystar.wd1.myworkdayjobs.com/External/job/Union-on-San-Antonio-Austin-TX/Community-Assistant---Union-on-San-Antonio--Student-Living-_R1226_0208869",
+   "postedAt": "2026-12-21",
+   "department": "",
+   "kind": "early-career",
+   "year": null,
+   "yearSource": null,
+   "season": null,
+   "track": "engineering",
+   "industry": "tech",
+   "tags": [],
+   "cycle": 2027,
+   "cycleSource": "posting-date",
+   "excerpt": "ABOUT GREYSTAR Greystar is a leading, fully integrated global real estate platform offering expertise in property management, investment management, development, and construction services in institutional-quality rental housing. Headquartered in Charleston, South Carolina, Greystar manages and operates over $350 billio",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "wd-greystar-R1226_0209031",
+   "company": "Greystar",
+   "ats": "workday",
+   "title": "Community Assistant - Maplewood (Student Living)",
+   "location": "Maplewood, Ithaca, NY",
+   "regions": [
+    "us"
+   ],
+   "url": "https://greystar.wd1.myworkdayjobs.com/External/job/Maplewood-Ithaca-NY/Community-Assistant---Maplewood--Student-Living-_R1226_0209031",
+   "postedAt": "2026-12-21",
+   "department": "",
+   "kind": "early-career",
+   "year": null,
+   "yearSource": null,
+   "season": null,
+   "track": "engineering",
+   "industry": "tech",
+   "tags": [],
+   "cycle": 2027,
+   "cycleSource": "posting-date",
+   "excerpt": "ABOUT GREYSTAR Greystar is a leading, fully integrated global real estate platform offering expertise in property management, investment management, development, and construction services in institutional-quality rental housing. Headquartered in Charleston, South Carolina, Greystar manages and operates over $350 billio",
+   "hasDeadlineHint": false
+  },
+  {
    "id": "lv-palantir-f10a06c2-0589-4b4b-8a4d-04deac23c82d",
    "company": "Palantir",
    "ats": "lever",
@@ -3661,30 +3761,6 @@
    "hasDeadlineHint": false
   },
   {
-   "id": "wd-gunvor-JR102906",
-   "company": "Gunvor",
-   "ats": "workday",
-   "title": "Trade Support Intern",
-   "location": "Shanghai",
-   "regions": [
-    "apac"
-   ],
-   "url": "https://gunvor.wd3.myworkdayjobs.com/Gunvor_Careers/job/Shanghai/Trade-Support-Intern_JR102906-1",
-   "postedAt": "2026-12-18",
-   "department": "",
-   "kind": "internship",
-   "year": null,
-   "yearSource": null,
-   "season": "summer",
-   "track": "quant",
-   "industry": "tech",
-   "tags": [],
-   "cycle": 2027,
-   "cycleSource": "posting-date",
-   "excerpt": "Job Title: Trade Support Intern Contract Type: Internship Contract Time Type: Full time Job Description: Summary of Company Centalion is one of the world’s largest independent commodities trading houses by turnover, creating logistics solutions that safely and efficiently move physical energy, bulk materials, and base ",
-   "hasDeadlineHint": false
-  },
-  {
    "id": "gh-thirdbridge-5071819101",
    "company": "Third Bridge",
    "ats": "greenhouse",
@@ -3893,6 +3969,109 @@
    "hasDeadlineHint": false
   },
   {
+   "id": "gh-mongodb-8313416",
+   "company": "MongoDB",
+   "ats": "greenhouse",
+   "title": "2027 - Legal Intern, Dublin",
+   "location": "Dublin",
+   "regions": [
+    "europe"
+   ],
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8313416",
+   "postedAt": "2026-12-17T11:23:21-05:00",
+   "department": "Legal & Risk Mgmt",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "business",
+   "industry": "tech",
+   "tags": [],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "<p>We're seeking a curious law student to join us in Dublin for a 10-week summer internship. You’ll work with lawyers and business teams across MongoDB on meaningful projects spanning areas such as commercial, employment, corporate, privacy, intellectual property and technology law, and see how in-house counsel help a ",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-datadog-8288916",
+   "company": "Datadog",
+   "ats": "greenhouse",
+   "title": "Research Science Intern (PhD)",
+   "location": "New York, New York, USA",
+   "regions": [
+    "us"
+   ],
+   "url": "https://careers.datadoghq.com/detail/8288916/?gh_jid=8288916",
+   "postedAt": "2026-12-17T11:22:04-05:00",
+   "department": "",
+   "kind": "internship",
+   "year": null,
+   "yearSource": null,
+   "season": "summer",
+   "track": "other",
+   "industry": "tech",
+   "tags": [
+    "saas"
+   ],
+   "cycle": 2027,
+   "cycleSource": "posting-date",
+   "excerpt": "",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-datadog-8203657",
+   "company": "Datadog",
+   "ats": "greenhouse",
+   "title": "Research Science Intern (PhD)",
+   "location": "New York, New York, USA; Pittsburgh, Pennsylvania, USA",
+   "regions": [
+    "us"
+   ],
+   "url": "https://careers.datadoghq.com/detail/8203657/?gh_jid=8203657",
+   "postedAt": "2026-12-17T11:22:04-05:00",
+   "department": "",
+   "kind": "internship",
+   "year": null,
+   "yearSource": null,
+   "season": "summer",
+   "track": "other",
+   "industry": "tech",
+   "tags": [
+    "saas"
+   ],
+   "cycle": 2027,
+   "cycleSource": "posting-date",
+   "excerpt": "",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-datadog-8114186",
+   "company": "Datadog",
+   "ats": "greenhouse",
+   "title": "Software Engineering Intern",
+   "location": "Paris, France",
+   "regions": [
+    "europe",
+    "paris"
+   ],
+   "url": "https://careers.datadoghq.com/detail/8114186/?gh_jid=8114186",
+   "postedAt": "2026-12-17T11:22:04-05:00",
+   "department": "",
+   "kind": "internship",
+   "year": null,
+   "yearSource": null,
+   "season": "summer",
+   "track": "engineering",
+   "industry": "tech",
+   "tags": [
+    "saas"
+   ],
+   "cycle": 2027,
+   "cycleSource": "posting-date",
+   "excerpt": "",
+   "hasDeadlineHint": false
+  },
+  {
    "id": "gh-davinciderivatives-5082864101",
    "company": "Da Vinci Derivatives",
    "ats": "greenhouse",
@@ -3968,6 +4147,32 @@
    "cycle": 2027,
    "cycleSource": "posting-date",
    "excerpt": "About Ramp Ramp is building the smart infrastructure for finance teams, embedded in the transaction flow of every dollar a business spends. We automate how over $275B in annualized spend flows in and out of 85,000+ companies: authorizing payments, flagging risk, categorizing spend, and closing books. The problems are h",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-instacart-8488275",
+   "company": "Instacart",
+   "ats": "greenhouse",
+   "title": "Data Science PhD Intern",
+   "location": "United States - Remote",
+   "regions": [
+    "us"
+   ],
+   "url": "https://instacart.careers/job/?gh_jid=8488275",
+   "postedAt": "2026-12-16T18:01:23-05:00",
+   "department": "Data Science",
+   "kind": "internship",
+   "year": null,
+   "yearSource": null,
+   "season": "summer",
+   "track": "other",
+   "industry": "tech",
+   "tags": [
+    "consumer"
+   ],
+   "cycle": 2027,
+   "cycleSource": "posting-date",
+   "excerpt": "<div class= content-intro ><p><strong>We're transforming the grocery industry</strong></p> <p><span class= im >At Instacart, we invite the world to share love through food because we believe everyone should have access to the food they love and more time to enjoy it together. Where others see a simple need for grocery ",
    "hasDeadlineHint": false
   },
   {
@@ -4117,6 +4322,58 @@
    "hasDeadlineHint": false
   },
   {
+   "id": "gh-instacart-8487902",
+   "company": "Instacart",
+   "ats": "greenhouse",
+   "title": "Machine Learning Engineer, PhD Intern",
+   "location": "United States - Remote",
+   "regions": [
+    "us"
+   ],
+   "url": "https://instacart.careers/job/?gh_jid=8487902",
+   "postedAt": "2026-12-15T16:28:46-05:00",
+   "department": "Machine Learning",
+   "kind": "internship",
+   "year": null,
+   "yearSource": null,
+   "season": "summer",
+   "track": "ai-ml",
+   "industry": "tech",
+   "tags": [
+    "consumer"
+   ],
+   "cycle": 2027,
+   "cycleSource": "posting-date",
+   "excerpt": "<div class= content-intro ><p><strong>We're transforming the grocery industry</strong></p> <p><span class= im >At Instacart, we invite the world to share love through food because we believe everyone should have access to the food they love and more time to enjoy it together. Where others see a simple need for grocery ",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-instacart-8487972",
+   "company": "Instacart",
+   "ats": "greenhouse",
+   "title": "Machine Learning PhD Intern, Economics",
+   "location": "United States - Remote",
+   "regions": [
+    "us"
+   ],
+   "url": "https://instacart.careers/job/?gh_jid=8487972",
+   "postedAt": "2026-12-15T16:28:15-05:00",
+   "department": "Machine Learning",
+   "kind": "internship",
+   "year": null,
+   "yearSource": null,
+   "season": "summer",
+   "track": "ai-ml",
+   "industry": "tech",
+   "tags": [
+    "consumer"
+   ],
+   "cycle": 2027,
+   "cycleSource": "posting-date",
+   "excerpt": "<div class= content-intro ><p><strong>We're transforming the grocery industry</strong></p> <p><span class= im >At Instacart, we invite the world to share love through food because we believe everyone should have access to the food they love and more time to enjoy it together. Where others see a simple need for grocery ",
+   "hasDeadlineHint": false
+  },
+  {
    "id": "gh-bybit-5078871101",
    "company": "Bybit",
    "ats": "greenhouse",
@@ -4140,6 +4397,54 @@
    "cycle": 2027,
    "cycleSource": "posting-date",
    "excerpt": "<div class= content-intro ><p><strong>About Us</strong></p> <div data-page-id= HladdPLXIoNz4nxkqkCuk4rAs8v data-lark-html-role= root data-docx-has-block-data= false > <div class= ace-line ace-line old-record-id-XCikdRR2xoZIjdxtCKcuOflrs8d >Established in 2018, Bybit is one of the world’s leading cryptocurrency exchange",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "wd-greystar-R1226_0208841",
+   "company": "Greystar",
+   "ats": "workday",
+   "title": "Leasing & Marketing Manager - CoLab (Student Living)",
+   "location": "CoLab, Denver, CO",
+   "regions": [
+    "us"
+   ],
+   "url": "https://greystar.wd1.myworkdayjobs.com/External/job/CoLab-Denver-CO/Leasing---Marketing-Manager---CoLab--Student-Living-_R1226_0208841",
+   "postedAt": "2026-12-15",
+   "department": "",
+   "kind": "early-career",
+   "year": null,
+   "yearSource": null,
+   "season": null,
+   "track": "business",
+   "industry": "tech",
+   "tags": [],
+   "cycle": 2027,
+   "cycleSource": "posting-date",
+   "excerpt": "ABOUT GREYSTAR Greystar is a leading, fully integrated global real estate platform offering expertise in property management, investment management, development, and construction services in institutional-quality rental housing. Headquartered in Charleston, South Carolina, Greystar manages and operates over $350 billio",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "wd-greystar-R1226_0208670",
+   "company": "Greystar",
+   "ats": "workday",
+   "title": "Community Assistant - The Blake, GA (Student Living)",
+   "location": "The Blake (Kennesaw,GA), Kennesaw, GA",
+   "regions": [
+    "us"
+   ],
+   "url": "https://greystar.wd1.myworkdayjobs.com/External/job/The-Blake-KennesawGA-Kennesaw-GA/Community-Assistant---The-Blake--GA--Student-Living-_R1226_0208670",
+   "postedAt": "2026-12-15",
+   "department": "",
+   "kind": "early-career",
+   "year": null,
+   "yearSource": null,
+   "season": null,
+   "track": "engineering",
+   "industry": "tech",
+   "tags": [],
+   "cycle": 2027,
+   "cycleSource": "posting-date",
+   "excerpt": "ABOUT GREYSTAR Greystar is a leading, fully integrated global real estate platform offering expertise in property management, investment management, development, and construction services in institutional-quality rental housing. Headquartered in Charleston, South Carolina, Greystar manages and operates over $350 billio",
    "hasDeadlineHint": false
   },
   {
@@ -4543,6 +4848,54 @@
    "cycle": 2027,
    "cycleSource": "posting-date",
    "excerpt": "<div class= content-intro ><p>Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model — which combines process data, business knowledge, and intelligence into a living digital twin of the enterprise that AI can actually understand, turning AI's operational blind spots in",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "wd-greystar-R1226_0208593",
+   "company": "Greystar",
+   "ats": "workday",
+   "title": "Community Assistant-The Accolade Collegiate Village East (Student Living)",
+   "location": "The Accolade Collegiate Village East, Orlando, FL",
+   "regions": [
+    "us"
+   ],
+   "url": "https://greystar.wd1.myworkdayjobs.com/External/job/The-Accolade-Collegiate-Village-East-Orlando-FL/Community-Assistant-The-Accolade-Collegiate-Village-East--Student-Living-_R1226_0208593",
+   "postedAt": "2026-12-11",
+   "department": "",
+   "kind": "early-career",
+   "year": null,
+   "yearSource": null,
+   "season": null,
+   "track": "engineering",
+   "industry": "tech",
+   "tags": [],
+   "cycle": 2027,
+   "cycleSource": "posting-date",
+   "excerpt": "ABOUT GREYSTAR Greystar is a leading, fully integrated global real estate platform offering expertise in property management, investment management, development, and construction services in institutional-quality rental housing. Headquartered in Charleston, South Carolina, Greystar manages and operates over $350 billio",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "wd-greystar-R1226_0208596",
+   "company": "Greystar",
+   "ats": "workday",
+   "title": "Community Assistant- The Accolade Collegiate Village West (Student Living)",
+   "location": "The Accolade Collegiate Village West, Orlando, FL",
+   "regions": [
+    "us"
+   ],
+   "url": "https://greystar.wd1.myworkdayjobs.com/External/job/The-Accolade-Collegiate-Village-West-Orlando-FL/Community-Assistant--The-Accolade-Collegiate-Village-West--Student-Living-_R1226_0208596",
+   "postedAt": "2026-12-11",
+   "department": "",
+   "kind": "early-career",
+   "year": null,
+   "yearSource": null,
+   "season": null,
+   "track": "engineering",
+   "industry": "tech",
+   "tags": [],
+   "cycle": 2027,
+   "cycleSource": "posting-date",
+   "excerpt": "ABOUT GREYSTAR Greystar is a leading, fully integrated global real estate platform offering expertise in property management, investment management, development, and construction services in institutional-quality rental housing. Headquartered in Charleston, South Carolina, Greystar manages and operates over $350 billio",
    "hasDeadlineHint": false
   },
   {
@@ -5061,6 +5414,78 @@
    "hasDeadlineHint": false
   },
   {
+   "id": "gh-mongodb-8462947",
+   "company": "MongoDB",
+   "ats": "greenhouse",
+   "title": "2027 - Tax Intern, New York City",
+   "location": "New York City",
+   "regions": [
+    "us"
+   ],
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8462947",
+   "postedAt": "2026-12-08T08:57:31-05:00",
+   "department": "Tax & Treasury",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "business",
+   "industry": "tech",
+   "tags": [],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "<p>We're seeking someone who's curious, detail-oriented, and excited to learn how a modern tax department operates from the inside out. As a MongoDB Tax Intern, you’ll get hands-on experience with US tax return schedules, international tax forms, preparing information for audits, gathering accounting data, updating agr",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-mongodb-8462946",
+   "company": "MongoDB",
+   "ats": "greenhouse",
+   "title": "2027 - Finance Intern, San Francisco",
+   "location": "San Francisco",
+   "regions": [
+    "us"
+   ],
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8462946",
+   "postedAt": "2026-12-08T08:56:16-05:00",
+   "department": "FP&A - P&T",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "business",
+   "industry": "tech",
+   "tags": [],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "<p>We’re seeking a curious, analytical intern who brings a fresh perspective and is eager to help the Financial Planning Analysis team identify ways to improve. As a Financial Planning Analysis Intern at MongoDB, you’ll build relationships across the business and serve as a trusted partner to the Product Technology Fin",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-mongodb-8462940",
+   "company": "MongoDB",
+   "ats": "greenhouse",
+   "title": "2027 - AI and People Transformation Intern, NYC",
+   "location": "New York City",
+   "regions": [
+    "us"
+   ],
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8462940",
+   "postedAt": "2026-12-08T08:54:38-05:00",
+   "department": "HR Operations",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "ai-ml",
+   "industry": "tech",
+   "tags": [],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "<p>We’re seeking AI People Transformation Interns to help reimagine how our People teams work. You’ll examine how process design, data, and emerging AI tools can help simplify and improve everyday experiences for employees, managers, recruiters, and People team partners.</p> <p>Based in our New York City office and wor",
+   "hasDeadlineHint": false
+  },
+  {
    "id": "gh-bybit-5072032101",
    "company": "Bybit",
    "ats": "greenhouse",
@@ -5243,322 +5668,6 @@
    "cycle": 2027,
    "cycleSource": "title",
    "excerpt": "We ask you to choose one of the following streams for your trading idea and research. Futures Team Location: London, Yerevan What you will do: Market microstructure and order book dynamics High-frequency and intraday trading Execution, transaction costs and market impact Statistical modeling of market behavior Requirem",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-databricks-8863328002",
-   "company": "Databricks",
-   "ats": "greenhouse",
-   "title": "Product Management Intern (2027) - Belgrade",
-   "location": "Belgrade, Serbia",
-   "regions": [
-    "other"
-   ],
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8863328002",
-   "postedAt": "2026-12-04T04:21:30-05:00",
-   "department": "",
-   "kind": "internship",
-   "year": 2027,
-   "yearSource": "title",
-   "season": "summer",
-   "track": "product",
-   "industry": "tech",
-   "tags": [
-    "data"
-   ],
-   "cycle": 2027,
-   "cycleSource": "title",
-   "excerpt": "",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-databricks-8145776002",
-   "company": "Databricks",
-   "ats": "greenhouse",
-   "title": "Product Management Intern (2027) - Berlin",
-   "location": "Berlin, Germany",
-   "regions": [
-    "europe",
-    "germany"
-   ],
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8145776002",
-   "postedAt": "2026-12-04T04:21:30-05:00",
-   "department": "",
-   "kind": "internship",
-   "year": 2027,
-   "yearSource": "title",
-   "season": "summer",
-   "track": "product",
-   "industry": "tech",
-   "tags": [
-    "data"
-   ],
-   "cycle": 2027,
-   "cycleSource": "title",
-   "excerpt": "",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-databricks-8133727002",
-   "company": "Databricks",
-   "ats": "greenhouse",
-   "title": "Product Manager, New Grad (2027) - Amsterdam",
-   "location": "Amsterdam, Netherlands",
-   "regions": [
-    "europe"
-   ],
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8133727002",
-   "postedAt": "2026-12-04T04:21:30-05:00",
-   "department": "",
-   "kind": "graduate",
-   "year": 2027,
-   "yearSource": "title",
-   "season": null,
-   "track": "product",
-   "industry": "tech",
-   "tags": [
-    "data"
-   ],
-   "cycle": 2027,
-   "cycleSource": "title",
-   "excerpt": "",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-databricks-8863326002",
-   "company": "Databricks",
-   "ats": "greenhouse",
-   "title": "Product Manager, New Grad (2027) - Belgrade",
-   "location": "Belgrade, Serbia",
-   "regions": [
-    "other"
-   ],
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8863326002",
-   "postedAt": "2026-12-04T04:21:30-05:00",
-   "department": "",
-   "kind": "graduate",
-   "year": 2027,
-   "yearSource": "title",
-   "season": null,
-   "track": "product",
-   "industry": "tech",
-   "tags": [
-    "data"
-   ],
-   "cycle": 2027,
-   "cycleSource": "title",
-   "excerpt": "",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-databricks-8145800002",
-   "company": "Databricks",
-   "ats": "greenhouse",
-   "title": "Product Manager, New Grad (2027) - Berlin",
-   "location": "Berlin, Germany",
-   "regions": [
-    "europe",
-    "germany"
-   ],
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8145800002",
-   "postedAt": "2026-12-04T04:21:30-05:00",
-   "department": "",
-   "kind": "graduate",
-   "year": 2027,
-   "yearSource": "title",
-   "season": null,
-   "track": "product",
-   "industry": "tech",
-   "tags": [
-    "data"
-   ],
-   "cycle": 2027,
-   "cycleSource": "title",
-   "excerpt": "",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-databricks-6865687002",
-   "company": "Databricks",
-   "ats": "greenhouse",
-   "title": "Software Engineering Intern (2027)",
-   "location": "Bellevue, Washington; Mountain View, California; San Francisco, California; Vancouver, Canada",
-   "regions": [
-    "us",
-    "canada"
-   ],
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=6865687002",
-   "postedAt": "2026-12-04T04:21:30-05:00",
-   "department": "",
-   "kind": "internship",
-   "year": 2027,
-   "yearSource": "title",
-   "season": "summer",
-   "track": "engineering",
-   "industry": "tech",
-   "tags": [
-    "data"
-   ],
-   "cycle": 2027,
-   "cycleSource": "title",
-   "excerpt": "",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-databricks-8133710002",
-   "company": "Databricks",
-   "ats": "greenhouse",
-   "title": "Software Engineering Intern (2027 Start) - Aarhus",
-   "location": "Aarhus, Denmark",
-   "regions": [
-    "europe"
-   ],
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8133710002",
-   "postedAt": "2026-12-04T04:21:30-05:00",
-   "department": "",
-   "kind": "internship",
-   "year": 2027,
-   "yearSource": "title",
-   "season": "summer",
-   "track": "engineering",
-   "industry": "tech",
-   "tags": [
-    "data"
-   ],
-   "cycle": 2027,
-   "cycleSource": "title",
-   "excerpt": "",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-databricks-7640764002",
-   "company": "Databricks",
-   "ats": "greenhouse",
-   "title": "Software Engineering Intern (2027 Start) - Belgrade",
-   "location": "Belgrade, Serbia",
-   "regions": [
-    "other"
-   ],
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7640764002",
-   "postedAt": "2026-12-04T04:21:30-05:00",
-   "department": "",
-   "kind": "internship",
-   "year": 2027,
-   "yearSource": "title",
-   "season": "summer",
-   "track": "engineering",
-   "industry": "tech",
-   "tags": [
-    "data"
-   ],
-   "cycle": 2027,
-   "cycleSource": "title",
-   "excerpt": "",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-databricks-6866531002",
-   "company": "Databricks",
-   "ats": "greenhouse",
-   "title": "Software Engineering Intern (2027 Start) - Berlin",
-   "location": "Berlin, Germany",
-   "regions": [
-    "europe",
-    "germany"
-   ],
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=6866531002",
-   "postedAt": "2026-12-04T04:21:30-05:00",
-   "department": "",
-   "kind": "internship",
-   "year": 2027,
-   "yearSource": "title",
-   "season": "summer",
-   "track": "engineering",
-   "industry": "tech",
-   "tags": [
-    "data"
-   ],
-   "cycle": 2027,
-   "cycleSource": "title",
-   "excerpt": "",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-databricks-8847738002",
-   "company": "Databricks",
-   "ats": "greenhouse",
-   "title": "Software Engineering Intern (2027 Start) - London",
-   "location": "London, United Kingdom",
-   "regions": [
-    "uk"
-   ],
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8847738002",
-   "postedAt": "2026-12-04T04:21:30-05:00",
-   "department": "",
-   "kind": "internship",
-   "year": 2027,
-   "yearSource": "title",
-   "season": "summer",
-   "track": "engineering",
-   "industry": "tech",
-   "tags": [
-    "data"
-   ],
-   "cycle": 2027,
-   "cycleSource": "title",
-   "excerpt": "",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-databricks-8133691002",
-   "company": "Databricks",
-   "ats": "greenhouse",
-   "title": "Software Engineer - New Grad (2027 Start) - Aarhus",
-   "location": "Aarhus, Denmark",
-   "regions": [
-    "europe"
-   ],
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8133691002",
-   "postedAt": "2026-12-04T04:21:30-05:00",
-   "department": "",
-   "kind": "graduate",
-   "year": 2027,
-   "yearSource": "title",
-   "season": null,
-   "track": "engineering",
-   "industry": "tech",
-   "tags": [
-    "data"
-   ],
-   "cycle": 2027,
-   "cycleSource": "title",
-   "excerpt": "",
-   "hasDeadlineHint": false
-  },
-  {
-   "id": "gh-databricks-8847747002",
-   "company": "Databricks",
-   "ats": "greenhouse",
-   "title": "Software Engineer - New Grad (2027 Start) - London",
-   "location": "London, United Kingdom",
-   "regions": [
-    "uk"
-   ],
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8847747002",
-   "postedAt": "2026-12-04T04:21:30-05:00",
-   "department": "",
-   "kind": "graduate",
-   "year": 2027,
-   "yearSource": "title",
-   "season": null,
-   "track": "engineering",
-   "industry": "tech",
-   "tags": [
-    "data"
-   ],
-   "cycle": 2027,
-   "cycleSource": "title",
-   "excerpt": "",
    "hasDeadlineHint": false
   },
   {
@@ -5762,6 +5871,58 @@
    "cycle": 2027,
    "cycleSource": "title",
    "excerpt": "<p><strong><span data-contrast= auto >About Charles River Associates</span></strong><span data-ccp-props= {} > </span></p> <p><a href= https://www.crai.com/ ><strong><span data-contrast= none ><span data-ccp-charstyle= Hyperlink >Charles River Associates</span></span></strong></a><span data-contrast= auto > is a leadin",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-moloco-8220103003",
+   "company": "Moloco",
+   "ats": "greenhouse",
+   "title": "Machine Learning Engineer Intern (2027 Summer U.S.)",
+   "location": "Menlo Park, California, United States; Seattle, Washington, United States",
+   "regions": [
+    "us"
+   ],
+   "url": "https://job-boards.greenhouse.io/moloco/jobs/8220103003",
+   "postedAt": "2026-12-01T14:35:28-05:00",
+   "department": "Engineering",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "ai-ml",
+   "industry": "tech",
+   "tags": [
+    "adtech"
+   ],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "<div class= content-intro ><p><strong>About Moloco:</strong></p> <p>Moloco is an AI-native performance advertising company, bringing the power of AI advertising to the open internet. Founded in 2013 by machine learning engineers who had built AI advertising systems inside the world's largest technology companies, Moloc",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-moloco-8220100003",
+   "company": "Moloco",
+   "ats": "greenhouse",
+   "title": "Software Engineer Intern (2027 Summer U.S.)",
+   "location": "Menlo Park, California, United States; Seattle, Washington, United States",
+   "regions": [
+    "us"
+   ],
+   "url": "https://job-boards.greenhouse.io/moloco/jobs/8220100003",
+   "postedAt": "2026-12-01T14:35:16-05:00",
+   "department": "Engineering",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "engineering",
+   "industry": "tech",
+   "tags": [
+    "adtech"
+   ],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "<div class= content-intro ><p><strong>About Moloco:</strong></p> <p>Moloco is an AI-native performance advertising company, bringing the power of AI advertising to the open internet. Founded in 2013 by machine learning engineers who had built AI advertising systems inside the world's largest technology companies, Moloc",
    "hasDeadlineHint": false
   },
   {
@@ -7074,6 +7235,102 @@
    "cycle": 2027,
    "cycleSource": "posting-date",
    "excerpt": "<div class= content-intro ><p>Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model — which combines process data, business knowledge, and intelligence into a living digital twin of the enterprise that AI can actually understand, turning AI's operational blind spots in",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "wd-greystar-R1126_0206422",
+   "company": "Greystar",
+   "ats": "workday",
+   "title": "Leasing Manager - Baltimore MD (Student Living)",
+   "location": "Baltimore, MD 21230",
+   "regions": [
+    "us"
+   ],
+   "url": "https://greystar.wd1.myworkdayjobs.com/External/job/Baltimore-MD-21230/Leasing-Manager---Baltimore-MD--Student-Living-_R1126_0206422-1",
+   "postedAt": "2026-11-20",
+   "department": "",
+   "kind": "early-career",
+   "year": null,
+   "yearSource": null,
+   "season": null,
+   "track": "engineering",
+   "industry": "tech",
+   "tags": [],
+   "cycle": 2027,
+   "cycleSource": "posting-date",
+   "excerpt": "ABOUT GREYSTAR Greystar is a leading, fully integrated global real estate platform offering expertise in property management, investment management, development, and construction services in institutional-quality rental housing. Headquartered in Charleston, South Carolina, Greystar manages and operates over $350 billio",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "wd-greystar-R1126_0206420",
+   "company": "Greystar",
+   "ats": "workday",
+   "title": "Assistant Community Manager - Baltimore MD (Student Living)",
+   "location": "Baltimore, MD 21230",
+   "regions": [
+    "us"
+   ],
+   "url": "https://greystar.wd1.myworkdayjobs.com/External/job/Baltimore-MD-21230/Assistant-Community-Manager---Baltimore-MD--Student-Living-_R1126_0206420",
+   "postedAt": "2026-11-20",
+   "department": "",
+   "kind": "early-career",
+   "year": null,
+   "yearSource": null,
+   "season": null,
+   "track": "engineering",
+   "industry": "tech",
+   "tags": [],
+   "cycle": 2027,
+   "cycleSource": "posting-date",
+   "excerpt": "ABOUT GREYSTAR Greystar is a leading, fully integrated global real estate platform offering expertise in property management, investment management, development, and construction services in institutional-quality rental housing. Headquartered in Charleston, South Carolina, Greystar manages and operates over $350 billio",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "wd-greystar-R1126_0206408",
+   "company": "Greystar",
+   "ats": "workday",
+   "title": "Assistant Community Manager - Carver/Slowe (Student Living)",
+   "location": "Washington, DC",
+   "regions": [
+    "us"
+   ],
+   "url": "https://greystar.wd1.myworkdayjobs.com/External/job/Washington-DC/Assistant-Community-Manager---Washington-DC--Student-Living-_R1126_0206408",
+   "postedAt": "2026-11-20",
+   "department": "",
+   "kind": "early-career",
+   "year": null,
+   "yearSource": null,
+   "season": null,
+   "track": "engineering",
+   "industry": "tech",
+   "tags": [],
+   "cycle": 2027,
+   "cycleSource": "posting-date",
+   "excerpt": "ABOUT GREYSTAR Greystar is a leading, fully integrated global real estate platform offering expertise in property management, investment management, development, and construction services in institutional-quality rental housing. Headquartered in Charleston, South Carolina, Greystar manages and operates over $350 billio",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "wd-greystar-R1126_0206411",
+   "company": "Greystar",
+   "ats": "workday",
+   "title": "Community Manager - Baltimore MD (Student Living)",
+   "location": "Baltimore, MD 21230",
+   "regions": [
+    "us"
+   ],
+   "url": "https://greystar.wd1.myworkdayjobs.com/External/job/Baltimore-MD-21230/Community-Manager---Baltimore-MD--Student-Living-_R1126_0206411",
+   "postedAt": "2026-11-20",
+   "department": "",
+   "kind": "early-career",
+   "year": null,
+   "yearSource": null,
+   "season": null,
+   "track": "engineering",
+   "industry": "tech",
+   "tags": [],
+   "cycle": 2027,
+   "cycleSource": "posting-date",
+   "excerpt": "ABOUT GREYSTAR Greystar is a leading, fully integrated global real estate platform offering expertise in property management, investment management, development, and construction services in institutional-quality rental housing. Headquartered in Charleston, South Carolina, Greystar manages and operates over $350 billio",
    "hasDeadlineHint": false
   },
   {
@@ -8529,6 +8786,30 @@
    "hasDeadlineHint": false
   },
   {
+   "id": "wd-greystar-R1126_0205617",
+   "company": "Greystar",
+   "ats": "workday",
+   "title": "Leasing & Marketing Manager - Hornet Place (Student Living)",
+   "location": "Hornet Place, Sacramento, CA",
+   "regions": [
+    "us"
+   ],
+   "url": "https://greystar.wd1.myworkdayjobs.com/External/job/Hornet-Place-Sacramento-CA/Leasing---Marketing-Manager---Hornet-Place---Student-Living_R1126_0205617",
+   "postedAt": "2026-11-09",
+   "department": "",
+   "kind": "early-career",
+   "year": null,
+   "yearSource": null,
+   "season": null,
+   "track": "business",
+   "industry": "tech",
+   "tags": [],
+   "cycle": 2027,
+   "cycleSource": "posting-date",
+   "excerpt": "ABOUT GREYSTAR Greystar is a leading, fully integrated global real estate platform offering expertise in property management, investment management, development, and construction services in institutional-quality rental housing. Headquartered in Charleston, South Carolina, Greystar manages and operates over $350 billio",
+   "hasDeadlineHint": false
+  },
+  {
    "id": "lv-zoox-0168ad29-2fd8-4c91-865c-b9fff8aa30c1",
    "company": "Zoox",
    "ats": "lever",
@@ -9830,6 +10111,32 @@
    "hasDeadlineHint": false
   },
   {
+   "id": "gh-databricks-8847747002",
+   "company": "Databricks",
+   "ats": "greenhouse",
+   "title": "Software Engineer - New Grad (2027 Start) - London",
+   "location": "London, United Kingdom",
+   "regions": [
+    "uk"
+   ],
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8847747002",
+   "postedAt": "2026-11-02T11:31:50-05:00",
+   "department": "University Recruiting - Engineering",
+   "kind": "graduate",
+   "year": 2027,
+   "yearSource": "title",
+   "season": null,
+   "track": "engineering",
+   "industry": "tech",
+   "tags": [
+    "data"
+   ],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "<p><strong><span data-sheets-value= { 1 :2, 2 : P-975 } data-sheets-userformat= { 2 :12801, 3 :{ 1 :0}, 12 :0, 15 : DM Sans , 16 :9} >P-1609</span></strong></p> <p>At Databricks, we are passionate about helping data teams solve the world's toughest problems — from making the next mode of transportation a reality to acc",
+   "hasDeadlineHint": false
+  },
+  {
    "id": "wd-capitalone-R1004783",
    "company": "Capital One",
    "ats": "workday",
@@ -10326,6 +10633,30 @@
    "hasDeadlineHint": false
   },
   {
+   "id": "wd-greystar-R1026_0204993",
+   "company": "Greystar",
+   "ats": "workday",
+   "title": "Leasing & Marketing Manager - Accolade on Samson - Student Living",
+   "location": "Accolade on Sansom, Philadelphia, PA",
+   "regions": [
+    "us"
+   ],
+   "url": "https://greystar.wd1.myworkdayjobs.com/External/job/Accolade-on-Sansom-Philadelphia-PA/Leasing---Marketing-Manager---Accolade-on-Samson---Student-Living_R1026_0204993",
+   "postedAt": "2026-10-28",
+   "department": "",
+   "kind": "early-career",
+   "year": null,
+   "yearSource": null,
+   "season": null,
+   "track": "business",
+   "industry": "tech",
+   "tags": [],
+   "cycle": 2027,
+   "cycleSource": "posting-date",
+   "excerpt": "ABOUT GREYSTAR Greystar is a leading, fully integrated global real estate platform offering expertise in property management, investment management, development, and construction services in institutional-quality rental housing. Headquartered in Charleston, South Carolina, Greystar manages and operates over $350 billio",
+   "hasDeadlineHint": false
+  },
+  {
    "id": "ab-mercor-2b1a4fd9-300d-4ae9-b5c8-eacba99bf4ae",
    "company": "Mercor",
    "ats": "ashby",
@@ -10584,6 +10915,30 @@
    "cycleSource": "title",
    "excerpt": "<div class= content-intro ><p>Waymo is an autonomous driving technology company with the mission to be the world's most trusted driver. Since its start as the Google Self-Driving Car Project in 2009, Waymo has focused on building the Waymo Driver—The World's Most Experienced Driver™—to improve access to mobility while ",
    "hasDeadlineHint": true
+  },
+  {
+   "id": "gh-mongodb-8267099",
+   "company": "MongoDB",
+   "ats": "greenhouse",
+   "title": "2027 - Summer Software Engineer Intern, Dublin",
+   "location": "Dublin",
+   "regions": [
+    "europe"
+   ],
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8267099",
+   "postedAt": "2026-10-23T08:36:49-04:00",
+   "department": "PTO Interns",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "engineering",
+   "industry": "tech",
+   "tags": [],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "<p>We’re seeking curious minds like yours to collaborate with full-time engineers and cross functional teammates, learn development standard methodologies, and gain practical software engineering experience. <br><br>Software engineering interns are fully integrated into software engineering teams across our Product and",
+   "hasDeadlineHint": false
   },
   {
    "id": "gh-stripe-8202299",
@@ -11451,6 +11806,30 @@
    "hasDeadlineHint": false
   },
   {
+   "id": "wd-greystar-R0203827",
+   "company": "Greystar",
+   "ats": "workday",
+   "title": "Leasing Manager - Union on Alley (Student Living)",
+   "location": "Union on Alley, Fort Collins, CO",
+   "regions": [
+    "us"
+   ],
+   "url": "https://greystar.wd1.myworkdayjobs.com/External/job/Union-on-Alley-Fort-Collins-CO/Leasing-Manager---Union-on-Alley--Student-Living-_R0203827",
+   "postedAt": "2026-10-14",
+   "department": "",
+   "kind": "early-career",
+   "year": null,
+   "yearSource": null,
+   "season": null,
+   "track": "engineering",
+   "industry": "tech",
+   "tags": [],
+   "cycle": 2027,
+   "cycleSource": "posting-date",
+   "excerpt": "ABOUT GREYSTAR Greystar is a leading, fully integrated global real estate platform offering expertise in property management, investment management, development, and construction services in institutional-quality rental housing. Headquartered in Charleston, South Carolina, Greystar manages and operates over $350 billio",
+   "hasDeadlineHint": false
+  },
+  {
    "id": "gh-waymo-8279620",
    "company": "Waymo",
    "ats": "greenhouse",
@@ -12049,6 +12428,32 @@
    "hasDeadlineHint": false
   },
   {
+   "id": "gh-lyft-8817974002",
+   "company": "Lyft",
+   "ats": "greenhouse",
+   "title": "PhD Machine Learning Software Engineer Intern (Summer 2027)",
+   "location": "San Francisco, CA",
+   "regions": [
+    "us"
+   ],
+   "url": "https://app.careerpuck.com/job-board/lyft/job/8817974002?gh_jid=8817974002",
+   "postedAt": "2026-10-06T16:01:21-04:00",
+   "department": "Early Talent",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "ai-ml",
+   "industry": "tech",
+   "tags": [
+    "consumer"
+   ],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "<p>At Lyft, our purpose is to serve and connect. We aim to achieve this by cultivating a work environment where all team members belong and have the opportunity to thrive.</p> <p>With over half a billion rides and counting, Lyft is solving hard problems in a flourishing domain with a lot of data and creative solutions ",
+   "hasDeadlineHint": false
+  },
+  {
    "id": "gh-affirm-8010617003",
    "company": "Affirm",
    "ats": "greenhouse",
@@ -12285,6 +12690,58 @@
    "hasDeadlineHint": false
   },
   {
+   "id": "gh-lyft-8862007002",
+   "company": "Lyft",
+   "ats": "greenhouse",
+   "title": "Stagiaire en ingénierie de la qualité terrain, matériel (été 2027)",
+   "location": "Longueuil, Canada",
+   "regions": [
+    "canada"
+   ],
+   "url": "https://app.careerpuck.com/job-board/lyft/job/8862007002?gh_jid=8862007002",
+   "postedAt": "2026-10-02T15:58:29-04:00",
+   "department": "Early Talent",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "other",
+   "industry": "tech",
+   "tags": [
+    "consumer"
+   ],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "<p>Chez Lyft, notre raison d'être est de servir et de connecter. Lyft Urban Solutions conçoit, fabrique et exploite des systèmes de vélopartage dans plus de 50 villes à travers le monde, dont New York, Chicago, Londres, Barcelone, Mexico, Rio de Janeiro et Montréal. Notre usine de Longueuil est le berceau de BIXI, le p",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-lyft-8862215002",
+   "company": "Lyft",
+   "ats": "greenhouse",
+   "title": "Hardware Field Quality Engineer Intern (Summer 2027)",
+   "location": "Longueuil, Canada",
+   "regions": [
+    "canada"
+   ],
+   "url": "https://app.careerpuck.com/job-board/lyft/job/8862215002?gh_jid=8862215002",
+   "postedAt": "2026-10-02T15:58:27-04:00",
+   "department": "Early Talent",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "engineering",
+   "industry": "tech",
+   "tags": [
+    "consumer"
+   ],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "<p>At Lyft, our purpose is to serve and connect. Lyft Urban Solutions designs, builds, and operates bikeshare systems in more than 50 cities worldwide, including New York, Chicago, London, Barcelona, Mexico City, Rio de Janeiro, and Montréal. Our Longueuil facility is the birthplace of BIXI, North America's first autom",
+   "hasDeadlineHint": false
+  },
+  {
    "id": "gh-waymo-8243732",
    "company": "Waymo",
    "ats": "greenhouse",
@@ -12309,6 +12766,84 @@
    "cycleSource": "title",
    "excerpt": "<div class= content-intro ><p>Waymo is an autonomous driving technology company with the mission to be the world's most trusted driver. Since its start as the Google Self-Driving Car Project in 2009, Waymo has focused on building the Waymo Driver—The World's Most Experienced Driver™—to improve access to mobility while ",
    "hasDeadlineHint": true
+  },
+  {
+   "id": "gh-databricks-8847738002",
+   "company": "Databricks",
+   "ats": "greenhouse",
+   "title": "Software Engineering Intern (2027 Start) - London",
+   "location": "London, United Kingdom",
+   "regions": [
+    "uk"
+   ],
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8847738002",
+   "postedAt": "2026-10-02T10:39:23-04:00",
+   "department": "University Recruiting - Engineering",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "engineering",
+   "industry": "tech",
+   "tags": [
+    "data"
+   ],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "<p>P-1601</p> <p>At Databricks, we are passionate about helping data teams solve the world's toughest problems — from making the next mode of transportation a reality to accelerating the development of medical breakthroughs. We do this by building and running the world's best data and AI infrastructure platform so our ",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-databricks-8863326002",
+   "company": "Databricks",
+   "ats": "greenhouse",
+   "title": "Product Manager, New Grad (2027) - Belgrade",
+   "location": "Belgrade, Serbia",
+   "regions": [
+    "other"
+   ],
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8863326002",
+   "postedAt": "2026-10-02T10:38:42-04:00",
+   "department": "University Recruiting - Product",
+   "kind": "graduate",
+   "year": 2027,
+   "yearSource": "title",
+   "season": null,
+   "track": "product",
+   "industry": "tech",
+   "tags": [
+    "data"
+   ],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "<p>P-1453</p> <p>At Databricks, we are passionate about helping data teams solve the world's toughest problems — from making the next mode of transportation a reality to accelerating the development of medical breakthroughs. We do this by building and running the world's best data and AI infrastructure platform so our ",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-databricks-8863328002",
+   "company": "Databricks",
+   "ats": "greenhouse",
+   "title": "Product Management Intern (2027) - Belgrade",
+   "location": "Belgrade, Serbia",
+   "regions": [
+    "other"
+   ],
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8863328002",
+   "postedAt": "2026-10-02T10:38:23-04:00",
+   "department": "University Recruiting - Product",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "product",
+   "industry": "tech",
+   "tags": [
+    "data"
+   ],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "<p>P-1452</p> <p>At Databricks, we are passionate about helping data teams solve the world's toughest problems — from making the next mode of transportation a reality to accelerating the development of medical breakthroughs. We do this by building and running the world's best data and AI infrastructure platform so our ",
+   "hasDeadlineHint": false
   },
   {
    "id": "gh-pinterest-8138034",
@@ -12839,6 +13374,110 @@
    "hasDeadlineHint": false
   },
   {
+   "id": "gh-moloco-8007407003",
+   "company": "Moloco",
+   "ats": "greenhouse",
+   "title": "Software Engineer Intern (3 months)",
+   "location": "Seoul, Korea",
+   "regions": [
+    "apac"
+   ],
+   "url": "https://job-boards.greenhouse.io/moloco/jobs/8007407003",
+   "postedAt": "2026-09-28T20:56:51-04:00",
+   "department": "Moloco Next",
+   "kind": "internship",
+   "year": null,
+   "yearSource": null,
+   "season": "summer",
+   "track": "engineering",
+   "industry": "tech",
+   "tags": [
+    "adtech"
+   ],
+   "cycle": 2027,
+   "cycleSource": "posting-date",
+   "excerpt": "<div class= content-intro ><p><strong>About Moloco:</strong></p> <p>Moloco is an AI-native performance advertising company, bringing the power of AI advertising to the open internet. Founded in 2013 by machine learning engineers who had built AI advertising systems inside the world's largest technology companies, Moloc",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-lyft-8817932002",
+   "company": "Lyft",
+   "ats": "greenhouse",
+   "title": "Stagiaire en ingénierie d'industrialisation (été 2027)",
+   "location": "Longueuil, Canada",
+   "regions": [
+    "canada"
+   ],
+   "url": "https://app.careerpuck.com/job-board/lyft/job/8817932002?gh_jid=8817932002",
+   "postedAt": "2026-09-28T18:08:50-04:00",
+   "department": "Early Talent",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "other",
+   "industry": "tech",
+   "tags": [
+    "consumer"
+   ],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "<p>Chez Lyft, notre raison d'être est de servir et de connecter. Lyft Urban Solutions conçoit, fabrique et exploite des systèmes de vélopartage dans plus de 50 villes à travers le monde, dont New York, Chicago, Londres, Barcelone, Mexico, Rio de Janeiro et Montréal. Notre usine de Longueuil est le berceau de BIXI, le p",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-lyft-8817930002",
+   "company": "Lyft",
+   "ats": "greenhouse",
+   "title": "Industrialization Engineer Intern (Summer 2027)",
+   "location": "Longueuil, Canada",
+   "regions": [
+    "canada"
+   ],
+   "url": "https://app.careerpuck.com/job-board/lyft/job/8817930002?gh_jid=8817930002",
+   "postedAt": "2026-09-28T18:08:48-04:00",
+   "department": "Early Talent",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "engineering",
+   "industry": "tech",
+   "tags": [
+    "consumer"
+   ],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "<p>At Lyft, our purpose is to serve and connect. Lyft Urban Solutions designs, builds, and operates bikeshare systems in more than 50 cities worldwide, including New York, Chicago, London, Barcelona, Mexico City, Rio de Janeiro, and Montréal. Our Longueuil facility is the birthplace of BIXI, North America's first autom",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-lyft-8802222002",
+   "company": "Lyft",
+   "ats": "greenhouse",
+   "title": "Business Systems Engineer Intern, Finance Technology (Summer 2027)",
+   "location": "Toronto, Canada",
+   "regions": [
+    "canada"
+   ],
+   "url": "https://app.careerpuck.com/job-board/lyft/job/8802222002?gh_jid=8802222002",
+   "postedAt": "2026-09-28T17:33:25-04:00",
+   "department": "Early Talent",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "engineering",
+   "industry": "tech",
+   "tags": [
+    "consumer"
+   ],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "<p>At Lyft, our purpose is to serve and connect. We aim to achieve this by cultivating a work environment where all team members belong and have the opportunity to thrive.</p> <div> <p>We are seeking a motivated, technical student to join our Corporate FinTech team as a Business Systems Engineer Intern. This internship",
+   "hasDeadlineHint": false
+  },
+  {
    "id": "gh-waymo-8237997",
    "company": "Waymo",
    "ats": "greenhouse",
@@ -12863,6 +13502,30 @@
    "cycleSource": "title",
    "excerpt": "<div class= content-intro ><p>Waymo is an autonomous driving technology company with the mission to be the world's most trusted driver. Since its start as the Google Self-Driving Car Project in 2009, Waymo has focused on building the Waymo Driver—The World's Most Experienced Driver™—to improve access to mobility while ",
    "hasDeadlineHint": true
+  },
+  {
+   "id": "wd-greystar-R0202473",
+   "company": "Greystar",
+   "ats": "workday",
+   "title": "Leasing Manager - The Ridge at Clear Creek (Student Living)",
+   "location": "The Ridge at Clear Creek, Flagstaff, AZ",
+   "regions": [
+    "us"
+   ],
+   "url": "https://greystar.wd1.myworkdayjobs.com/External/job/The-Ridge-at-Clear-Creek-Flagstaff-AZ/Leasing-Manager---The-Ridge-at-Clear-Creek--Student-Living-_R0202473",
+   "postedAt": "2026-09-28",
+   "department": "",
+   "kind": "early-career",
+   "year": null,
+   "yearSource": null,
+   "season": null,
+   "track": "engineering",
+   "industry": "tech",
+   "tags": [],
+   "cycle": 2027,
+   "cycleSource": "posting-date",
+   "excerpt": "ABOUT GREYSTAR Greystar is a leading, fully integrated global real estate platform offering expertise in property management, investment management, development, and construction services in institutional-quality rental housing. Headquartered in Charleston, South Carolina, Greystar manages and operates over $350 billio",
+   "hasDeadlineHint": false
   },
   {
    "id": "gh-waymo-8234161",
@@ -12967,6 +13630,32 @@
    "cycle": 2027,
    "cycleSource": "posting-date",
    "excerpt": "<h2><strong>Who we are</strong></h2> <h3><strong>About Stripe</strong></h3> <p>Stripe is a technology company focused on improving the conditions for economic growth and prosperity. We build programmable financial infrastructure, rethinking from first principles how financial services should work, to make it easier and",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-lyft-8817900002",
+   "company": "Lyft",
+   "ats": "greenhouse",
+   "title": "Content Design Intern (Summer 2027)",
+   "location": "Toronto, Canada",
+   "regions": [
+    "canada"
+   ],
+   "url": "https://app.careerpuck.com/job-board/lyft/job/8817900002?gh_jid=8817900002",
+   "postedAt": "2026-09-24T15:18:38-04:00",
+   "department": "Early Talent",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "design",
+   "industry": "tech",
+   "tags": [
+    "consumer"
+   ],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "<p>At Lyft, our purpose is to serve and connect. We aim to achieve this by cultivating a work environment where all team members belong and have the opportunity to thrive.</p> <p>Content Systems is the heart of Lyft's language ecosystem. The team is made up of two distinct disciplines, Content Design and Learning Exper",
    "hasDeadlineHint": false
   },
   {
@@ -14214,6 +14903,84 @@
    "hasDeadlineHint": false
   },
   {
+   "id": "gh-lyft-8802332002",
+   "company": "Lyft",
+   "ats": "greenhouse",
+   "title": "Software Engineer Intern, Machine Learning (Summer 2027 - Toronto)",
+   "location": "Toronto, Canada",
+   "regions": [
+    "canada"
+   ],
+   "url": "https://app.careerpuck.com/job-board/lyft/job/8802332002?gh_jid=8802332002",
+   "postedAt": "2026-09-11T15:58:05-04:00",
+   "department": "Early Talent",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "ai-ml",
+   "industry": "tech",
+   "tags": [
+    "consumer"
+   ],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "<p>At Lyft, our purpose is to serve and connect. We aim to achieve this by cultivating a work environment where all team members belong and have the opportunity to thrive.</p> <div> <p>With over half a billion rides and counting, Lyft is solving hard problems in a flourishing domain with a lot of data and creative solu",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-lyft-8797069002",
+   "company": "Lyft",
+   "ats": "greenhouse",
+   "title": "UX Research Intern (Summer 2027)",
+   "location": "Toronto, Canada",
+   "regions": [
+    "canada"
+   ],
+   "url": "https://app.careerpuck.com/job-board/lyft/job/8797069002?gh_jid=8797069002",
+   "postedAt": "2026-09-11T13:50:25-04:00",
+   "department": "Early Talent",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "design",
+   "industry": "tech",
+   "tags": [
+    "consumer"
+   ],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "<p>At Lyft, our purpose is to serve and connect. We aim to achieve this by cultivating a work environment where all team members belong and have the opportunity to thrive.</p> <p>Lyft is seeking a Mixed Methods User Experience Research Intern to join our team, which aspires to elevate the user experience for our driver",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-lyft-8797819002",
+   "company": "Lyft",
+   "ats": "greenhouse",
+   "title": "Software Engineer Intern, Frontend (Summer 2027)",
+   "location": "Mexico City, Mexico",
+   "regions": [
+    "latam"
+   ],
+   "url": "https://app.careerpuck.com/job-board/lyft/job/8797819002?gh_jid=8797819002",
+   "postedAt": "2026-09-11T12:50:07-04:00",
+   "department": "Early Talent",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "engineering",
+   "industry": "tech",
+   "tags": [
+    "consumer"
+   ],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "<p>At Lyft, our purpose is to serve and connect. We aim to achieve this by cultivating a work environment where all team members belong and have the opportunity to thrive.</p> <p><span style= font-weight: 400; >Interns work side-by-side with top engineers in the industry while having autonomy from the get-go. They cont",
+   "hasDeadlineHint": false
+  },
+  {
    "id": "gh-genevatrading-5235738007",
    "company": "Geneva Trading",
    "ats": "greenhouse",
@@ -14238,6 +15005,110 @@
    "cycle": 2027,
    "cycleSource": "posting-date",
    "excerpt": "<div class= content-intro ><p><span style= font-size: 14pt; >Founded in 1999, Geneva Trading is a premier global principal trading firm with strategically located offices in Chicago, Dublin, and London. Our relentless focus on trading excellence combined with technological innovation has equipped us with a best-in-clas",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-lyft-8797859002",
+   "company": "Lyft",
+   "ats": "greenhouse",
+   "title": "Software Engineer Intern, Fullstack (Summer 2027 - Toronto)",
+   "location": "Toronto, Canada",
+   "regions": [
+    "canada"
+   ],
+   "url": "https://app.careerpuck.com/job-board/lyft/job/8797859002?gh_jid=8797859002",
+   "postedAt": "2026-09-11T12:48:36-04:00",
+   "department": "Early Talent",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "engineering",
+   "industry": "tech",
+   "tags": [
+    "consumer"
+   ],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "<p>At Lyft, our purpose is to serve and connect. We aim to achieve this by cultivating a work environment where all team members belong and have the opportunity to thrive.</p> <p><span style= font-weight: 400; >Interns work side-by-side with top engineers in the industry while having autonomy from the get-go. They cont",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-lyft-8767697002",
+   "company": "Lyft",
+   "ats": "greenhouse",
+   "title": "Data Science Intern, Algorithms (Summer 2027 - Toronto)",
+   "location": "Toronto, Canada",
+   "regions": [
+    "canada"
+   ],
+   "url": "https://app.careerpuck.com/job-board/lyft/job/8767697002?gh_jid=8767697002",
+   "postedAt": "2026-09-11T12:48:11-04:00",
+   "department": "Early Talent",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "engineering",
+   "industry": "tech",
+   "tags": [
+    "consumer"
+   ],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "<p>At Lyft, our purpose is to serve and connect. We aim to achieve this by cultivating a work environment where all team members belong and have the opportunity to thrive.</p> <p><span style= font-weight: 400; >Lyft’s Data Science Team builds mathematical models underpinning the platform’s core services. Compared to ot",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-lyft-8796124002",
+   "company": "Lyft",
+   "ats": "greenhouse",
+   "title": "Data Science Intern, Algorithms (Summer 2027 - SF/NYC)",
+   "location": "New York, NY",
+   "regions": [
+    "us"
+   ],
+   "url": "https://app.careerpuck.com/job-board/lyft/job/8796124002?gh_jid=8796124002",
+   "postedAt": "2026-09-11T12:47:07-04:00",
+   "department": "Early Talent",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "engineering",
+   "industry": "tech",
+   "tags": [
+    "consumer"
+   ],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "<p>At Lyft, our purpose is to serve and connect. We aim to achieve this by cultivating a work environment where all team members belong and have the opportunity to thrive.</p> <p><span style= font-weight: 400; >Lyft’s Data Science Team builds mathematical models underpinning the platform’s core services. Compared to ot",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-lyft-8767723002",
+   "company": "Lyft",
+   "ats": "greenhouse",
+   "title": "Data Science Intern, Algorithms (Summer 2027 - SF/NYC)",
+   "location": "San Francisco, CA",
+   "regions": [
+    "us"
+   ],
+   "url": "https://app.careerpuck.com/job-board/lyft/job/8767723002?gh_jid=8767723002",
+   "postedAt": "2026-09-11T12:47:05-04:00",
+   "department": "Early Talent",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "engineering",
+   "industry": "tech",
+   "tags": [
+    "consumer"
+   ],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "<p>At Lyft, our purpose is to serve and connect. We aim to achieve this by cultivating a work environment where all team members belong and have the opportunity to thrive.</p> <p><span style= font-weight: 400; >Lyft’s Data Science Team builds mathematical models underpinning the platform’s core services. Compared to ot",
    "hasDeadlineHint": false
   },
   {
@@ -14901,6 +15772,32 @@
    "cycle": 2027,
    "cycleSource": "posting-date",
    "excerpt": "<div class= content-intro ><p><strong>Third Bridge </strong>is a leading global provider of expert insights, <strong>delivering the human intelligence top investment funds and Fortune 500s need to make high-stakes decisions</strong> with conviction.</p> <p>Founded in 2007 and powered by 1,500+ people worldwide, we <str",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-datadog-8114161",
+   "company": "Datadog",
+   "ats": "greenhouse",
+   "title": "Software Engineering Intern",
+   "location": "Madrid, Spain",
+   "regions": [
+    "europe"
+   ],
+   "url": "https://careers.datadoghq.com/detail/8114161/?gh_jid=8114161",
+   "postedAt": "2026-09-08T10:04:29-04:00",
+   "department": "Engineering Interns",
+   "kind": "internship",
+   "year": null,
+   "yearSource": null,
+   "season": "summer",
+   "track": "engineering",
+   "industry": "tech",
+   "tags": [
+    "saas"
+   ],
+   "cycle": 2027,
+   "cycleSource": "posting-date",
+   "excerpt": "<p>We’re looking for Software Engineering Interns to help build and scale the systems that power Datadog’s observability and security platform. Interns contribute directly to real-world engineering challenges across backend, frontend, infrastructure, data engineering, and developer tooling while working alongside exper",
    "hasDeadlineHint": false
   },
   {
@@ -20459,6 +21356,33 @@
    "hasDeadlineHint": false
   },
   {
+   "id": "gh-databricks-8145776002",
+   "company": "Databricks",
+   "ats": "greenhouse",
+   "title": "Product Management Intern (2027) - Berlin",
+   "location": "Berlin, Germany",
+   "regions": [
+    "europe",
+    "germany"
+   ],
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8145776002",
+   "postedAt": "2025-08-29T17:19:26-04:00",
+   "department": "University Recruiting - Product",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "product",
+   "industry": "tech",
+   "tags": [
+    "data"
+   ],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "<p>P-1452</p> <p>At Databricks, we are passionate about helping data teams solve the world's toughest problems — from making the next mode of transportation a reality to accelerating the development of medical breakthroughs. We do this by building and running the world's best data and AI infrastructure platform so our ",
+   "hasDeadlineHint": false
+  },
+  {
    "id": "gh-databricks-8133715002",
    "company": "Databricks",
    "ats": "greenhouse",
@@ -20482,6 +21406,111 @@
    "cycle": 2027,
    "cycleSource": "title",
    "excerpt": "<p>P-1452</p> <p>At Databricks, we are passionate about helping data teams solve the world's toughest problems — from making the next mode of transportation a reality to accelerating the development of medical breakthroughs. We do this by building and running the world's best data and AI infrastructure platform so our ",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-databricks-8145800002",
+   "company": "Databricks",
+   "ats": "greenhouse",
+   "title": "Product Manager, New Grad (2027) - Berlin",
+   "location": "Berlin, Germany",
+   "regions": [
+    "europe",
+    "germany"
+   ],
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8145800002",
+   "postedAt": "2025-08-29T17:19:22-04:00",
+   "department": "University Recruiting - Product",
+   "kind": "graduate",
+   "year": 2027,
+   "yearSource": "title",
+   "season": null,
+   "track": "product",
+   "industry": "tech",
+   "tags": [
+    "data"
+   ],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "<p>P-1453</p> <p>At Databricks, we are passionate about helping data teams solve the world's toughest problems — from making the next mode of transportation a reality to accelerating the development of medical breakthroughs. We do this by building and running the world's best data and AI infrastructure platform so our ",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-databricks-8133727002",
+   "company": "Databricks",
+   "ats": "greenhouse",
+   "title": "Product Manager, New Grad (2027) - Amsterdam",
+   "location": "Amsterdam, Netherlands",
+   "regions": [
+    "europe"
+   ],
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8133727002",
+   "postedAt": "2025-08-29T17:19:21-04:00",
+   "department": "University Recruiting - Product",
+   "kind": "graduate",
+   "year": 2027,
+   "yearSource": "title",
+   "season": null,
+   "track": "product",
+   "industry": "tech",
+   "tags": [
+    "data"
+   ],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "<p>P-1453</p> <p>At Databricks, we are passionate about helping data teams solve the world's toughest problems — from making the next mode of transportation a reality to accelerating the development of medical breakthroughs. We do this by building and running the world's best data and AI infrastructure platform so our ",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-databricks-8133710002",
+   "company": "Databricks",
+   "ats": "greenhouse",
+   "title": "Software Engineering Intern (2027 Start) - Aarhus",
+   "location": "Aarhus, Denmark",
+   "regions": [
+    "europe"
+   ],
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8133710002",
+   "postedAt": "2025-08-29T17:19:17-04:00",
+   "department": "University Recruiting - Engineering",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "engineering",
+   "industry": "tech",
+   "tags": [
+    "data"
+   ],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "<p>P-1451</p> <p>At Databricks, we are passionate about helping data teams solve the world's toughest problems — from making the next mode of transportation a reality to accelerating the development of medical breakthroughs. We do this by building and running the world's best data and AI infrastructure platform so our ",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-databricks-8133691002",
+   "company": "Databricks",
+   "ats": "greenhouse",
+   "title": "Software Engineer - New Grad (2027 Start) - Aarhus",
+   "location": "Aarhus, Denmark",
+   "regions": [
+    "europe"
+   ],
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8133691002",
+   "postedAt": "2025-08-29T17:19:05-04:00",
+   "department": "University Recruiting - Engineering",
+   "kind": "graduate",
+   "year": 2027,
+   "yearSource": "title",
+   "season": null,
+   "track": "engineering",
+   "industry": "tech",
+   "tags": [
+    "data"
+   ],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "<p><strong><span data-sheets-value= { 1 :2, 2 : P-975 } data-sheets-userformat= { 2 :12801, 3 :{ 1 :0}, 12 :0, 15 : DM Sans , 16 :9} >P-1450</span></strong></p> <p>At Databricks, we are passionate about helping data teams solve the world's toughest problems — from making the next mode of transportation a reality to acc",
    "hasDeadlineHint": false
   },
   {
@@ -20593,6 +21622,32 @@
    "hasDeadlineHint": false
   },
   {
+   "id": "gh-databricks-7640764002",
+   "company": "Databricks",
+   "ats": "greenhouse",
+   "title": "Software Engineering Intern (2027 Start) - Belgrade",
+   "location": "Belgrade, Serbia",
+   "regions": [
+    "other"
+   ],
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7640764002",
+   "postedAt": "2024-09-27T07:31:54-04:00",
+   "department": "University Recruiting - Engineering",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "engineering",
+   "industry": "tech",
+   "tags": [
+    "data"
+   ],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "<p>P-1340</p> <p>At Databricks, we are passionate about helping data teams solve the world's toughest problems — from making the next mode of transportation a reality to accelerating the development of medical breakthroughs. We do this by building and running the world's best data and AI infrastructure platform so our ",
+   "hasDeadlineHint": false
+  },
+  {
    "id": "gh-virtu-7617953002",
    "company": "Virtu Financial",
    "ats": "greenhouse",
@@ -20701,6 +21756,33 @@
    "hasDeadlineHint": false
   },
   {
+   "id": "gh-databricks-6866531002",
+   "company": "Databricks",
+   "ats": "greenhouse",
+   "title": "Software Engineering Intern (2027 Start) - Berlin",
+   "location": "Berlin, Germany",
+   "regions": [
+    "europe",
+    "germany"
+   ],
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=6866531002",
+   "postedAt": "2023-09-01T07:37:39-04:00",
+   "department": "University Recruiting - Engineering",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "engineering",
+   "industry": "tech",
+   "tags": [
+    "data"
+   ],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "<p><strong>P-968</strong></p> <p>At Databricks, we are passionate about helping data teams solve the world's toughest problems — from making the next mode of transportation a reality to accelerating the development of medical breakthroughs. We do this by building and running the world's best data and AI infrastructure ",
+   "hasDeadlineHint": false
+  },
+  {
    "id": "gh-databricks-6866538002",
    "company": "Databricks",
    "ats": "greenhouse",
@@ -20724,6 +21806,33 @@
    "cycle": 2027,
    "cycleSource": "title",
    "excerpt": "<p><small>(P-972)</small></p> <p>At Databricks, we are passionate about helping data teams solve the world's toughest problems — from making the next mode of transportation a reality to accelerating the development of medical breakthroughs. We do this by building and running the world's best data and AI infrastructure ",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-databricks-6865687002",
+   "company": "Databricks",
+   "ats": "greenhouse",
+   "title": "Software Engineering Intern (2027)",
+   "location": "Bellevue, Washington; Mountain View, California; San Francisco, California; Vancouver, Canada",
+   "regions": [
+    "us",
+    "canada"
+   ],
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=6865687002",
+   "postedAt": "2023-08-04T12:18:37-04:00",
+   "department": "University Recruiting - Engineering",
+   "kind": "internship",
+   "year": 2027,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "engineering",
+   "industry": "tech",
+   "tags": [
+    "data"
+   ],
+   "cycle": 2027,
+   "cycleSource": "title",
+   "excerpt": "<p>P-963</p> <p>At Databricks, we are passionate about helping data teams solve the world's toughest problems — from making the next mode of transportation a reality to accelerating the development of medical breakthroughs. We do this by building and running the world's best data and AI infrastructure platform so our c",
    "hasDeadlineHint": false
   },
   {
@@ -21810,6 +22919,30 @@
    "cycle": 2028,
    "cycleSource": "title",
    "excerpt": "Company Overview: Moore Colson is a leading CPA and consulting firm in Atlanta with over 40 years of experience. Known for its collaborative, client-focused approach, Moore Colson offers a wide range of services to help businesses grow and achieve their goals. Moore Colson has an exciting internship opportunity for dyn",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-liontree-5250586007",
+   "company": "LionTree",
+   "ats": "greenhouse",
+   "title": "LionTree - 2028 US Advisory Summer Analyst - NY",
+   "location": "New York",
+   "regions": [
+    "us"
+   ],
+   "url": "https://job-boards.greenhouse.io/liontree/jobs/5250586007",
+   "postedAt": "2026-10-09T15:04:52-04:00",
+   "department": "Advisory",
+   "kind": "internship",
+   "year": 2028,
+   "yearSource": "title",
+   "season": "summer",
+   "track": "consulting",
+   "industry": "tech",
+   "tags": [],
+   "cycle": 2028,
+   "cycleSource": "title",
+   "excerpt": "<p><strong><em><u>About LionTree</u>:</em></strong></p> <p><em>LionTree is a differentiated global investment and merchant banking firm focused on companies in the technology, media, telecom and consumer-related industries. LionTree was founded in 2012 and has offices in New York, San Francisco, and London to serve a g",
    "hasDeadlineHint": false
   },
   {
@@ -23421,6 +24554,33 @@
    "cycle": null,
    "cycleSource": null,
    "excerpt": "<p> </p> <p>Da Vinci is looking for graduate quants to join a highly skilled, collaborative team in solving complex problems. You will play a key role in ensuring our operations perform at the highest level possible, working to achieve our goal of building one of the best proprietary trading firms in the world. Are you",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "gh-mirakl-5490504004",
+   "company": "Mirakl",
+   "ats": "greenhouse",
+   "title": "​​Privacy Legal Intern",
+   "location": "Paris, France",
+   "regions": [
+    "europe",
+    "paris"
+   ],
+   "url": "https://job-boards.greenhouse.io/mirakl/jobs/5490504004",
+   "postedAt": "2025-03-31T09:29:10-04:00",
+   "department": "G&A",
+   "kind": "internship",
+   "year": null,
+   "yearSource": null,
+   "season": "summer",
+   "track": "business",
+   "industry": "tech",
+   "tags": [
+    "france"
+   ],
+   "cycle": null,
+   "cycleSource": null,
+   "excerpt": "<div class= content-intro ><p><strong>About Mirakl:</strong></p> <p>Founded in 2012, Mirakl has been at the forefront of marketplace innovation, empowering every business to compete in the platform economy.<br><br>Today, Mirakl’s operating system combines an enterprise marketplace solution (Mirakl Platform) that enable",
    "hasDeadlineHint": false
   },
   {
@@ -25942,21 +27102,549 @@
    "hasDeadlineHint": false
   },
   {
-   "id": "wd-gunvor-JR102796",
-   "company": "Gunvor",
+   "id": "wd-greystar-R1226_0208259",
+   "company": "Greystar",
    "ats": "workday",
-   "title": "Tax Intern",
-   "location": "Singapore",
+   "title": "Community Assistant - Union Baseline (Student Living)",
+   "location": "Union Baseline, Boulder, CO",
    "regions": [
-    "apac"
+    "us"
    ],
-   "url": "https://gunvor.wd3.myworkdayjobs.com/Gunvor_Careers/job/Singapore/Tax-Intern_JR102796",
+   "url": "https://greystar.wd1.myworkdayjobs.com/External/job/Union-Baseline-Boulder-CO/Community-Assistant---Union-Baseline--Student-Living-_R1226_0208259",
    "postedAt": null,
    "department": "",
-   "kind": "internship",
+   "kind": "early-career",
    "year": null,
    "yearSource": null,
-   "season": "summer",
+   "season": null,
+   "track": "other",
+   "industry": "tech",
+   "tags": [],
+   "cycle": null,
+   "cycleSource": null,
+   "excerpt": "",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "wd-greystar-R1226_0208261",
+   "company": "Greystar",
+   "ats": "workday",
+   "title": "Community Assistant - Union 9Seventy (Student Living)",
+   "location": "Union 9Seventy, Boulder, CO",
+   "regions": [
+    "us"
+   ],
+   "url": "https://greystar.wd1.myworkdayjobs.com/External/job/Union-9Seventy-Boulder-CO/Community-Assistant---Union-9Seventy--Student-Living-_R1226_0208261",
+   "postedAt": null,
+   "department": "",
+   "kind": "early-career",
+   "year": null,
+   "yearSource": null,
+   "season": null,
+   "track": "other",
+   "industry": "tech",
+   "tags": [],
+   "cycle": null,
+   "cycleSource": null,
+   "excerpt": "",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "wd-greystar-R1226_0208809",
+   "company": "Greystar",
+   "ats": "workday",
+   "title": "Community Assistant (Part Time) - Union on Alley (Student Living)",
+   "location": "Union on Alley, Fort Collins, CO",
+   "regions": [
+    "us"
+   ],
+   "url": "https://greystar.wd1.myworkdayjobs.com/External/job/Union-on-Alley-Fort-Collins-CO/Community-Assistant--Part-Time----Union-on-Alley--Student-Living-_R1226_0208809",
+   "postedAt": null,
+   "department": "",
+   "kind": "early-career",
+   "year": null,
+   "yearSource": null,
+   "season": null,
+   "track": "other",
+   "industry": "tech",
+   "tags": [],
+   "cycle": null,
+   "cycleSource": null,
+   "excerpt": "",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "wd-greystar-R1226_0207938",
+   "company": "Greystar",
+   "ats": "workday",
+   "title": "Service Supervisor - CoLab (Student Living)",
+   "location": "CoLab, Denver, CO",
+   "regions": [
+    "us"
+   ],
+   "url": "https://greystar.wd1.myworkdayjobs.com/External/job/CoLab-Denver-CO/Service-Supervisor---CoLab--Student-Living-_R1226_0207938",
+   "postedAt": null,
+   "department": "",
+   "kind": "early-career",
+   "year": null,
+   "yearSource": null,
+   "season": null,
+   "track": "other",
+   "industry": "tech",
+   "tags": [],
+   "cycle": null,
+   "cycleSource": null,
+   "excerpt": "",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "wd-greystar-R1126_0206748",
+   "company": "Greystar",
+   "ats": "workday",
+   "title": "Leasing and Marketing Manager - Landmark (Student Living)",
+   "location": "Landmark (MI), Ann Arbor, MI",
+   "regions": [
+    "us"
+   ],
+   "url": "https://greystar.wd1.myworkdayjobs.com/External/job/Landmark-MI-Ann-Arbor-MI/Leasing-Manager---Landmark--Student-Living-_R1126_0206748",
+   "postedAt": null,
+   "department": "",
+   "kind": "early-career",
+   "year": null,
+   "yearSource": null,
+   "season": null,
+   "track": "business",
+   "industry": "tech",
+   "tags": [],
+   "cycle": null,
+   "cycleSource": null,
+   "excerpt": "",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "wd-greystar-R1126_0207385",
+   "company": "Greystar",
+   "ats": "workday",
+   "title": "Leasing Manager - Fieldstone (Student Living)",
+   "location": "Fieldstone, Amherst, MA",
+   "regions": [
+    "us"
+   ],
+   "url": "https://greystar.wd1.myworkdayjobs.com/External/job/Fieldstone-Amherst-MA/Leasing-and-Marketing-Manager---Fieldstone--Student-Living-_R1126_0207385",
+   "postedAt": null,
+   "department": "",
+   "kind": "early-career",
+   "year": null,
+   "yearSource": null,
+   "season": null,
+   "track": "other",
+   "industry": "tech",
+   "tags": [],
+   "cycle": null,
+   "cycleSource": null,
+   "excerpt": "",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "wd-greystar-R1226_0207614",
+   "company": "Greystar",
+   "ats": "workday",
+   "title": "Leasing Manager - Stillwater, OK (Student Living)",
+   "location": "Stillwater, OK",
+   "regions": [
+    "other"
+   ],
+   "url": "https://greystar.wd1.myworkdayjobs.com/External/job/Stillwater-OK/Leasing-Manager---Stillwater--OK--Student-Living-_R1226_0207614",
+   "postedAt": null,
+   "department": "",
+   "kind": "early-career",
+   "year": null,
+   "yearSource": null,
+   "season": null,
+   "track": "other",
+   "industry": "tech",
+   "tags": [],
+   "cycle": null,
+   "cycleSource": null,
+   "excerpt": "",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "wd-greystar-R1226_0209179",
+   "company": "Greystar",
+   "ats": "workday",
+   "title": "Leasing Manager - Air Buffalo (Student Living)",
+   "location": "City Office New York, New York, NY",
+   "regions": [
+    "us"
+   ],
+   "url": "https://greystar.wd1.myworkdayjobs.com/External/job/City-Office-New-York-New-York-NY/Leasing-Manager---Air-Buffalo--Student-Living-_R1226_0209179",
+   "postedAt": null,
+   "department": "",
+   "kind": "early-career",
+   "year": null,
+   "yearSource": null,
+   "season": null,
+   "track": "other",
+   "industry": "tech",
+   "tags": [],
+   "cycle": null,
+   "cycleSource": null,
+   "excerpt": "",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "wd-greystar-R1126_0207161",
+   "company": "Greystar",
+   "ats": "workday",
+   "title": "Housekeeper - Aspire at West Campus (Student Living)",
+   "location": "Aspire at West Campus, Iowa City, IA",
+   "regions": [
+    "other"
+   ],
+   "url": "https://greystar.wd1.myworkdayjobs.com/External/job/Aspire-at-West-Campus-Iowa-City-IA/Housekeeper---Aspire-at-West-Campus--Student-Living-_R1126_0207161",
+   "postedAt": null,
+   "department": "",
+   "kind": "early-career",
+   "year": null,
+   "yearSource": null,
+   "season": null,
+   "track": "other",
+   "industry": "tech",
+   "tags": [],
+   "cycle": null,
+   "cycleSource": null,
+   "excerpt": "",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "wd-greystar-R1226_0208533",
+   "company": "Greystar",
+   "ats": "workday",
+   "title": "Marketing Outreach Assistant - Accolade on Sansom (Student Living)",
+   "location": "Accolade on Sansom, Philadelphia, PA",
+   "regions": [
+    "us"
+   ],
+   "url": "https://greystar.wd1.myworkdayjobs.com/External/job/Accolade-on-Sansom-Philadelphia-PA/Marketing-Outreach-Assistant---Accolade-on-Sansom--Student-Living-_R1226_0208533",
+   "postedAt": null,
+   "department": "",
+   "kind": "early-career",
+   "year": null,
+   "yearSource": null,
+   "season": null,
+   "track": "business",
+   "industry": "tech",
+   "tags": [],
+   "cycle": null,
+   "cycleSource": null,
+   "excerpt": "",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "wd-greystar-R0203186",
+   "company": "Greystar",
+   "ats": "workday",
+   "title": "Community Assistant - Block 75 (Student Living)",
+   "location": "Block 75, Albany, NY",
+   "regions": [
+    "us"
+   ],
+   "url": "https://greystar.wd1.myworkdayjobs.com/External/job/Block-75-Albany-NY/Community-Assistant---Block-75--Student-Living-_R0203186",
+   "postedAt": null,
+   "department": "",
+   "kind": "early-career",
+   "year": null,
+   "yearSource": null,
+   "season": null,
+   "track": "other",
+   "industry": "tech",
+   "tags": [],
+   "cycle": null,
+   "cycleSource": null,
+   "excerpt": "",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "wd-greystar-R0203863",
+   "company": "Greystar",
+   "ats": "workday",
+   "title": "Community Assistant-Treehaus (student living)",
+   "location": "Treehaus Clemson, Seneca, SC",
+   "regions": [
+    "other"
+   ],
+   "url": "https://greystar.wd1.myworkdayjobs.com/External/job/Treehaus-Clemson-Seneca-SC/Community-Assistant-Treehaus--student-living-_R0203863",
+   "postedAt": null,
+   "department": "",
+   "kind": "early-career",
+   "year": null,
+   "yearSource": null,
+   "season": null,
+   "track": "other",
+   "industry": "tech",
+   "tags": [],
+   "cycle": null,
+   "cycleSource": null,
+   "excerpt": "",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "wd-greystar-R1026_0205259",
+   "company": "Greystar",
+   "ats": "workday",
+   "title": "Community Assistant - The Edge (Student Living)",
+   "location": "The Edge (OH), Cleveland, OH",
+   "regions": [
+    "us"
+   ],
+   "url": "https://greystar.wd1.myworkdayjobs.com/External/job/The-Edge-OH-Cleveland-OH/Community-Assistant---The-Edge--Student-Living-_R1026_0205259",
+   "postedAt": null,
+   "department": "",
+   "kind": "early-career",
+   "year": null,
+   "yearSource": null,
+   "season": null,
+   "track": "other",
+   "industry": "tech",
+   "tags": [],
+   "cycle": null,
+   "cycleSource": null,
+   "excerpt": "",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "wd-greystar-R1126_0206083",
+   "company": "Greystar",
+   "ats": "workday",
+   "title": "Community Assistant - Union on 24th (Student Living)",
+   "location": "Union on 24th, Austin, TX",
+   "regions": [
+    "us"
+   ],
+   "url": "https://greystar.wd1.myworkdayjobs.com/External/job/Union-on-24th-Austin-TX/Community-Assistant---Union-on-24th--Student-Living-_R1126_0206083",
+   "postedAt": null,
+   "department": "",
+   "kind": "early-career",
+   "year": null,
+   "yearSource": null,
+   "season": null,
+   "track": "other",
+   "industry": "tech",
+   "tags": [],
+   "cycle": null,
+   "cycleSource": null,
+   "excerpt": "",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "wd-greystar-R1126_0206424",
+   "company": "Greystar",
+   "ats": "workday",
+   "title": "Community Assistant - Baltimore MD (Student Living)",
+   "location": "Baltimore, MD 21230",
+   "regions": [
+    "us"
+   ],
+   "url": "https://greystar.wd1.myworkdayjobs.com/External/job/Baltimore-MD-21230/Community-Assistant---Baltimore-MD--Student-Living-_R1126_0206424",
+   "postedAt": null,
+   "department": "",
+   "kind": "early-career",
+   "year": null,
+   "yearSource": null,
+   "season": null,
+   "track": "other",
+   "industry": "tech",
+   "tags": [],
+   "cycle": null,
+   "cycleSource": null,
+   "excerpt": "",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "wd-greystar-R1226_0207687",
+   "company": "Greystar",
+   "ats": "workday",
+   "title": "Community Assistant - Hale Haukani (Student Living)",
+   "location": "Hale Haukani, Honolulu, HI",
+   "regions": [
+    "other"
+   ],
+   "url": "https://greystar.wd1.myworkdayjobs.com/External/job/Hale-Haukani-Honolulu-HI/Community-Assistant---Hale-Haukani--Student-Living-_R1226_0207687",
+   "postedAt": null,
+   "department": "",
+   "kind": "early-career",
+   "year": null,
+   "yearSource": null,
+   "season": null,
+   "track": "other",
+   "industry": "tech",
+   "tags": [],
+   "cycle": null,
+   "cycleSource": null,
+   "excerpt": "",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "wd-greystar-R1226_0208287",
+   "company": "Greystar",
+   "ats": "workday",
+   "title": "Community Assistant - Accolade Minneapolis (Student Living)",
+   "location": "Accolade Minneapolis, Minneapolis, MN",
+   "regions": [
+    "us"
+   ],
+   "url": "https://greystar.wd1.myworkdayjobs.com/External/job/Accolade-Minneapolis-Minneapolis-MN/Community-Assistant---Accolade-Minneapolis--Student-Living-_R1226_0208287",
+   "postedAt": null,
+   "department": "",
+   "kind": "early-career",
+   "year": null,
+   "yearSource": null,
+   "season": null,
+   "track": "other",
+   "industry": "tech",
+   "tags": [],
+   "cycle": null,
+   "cycleSource": null,
+   "excerpt": "",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "wd-greystar-R1226_0208532",
+   "company": "Greystar",
+   "ats": "workday",
+   "title": "Community Assistant - Fieldstone, UMass Amherst (Student Living)",
+   "location": "Fieldstone, Amherst, MA",
+   "regions": [
+    "us"
+   ],
+   "url": "https://greystar.wd1.myworkdayjobs.com/External/job/Fieldstone-Amherst-MA/Community-Assistant---Fieldstone--UMass-Amherst--Student-Living-_R1226_0208532",
+   "postedAt": null,
+   "department": "",
+   "kind": "early-career",
+   "year": null,
+   "yearSource": null,
+   "season": null,
+   "track": "other",
+   "industry": "tech",
+   "tags": [],
+   "cycle": null,
+   "cycleSource": null,
+   "excerpt": "",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "wd-greystar-R1226_0208572",
+   "company": "Greystar",
+   "ats": "workday",
+   "title": "Community Assistant - Camber Villas (Student Living)",
+   "location": "Camber Villas, Bryan, TX",
+   "regions": [
+    "us"
+   ],
+   "url": "https://greystar.wd1.myworkdayjobs.com/External/job/Camber-Villas-Bryan-TX/Community-Assistant---Camber-Villas--Student-Living-_R1226_0208572",
+   "postedAt": null,
+   "department": "",
+   "kind": "early-career",
+   "year": null,
+   "yearSource": null,
+   "season": null,
+   "track": "other",
+   "industry": "tech",
+   "tags": [],
+   "cycle": null,
+   "cycleSource": null,
+   "excerpt": "",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "wd-greystar-R1226_0207613",
+   "company": "Greystar",
+   "ats": "workday",
+   "title": "Community Manager - Stillwater, OK (Student Living)",
+   "location": "Stillwater, OK",
+   "regions": [
+    "other"
+   ],
+   "url": "https://greystar.wd1.myworkdayjobs.com/External/job/Stillwater-OK/Community-Manager---Stillwater--OK--Student-Living-_R1226_0207613",
+   "postedAt": null,
+   "department": "",
+   "kind": "early-career",
+   "year": null,
+   "yearSource": null,
+   "season": null,
+   "track": "other",
+   "industry": "tech",
+   "tags": [],
+   "cycle": null,
+   "cycleSource": null,
+   "excerpt": "",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "wd-greystar-R1226_0207648",
+   "company": "Greystar",
+   "ats": "workday",
+   "title": "Assistant Community Manager - Boise State (Student Living)",
+   "location": "Honors College and Sawtooth Hall, Boise, ID",
+   "regions": [
+    "other"
+   ],
+   "url": "https://greystar.wd1.myworkdayjobs.com/External/job/Honors-College-and-Sawtooth-Hall-Boise-ID/Assistant-Community-Manager---Boise-State--Student-Living-_R1226_0207648",
+   "postedAt": null,
+   "department": "",
+   "kind": "early-career",
+   "year": null,
+   "yearSource": null,
+   "season": null,
+   "track": "other",
+   "industry": "tech",
+   "tags": [],
+   "cycle": null,
+   "cycleSource": null,
+   "excerpt": "",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "wd-greystar-R1226_0207735",
+   "company": "Greystar",
+   "ats": "workday",
+   "title": "Community Manager - The Varsity (Student Living)",
+   "location": "The Varsity (MI), Ann Arbor, MI",
+   "regions": [
+    "us"
+   ],
+   "url": "https://greystar.wd1.myworkdayjobs.com/External/job/The-Varsity-MI-Ann-Arbor-MI/Community-Manager---The-Varsity--Student-Living-_R1226_0207735",
+   "postedAt": null,
+   "department": "",
+   "kind": "early-career",
+   "year": null,
+   "yearSource": null,
+   "season": null,
+   "track": "other",
+   "industry": "tech",
+   "tags": [],
+   "cycle": null,
+   "cycleSource": null,
+   "excerpt": "",
+   "hasDeadlineHint": false
+  },
+  {
+   "id": "wd-greystar-R1226_0208640",
+   "company": "Greystar",
+   "ats": "workday",
+   "title": "Community Manager - Tower 701 (Student Living)",
+   "location": "Tower701, Syracuse, NY",
+   "regions": [
+    "us"
+   ],
+   "url": "https://greystar.wd1.myworkdayjobs.com/External/job/Tower701-Syracuse-NY/Community-Manager---Tower-701--Student-Living-_R1226_0208640",
+   "postedAt": null,
+   "department": "",
+   "kind": "early-career",
+   "year": null,
+   "yearSource": null,
+   "season": null,
    "track": "other",
    "industry": "tech",
    "tags": [],
